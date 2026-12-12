@@ -1,0 +1,1188 @@
+OOPS_STATS ------------------------------------ Timing Statistics -------------------------------------
+OOPS_STATS --------------------------------------------------------------------------------------------
+OOPS_STATS Name                                                :   total (ms)   count    time/call (ms)
+OOPS_STATS ObsFilter::AcceptList::ObsFilter                    :        27.48     142            0.1935
+OOPS_STATS ObsFilter::AcceptList::postFilter                   :         0.02     140            0.0002
+OOPS_STATS ObsFilter::AcceptList::preProcess                   :       192.56     142            1.3561
+OOPS_STATS ObsFilter::AcceptList::priorFilter                  :         0.06     140            0.0004
+OOPS_STATS ObsFilter::Background Check::ObsFilter              :         9.02     288            0.0313
+OOPS_STATS ObsFilter::Background Check::postFilter  nid003489.dogwood.wcoss2.ncep.noaa.gov 0:            :      2766.28     288            9.6051
+OOPS_STATS ObsFilter::Background Check::preProcess             :        14.18     276            0.0514
+OOPS_STATS ObsFilter::Background Check::priorFilter            :         0.16     276            0.0006
+OOPS_STATS ObsFilter::BlackList::ObsFilter                     :         1.38      15            0.0919
+OOPS_STATS ObsFilter::BlackList::postFilter                    :       116.02      15            7.7348
+OOPS_STATS ObsFilter::Bounds Check::ObsFilter                  :        35.41     303            0.1169
+OOPS_STATS ObsFilter::Bounds Check::postFilter                 :     13511.15     295           45.8005
+OOPS_STATS ObsFilter::Bounds Check::preProcess                 :       180.34     234            0.7707
+OOPS_STATS ObsFilter::Bounds Check::priorFilter                :       138.40     226            0.6124
+OOPS_STATS ObsFilter::Create Diagnostic Flags::ObsFilter       :        63.00       8            7.8753
+OOPS_STATS ObsFilter::Create Diagnostic Flags::preProcess      :        23.63       8            2.9538
+OOPS_STATS ObsFilter::Difference Check::ObsFilter              :         0.41      12            0.0339
+OOPS_STATS ObsFilter::Difference Check::postFilter             :         0.00      12            0.0002
+OOPS_STATS ObsFilter::Difference Check::preProcess             :         0.02      12            0.0017
+OOPS_STATS ObsFilter::Difference Check::priorFilter            :         2.03      12            0.1695
+OOPS_STATS ObsFilter::Domain Check::ObsFilter                  :         3.80      22            0.1725
+OOPS_STATS ObsFilter::Domain Check::postFilter                 :       355.59      16           22.2246
+OOPS_STATS ObsFilter::Domain Check::preProcess                 :        96.30       7           13.7566
+OOPS_STATS ObsFilter::Domain Check::priorFilter                :         0.00       1            0.0006
+OOPS_STATS ObsFilter::DuplicateThinning::ObsFilter             :         7.91      53            0.1492
+OOPS_STATS ObsFiltenid003489.dogwood.wcoss2.ncep.noaa.gov 0: r::DuplicateThinning::postFilter            :         0.01      53            0.0002
+OOPS_STATS ObsFilter::DuplicateThinning::preProcess            :       288.20      53            5.4378
+OOPS_STATS ObsFilter::DuplicateThinning::priorFilter           :         0.03      53            0.0005
+OOPS_STATS ObsFilter::Gaussian Thinning::ObsFilter             :         1.44      10            0.1439
+OOPS_STATS ObsFilter::Gaussian Thinning::postFilter            :       150.92       6           25.1530
+OOPS_STATS ObsFilter::Gaussian Thinning::preProcess            :       268.83       4           67.2083
+OOPS_STATS ObsFilter::Perform Action::ObsFilter                :       130.39     677            0.1926
+OOPS_STATS ObsFilter::Perform Action::postFilter               :      8868.17     671           13.2163
+OOPS_STATS ObsFilter::Perform Action::preProcess               :      3106.16     628            4.9461
+OOPS_STATS ObsFilter::Perform Action::priorFilter              :       200.10     626            0.3197
+OOPS_STATS ObsFilter::RejectList::ObsFilter                    :         5.52      59            0.0936
+OOPS_STATS ObsFilter::RejectList::postFilter                   :       515.45      59            8.7364
+OOPS_STATS ObsFilter::RejectList::preProcess                   :        94.74      51            1.8577
+OOPS_STATS ObsFilter::RejectList::priorFilter                  :         0.03      51            0.0006
+OOPS_STATS ObsFilter::Variable Assignment::ObsFilter           :        17.42     163            0.1069
+OOPS_STATS ObsFilter::Variable Assignment::postFilter          :       320.20     151            2.1205
+OOPS_STATS ObsFilter::Variable Assignment::preProcess          :       249.31      92            2.7099
+OOPS_STATS ObsFilter::Variable Assignment::priorFilter         :         7.47      88            0.0849
+OOPS_STATS ObsFilter::Variable Transforms::ObsFilter           :        19.30      16            1.2065
+OOPS_STATS ObsFilter::Variable Transforms::postFilter          :         0.00      14     nid003489.dogwood.wcoss2.ncep.noaa.gov 0:        0.0002
+OOPS_STATS ObsFilter::Variable Transforms::preProcess          :       193.70      16           12.1061
+OOPS_STATS ObsFilter::Variable Transforms::priorFilter         :       115.50      14            8.2501
+OOPS_STATS Vader::Vader                                        :        79.41       9            8.8235
+OOPS_STATS Vader::changeVar                                    :        53.15       5           10.6302
+OOPS_STATS Vader::changeVarTraj                                :        61.20       4           15.2994
+OOPS_STATS fv3jedi::IOFms::IOFms                               :         8.35      62            0.1346
+OOPS_STATS fv3jedi::IOFms::read state                          :     51135.44      61          838.2858
+OOPS_STATS fv3jedi::IOFms::write increment                     :      2176.75       1         2176.7518
+OOPS_STATS fv3jedi::IOFms::~IOFms                              :         0.39      62            0.0063
+OOPS_STATS fv3jedi::LinVarChaC2A::LinVarChaC2A                 :        27.45       2           13.7272
+OOPS_STATS fv3jedi::LinVarChaC2A::multiply                     :       207.52     102            2.0345
+OOPS_STATS fv3jedi::LinVarChaC2A::multiplyAD                   :       107.28     102            1.0518
+OOPS_STATS fv3jedi::LinVarChaC2A::~LinVarChaC2A                :         0.02       2            0.0082
+OOPS_STATS fv3jedi::LinVarChaModel2GeoVaLs::LinVarChaModel2Geo :         3.64       2            1.8214
+OOPS_STATS fv3jedi::LinVarChaModel2GeoVaLs::multiply           :       182.85     100            1.8285
+OOPS_STATS fv3jedi::LinVarChaModel2GeoVaLs::multiplyAD         :       189.22     102            1.8551
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS fv3jedi::LinVarChaModel2GeoVaLs::~LinVarChaModel2Ge :         0.05       2            0.0243
+OOPS_STATS fv3jedi::VarChaModel2GeoVaLs::VarChaModel2GeoVaLs   :         1.33       5            0.2655
+OOPS_STATS fv3jedi::VarChaModel2GeoVaLs::changeVar             :      1647.02       5          329.4047
+OOPS_STATS fv3jedi::VarChaModel2GeoVaLs::~VarChaModel2GeoVaLs  :         0.02       5            0.0042
+OOPS_STATS ioda::ObsSpace::get_db(DateTime)                    :         6.76     497            0.0136
+OOPS_STATS ioda::ObsSpace::get_db(bool)                        :      1197.96  165998            0.0072
+OOPS_STATS ioda::ObsSpace::get_db(double)                      :       278.99   41661            0.0067
+OOPS_STATS ioda::ObsSpace::get_db(float)                       :       111.38   14509            0.0077
+OOPS_STATS ioda::ObsSpace::get_db(int)                         :        27.50    4701            0.0059
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS ioda::ObsSpace::get_db(string)                      :         3.40     276            0.0123
+OOPS_STATS ioda::ObsSpace::load                                :     17959.10      64          280.6109
+OOPS_STATS ioda::ObsSpace::put_db(bool)                        :       515.71   61220            0.0084
+OOPS_STATS ioda::ObsSpace::put_db(double)                      :       330.97   45668            0.0072
+OOPS_STATS ioda::ObsSpace::put_db(float)                       :       189.72   23488            0.0081
+OOPS_STATS ioda::ObsSpace::put_db(int)                         :        71.46    8026            0.0089
+OOPS_STATS oops::Covariance::EnsembleCovariance                :    186437.93       2        93218.9631
+OOPS_STATS oops::Covariance::HybridCovariance                  :    212282.99       2       106141.4963
+OOPS_STATS oops::Covariance::SABER::Constructor                :       122.03       2           61.0127
+OOPS_STATS oops::Covariance::SABER::multiply                   :    121687.25     102         1193.0122
+OOPS_STATS oops::Covariance::ensemble::Constructor             :         0.02       2            0.0095
+OOPS_STATS oops::Covariance::ensemble::multiply                :    168407.71     102         1651.0560
+OOPS_STATS oops::Covariance::hybrid::Constructor               :         0.03       2            0.0175
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::Covariance::hybrid::multiply                  :    290885.70     102         2851.8206
+OOPS_STATS oops::GeoVaLs::GeoVaLs                              :       129.73   13248            0.0098
+OOPS_STATS oops::GeoVaLs::fill                                 :        58.28  117678            0.0005
+OOPS_STATS oops::GeoVaLs::fillAD                               :        42.35   90168            0.0005
+OOPS_STATS oops::GeoVaLs::~GeoVaLs                             :        17.18   13248            0.0013
+OOPS_STATS oops::Geometry::Geometry                            :     15325.89       6         2554.3155
+OOPS_STATS oops::Geometry::variableSizes                       :         3.16    1092            0.0029
+OOPS_STATS oops::Geometry::~Geometry                           :         1.68       6            0.2797
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::GetValues::GetValues                          :      9582.24     320           29.9445
+OOPS_STATS oops::GetValues::fillGeoVaLs                        :        56.76     320            0.1774
+OOPS_STATS oops::GetValues::fillGeoVaLsAD                      :       439.90    6528            0.0674
+OOPS_STATS oops::GetValues::fillGeoVaLsTL                      :       720.79    6400            0.1126
+OOPS_STATS oops::GetValues::finalize                           :        30.38     320            0.0949
+OOPS_STATS oops::GetValues::finalizeAD                         :       377.66    6528            0.0579
+OOPS_STATS oops::GetValues::finalizeTL                         :       514.29    6400            0.0804
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::GetValues::initialize                         :         4.40     320            0.0138
+OOPS_STATS oops::GetValues::initializeAD                       :        48.67    6528            0.0075
+OOPS_STATS oops::GetValues::initializeTL                       :        93.49    6400            0.0146
+OOPS_STATS oops::GetValues::process                            :         4.51     320            0.0141
+OOPS_STATS oops::GetValues::processAD                          :       247.40    6528            0.0379
+OOPS_STATS oops::GetValues::processTL                          :        21.08    6400            0.0033
+OOPS_STATS oops::Increment::Increment                          :      9654.07    7338            1.3156
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::Increment::axpy                               :      3130.35    2750            1.1383
+OOPS_STATS oops::Increment::diff                               :     25074.80      66          379.9212
+OOPS_STATS oops::Increment::dot_product_with                   :     11552.44    2959            3.9042
+OOPS_STATS oops::Increment::fromFieldSet                       :     19135.84    3264            5.8627
+OOPS_STATS oops::Increment::operator*=                         :       527.44     506            1.0424
+OOPS_STATS oops::Increment::operator+=                         :      5479.69    3726            1.4707
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::Increment::operator+=(State, Increment)       :      1462.24       2          731.1216
+OOPS_STATS oops::Increment::operator-=                         :        99.58      60            1.6596
+OOPS_STATS oops::Increment::operator=                          :      4502.92    4311            1.0445
+OOPS_STATS oops::Increment::print                              :       299.70      15           19.9802
+OOPS_STATS oops::Increment::schur_product_with                 :      7120.99    6120            1.1636
+OOPS_STATS oops::Increment::serialSize                         :         0.39     441            0.0009
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::Increment::toFieldSet                         :     15057.16    3364            4.4760
+OOPS_STATS oops::Increment::write                              :      2177.82       1         2177.8162
+OOPS_STATS oops::Increment::zero                               :       258.70     410            0.6310
+OOPS_STATS oops::Increment::~Increment                         :       238.12    7338            0.0325
+OOPS_STATS oops::LinearObsOper::abi_g16::LinearObsOperator     :       175.65       2           87.8259
+OOPS_STATS oops::LinearObsOper::abi_g16::requiredVars          :         0.00       2            0.0008
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::abi_g16::setTrajectory         :        59.17       2           29.5861
+OOPS_STATS oops::LinearObsOper::abi_g16::simulateObsAD         :     10542.07     102          103.3537
+OOPS_STATS oops::LinearObsOper::abi_g16::simulateObsTL         :         3.58     100            0.0358
+OOPS_STATS oops::LinearObsOper::abi_g16::~LinearObsOperator    :        10.83       2            5.4146
+OOPS_STATS oops::LinearObsOper::abi_g18::LinearObsOperator     :         0.68       2            0.3388
+OOPS_STATS oops::LinearObsOper::abi_g18::requiredVars          :         0.00       2            0.0003
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::abi_g18::setTrajectory         :        11.75       2            5.8763
+OOPS_STATS oops::LinearObsOper::abi_g18::simulateObsAD         :       318.37     102            3.1212
+OOPS_STATS oops::LinearObsOper::abi_g18::simulateObsTL         :         3.44     100            0.0344
+OOPS_STATS oops::LinearObsOper::abi_g18::~LinearObsOperator    :         0.06       2            0.0284
+OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_181: :         0.06       2            0.0281
+OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_181: :         0.00       2            0.0005
+OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_181: :         0.06       2            0.0278
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_181: :         0.33     102            0.0032
+OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_181: :         0.28     100            0.0028
+OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_181: :         0.00       2            0.0024
+OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_183: :         0.04       2            0.0220
+OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_183: :         0.00       2            0.0003
+OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_183: :         0.05       2            0.0262
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_183: :         0.25     102            0.0025
+OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_183: :         0.23     100            0.0023
+OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_183: :         0.00       2            0.0020
+OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_187: :         0.04       2            0.0215
+OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_187: :         0.00       2            0.0003
+OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_187: :         0.05       2            0.0271
+OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_187: :         0.29     102            0.0028
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_187: :         0.25     100            0.0025
+OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_187: :         0.00       2            0.0017
+OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.04       2            0.0219
+OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.00       2            0.0002
+OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.05       2            0.0271
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.31     102            0.0031
+OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.26     100            0.0026
+OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.00       2            0.0017
+OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.04       2            0.0213
+OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.00       2            0.0003
+OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.05       2            0.0259
+OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.27     102            0.0026
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.23     100            0.0023
+OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.00       2            0.0022
+OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.04       2            0.0215
+OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.00       2            0.0003
+OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.05       2            0.0259
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.28     102            0.0028
+OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.25     100            0.0025
+OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.00       2            0.0024
+OOPS_STATS oops::LinearObsOper::adpsfc_stationPressure_181::Li :         0.03       2            0.0148
+OOPS_STATS oops::LinearObsOper::adpsfc_stationPressure_181::re :         0.00       2            0.0002
+OOPS_STATS oops::LinearObsOper::adpsfc_stationPressure_181::se :         0.06       2            0.0275
+OOPS_STATS oops::LinearObsOper::adpsfc_stationPressure_181::si :         0.30     102            0.0029
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::adpsfc_stationPressure_181::si :         0.28     100            0.0028
+OOPS_STATS oops::LinearObsOper::adpsfc_stationPressure_181::~L :         0.00       2            0.0021
+OOPS_STATS oops::LinearObsOper::adpsfc_stationPressure_187::Li :         0.03       2            0.0144
+OOPS_STATS oops::LinearObsOper::adpsfc_stationPressure_187::re :         0.00       2            0.0003
+OOPS_STATS oops::LinearObsOper::adpsfc_stationPressure_187::se :         0.05       2            0.0262
+OOPS_STATS oops::LinearObsOper::adpsfc_stationPressure_187::si :         0.29     102            0.0028
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::adpsfc_stationPressure_187::si :         0.24     100            0.0024
+OOPS_STATS oops::LinearObsOper::adpsfc_stationPressure_187::~L :         0.00       2            0.0022
+OOPS_STATS oops::LinearObsOper::adpsfc_winds_281::LinearObsOpe :         0.12       2            0.0594
+OOPS_STATS oops::LinearObsOper::adpsfc_winds_281::requiredVars :         0.00       2            0.0005
+OOPS_STATS oops::LinearObsOper::adpsfc_winds_281::setTrajector :         0.09       2            0.0432
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::adpsfc_winds_281::simulateObsA :         0.35     102            0.0034
+OOPS_STATS oops::LinearObsOper::adpsfc_winds_281::simulateObsT :         0.35     100            0.0035
+OOPS_STATS oops::LinearObsOper::adpsfc_winds_281::~LinearObsOp :         0.01       2            0.0041
+OOPS_STATS oops::LinearObsOper::adpsfc_winds_284::LinearObsOpe :         0.12       2            0.0576
+OOPS_STATS oops::LinearObsOper::adpsfc_winds_284::requiredVars :         0.00       2            0.0003
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::adpsfc_winds_284::setTrajector :         0.08       2            0.0395
+OOPS_STATS oops::LinearObsOper::adpsfc_winds_284::simulateObsA :         0.26     102            0.0025
+OOPS_STATS oops::LinearObsOper::adpsfc_winds_284::simulateObsT :         0.25     100            0.0025
+OOPS_STATS oops::LinearObsOper::adpsfc_winds_284::~LinearObsOp :         0.01       2            0.0030
+OOPS_STATS oops::LinearObsOper::adpsfc_winds_287::LinearObsOpe :         0.11       2            0.0568
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::adpsfc_winds_287::requiredVars :         0.00       2            0.0002
+OOPS_STATS oops::LinearObsOper::adpsfc_winds_287::setTrajector :         0.08       2            0.0404
+OOPS_STATS oops::LinearObsOper::adpsfc_winds_287::simulateObsA :         0.30     102            0.0030
+OOPS_STATS oops::LinearObsOper::adpsfc_winds_287::simulateObsT :         0.27     100            0.0027
+OOPS_STATS oops::LinearObsOper::adpsfc_winds_287::~LinearObsOp :         0.01       2            0.0029
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::adpupa_airTemperature_120::Lin :        14.54       2            7.2701
+OOPS_STATS oops::LinearObsOper::adpupa_airTemperature_120::req :         0.00       2            0.0025
+OOPS_STATS oops::LinearObsOper::adpupa_airTemperature_120::set :         0.82       2            0.4097
+OOPS_STATS oops::LinearObsOper::adpupa_airTemperature_120::sim :         1.15     102            0.0113
+OOPS_STATS oops::LinearObsOper::adpupa_airTemperature_120::sim :         2.25     100            0.0225
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::adpupa_airTemperature_120::~Li :         0.05       2            0.0225
+OOPS_STATS oops::LinearObsOper::adpupa_airTemperature_132::Lin :         0.09       2            0.0428
+OOPS_STATS oops::LinearObsOper::adpupa_airTemperature_132::req :         0.00       2            0.0007
+OOPS_STATS oops::LinearObsOper::adpupa_airTemperature_132::set :         0.09       2            0.0425
+OOPS_STATS oops::LinearObsOper::adpupa_airTemperature_132::sim :         0.35     102            0.0035
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::adpupa_airTemperature_132::sim :         0.80     100            0.0080
+OOPS_STATS oops::LinearObsOper::adpupa_airTemperature_132::~Li :         0.02       2            0.0077
+OOPS_STATS oops::LinearObsOper::adpupa_specificHumidity_120::L :         0.08       2            0.0414
+OOPS_STATS oops::LinearObsOper::adpupa_specificHumidity_120::r :         0.00       2            0.0003
+OOPS_STATS oops::LinearObsOper::adpupa_specificHumidity_120::s :         0.42       2            0.2116
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::adpupa_specificHumidity_120::s :         0.80     102            0.0079
+OOPS_STATS oops::LinearObsOper::adpupa_specificHumidity_120::s :         0.95     100            0.0095
+OOPS_STATS oops::LinearObsOper::adpupa_specificHumidity_120::~ :         0.01       2            0.0038
+OOPS_STATS oops::LinearObsOper::adpupa_specificHumidity_132::L :         0.08       2            0.0413
+OOPS_STATS oops::LinearObsOper::adpupa_specificHumidity_132::r :         0.00       2            0.0003
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::adpupa_specificHumidity_132::s :         0.07       2            0.0351
+OOPS_STATS oops::LinearObsOper::adpupa_specificHumidity_132::s :         0.27     102            0.0026
+OOPS_STATS oops::LinearObsOper::adpupa_specificHumidity_132::s :         0.23     100            0.0023
+OOPS_STATS oops::LinearObsOper::adpupa_specificHumidity_132::~ :         0.01       2            0.0036
+OOPS_STATS oops::LinearObsOper::adpupa_stationPressure_120::Li :         0.05       2            0.0257
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::adpupa_stationPressure_120::re :         0.00       2            0.0007
+OOPS_STATS oops::LinearObsOper::adpupa_stationPressure_120::se :         0.06       2            0.0286
+OOPS_STATS oops::LinearObsOper::adpupa_stationPressure_120::si :         0.55     102            0.0054
+OOPS_STATS oops::LinearObsOper::adpupa_stationPressure_120::si :         0.78     100            0.0078
+OOPS_STATS oops::LinearObsOper::adpupa_stationPressure_120::~L :         0.01       2            0.0048
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::adpupa_winds_220::LinearObsOpe :         0.10       2            0.0505
+OOPS_STATS oops::LinearObsOper::adpupa_winds_220::requiredVars :         0.00       2            0.0004
+OOPS_STATS oops::LinearObsOper::adpupa_winds_220::setTrajector :         0.42       2            0.2099
+OOPS_STATS oops::LinearObsOper::adpupa_winds_220::simulateObsA :         1.42     102            0.0139
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::adpupa_winds_220::simulateObsT :         1.69     100            0.0169
+OOPS_STATS oops::LinearObsOper::adpupa_winds_220::~LinearObsOp :         0.01       2            0.0040
+OOPS_STATS oops::LinearObsOper::adpupa_winds_232::LinearObsOpe :         0.10       2            0.0481
+OOPS_STATS oops::LinearObsOper::adpupa_winds_232::requiredVars :         0.00       2            0.0002
+OOPS_STATS oops::LinearObsOper::adpupa_winds_232::setTrajector :         0.07       2            0.0347
+OOPS_STATS oops::LinearObsOper::adpupa_winds_232::simulateObsA :         0.31     102            0.0030
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::adpupa_winds_232::simulateObsT :         0.30     100            0.0030
+OOPS_STATS oops::LinearObsOper::adpupa_winds_232::~LinearObsOp :         0.01       2            0.0030
+OOPS_STATS oops::LinearObsOper::aircar_airTemperature_133::Lin :         0.09       2            0.0467
+OOPS_STATS oops::LinearObsOper::aircar_airTemperature_133::req :         0.00       2            0.0003
+OOPS_STATS oops::LinearObsOper::aircar_airTemperature_133::set :         0.12       2            0.0577
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::aircar_airTemperature_133::sim :         0.38     102            0.0037
+OOPS_STATS oops::LinearObsOper::aircar_airTemperature_133::sim :         0.33     100            0.0033
+OOPS_STATS oops::LinearObsOper::aircar_airTemperature_133::~Li :         0.01       2            0.0032
+OOPS_STATS oops::LinearObsOper::aircar_specificHumidity_133::L :         0.08       2            0.0419
+OOPS_STATS oops::LinearObsOper::aircar_specificHumidity_133::r :         0.00       2            0.0002
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::aircar_specificHumidity_133::s :         0.07       2            0.0356
+OOPS_STATS oops::LinearObsOper::aircar_specificHumidity_133::s :         0.28     102            0.0027
+OOPS_STATS oops::LinearObsOper::aircar_specificHumidity_133::s :         0.26     100            0.0026
+OOPS_STATS oops::LinearObsOper::aircar_specificHumidity_133::~ :         0.01       2            0.0035
+OOPS_STATS oops::LinearObsOper::aircar_winds_233::LinearObsOpe :         0.08       2            0.0404
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::aircar_winds_233::requiredVars :         0.00       2            0.0001
+OOPS_STATS oops::LinearObsOper::aircar_winds_233::setTrajector :         0.07       2            0.0330
+OOPS_STATS oops::LinearObsOper::aircar_winds_233::simulateObsA :         0.27     102            0.0026
+OOPS_STATS oops::LinearObsOper::aircar_winds_233::simulateObsT :         0.26     100            0.0026
+OOPS_STATS oops::LinearObsOper::aircar_winds_233::~LinearObsOp :         0.01       2            0.0033
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::aircft_airTemperature_130::Lin :         0.08       2            0.0410
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_130::req :         0.00       2            0.0002
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_130::set :         0.07       2            0.0331
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_130::sim :         0.20     102            0.0020
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_130::sim :         0.20     100            0.0020
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::aircft_airTemperature_130::~Li :         0.01       2            0.0028
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_131::Lin :         0.08       2            0.0395
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_131::req :         0.00       2            0.0002
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_131::set :         0.06       2            0.0319
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_131::sim :         0.21     102            0.0021
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_131::sim :         0.19     100            0.0019
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::aircft_airTemperature_131::~Li :         0.01       2            0.0026
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_134::Lin :         0.08       2            0.0389
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_134::req :         0.00       2            0.0003
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_134::set :         0.06       2            0.0319
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::aircft_airTemperature_134::sim :         0.23     102            0.0022
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_134::sim :         0.19     100            0.0019
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_134::~Li :         0.01       2            0.0032
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_135::Lin :         0.08       2            0.0388
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_135::req :         0.00       2            0.0003
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::aircft_airTemperature_135::set :         0.07       2            0.0327
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_135::sim :         0.21     102            0.0021
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_135::sim :         0.21     100            0.0021
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_135::~Li :         0.01       2            0.0034
+OOPS_STATS oops::LinearObsOper::aircft_specificHumidity_134::L :         0.08       2            0.0396
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::aircft_specificHumidity_134::r :         0.00       2            0.0003
+OOPS_STATS oops::LinearObsOper::aircft_specificHumidity_134::s :         0.06       2            0.0319
+OOPS_STATS oops::LinearObsOper::aircft_specificHumidity_134::s :         0.23     102            0.0022
+OOPS_STATS oops::LinearObsOper::aircft_specificHumidity_134::s :         0.24     100            0.0024
+OOPS_STATS oops::LinearObsOper::aircft_specificHumidity_134::~ :         0.01       2            0.0031
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::aircft_winds_230::LinearObsOpe :         0.08       2            0.0405
+OOPS_STATS oops::LinearObsOper::aircft_winds_230::requiredVars :         0.00       2            0.0002
+OOPS_STATS oops::LinearObsOper::aircft_winds_230::setTrajector :         0.06       2            0.0322
+OOPS_STATS oops::LinearObsOper::aircft_winds_230::simulateObsA :         0.24     102            0.0023
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::aircft_winds_230::simulateObsT :         0.23     100            0.0023
+OOPS_STATS oops::LinearObsOper::aircft_winds_230::~LinearObsOp :         0.01       2            0.0030
+OOPS_STATS oops::LinearObsOper::aircft_winds_231::LinearObsOpe :         0.08       2            0.0398
+OOPS_STATS oops::LinearObsOper::aircft_winds_231::requiredVars :         0.00       2            0.0001
+OOPS_STATS oops::LinearObsOper::aircft_winds_231::setTrajector :         0.06       2            0.0320
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::aircft_winds_231::simulateObsA :         0.25     102            0.0024
+OOPS_STATS oops::LinearObsOper::aircft_winds_231::simulateObsT :         0.25     100            0.0025
+OOPS_STATS oops::LinearObsOper::aircft_winds_231::~LinearObsOp :         0.01       2            0.0029
+OOPS_STATS oops::LinearObsOper::aircft_winds_234::LinearObsOpe :         0.08       2            0.0402
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::aircft_winds_234::requiredVars :         0.00       2            0.0001
+OOPS_STATS oops::LinearObsOper::aircft_winds_234::setTrajector :         0.06       2            0.0311
+OOPS_STATS oops::LinearObsOper::aircft_winds_234::simulateObsA :         0.25     102            0.0025
+OOPS_STATS oops::LinearObsOper::aircft_winds_234::simulateObsT :         0.26     100            0.0026
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::aircft_winds_234::~LinearObsOp :         0.01       2            0.0030
+OOPS_STATS oops::LinearObsOper::aircft_winds_235::LinearObsOpe :         0.08       2            0.0401
+OOPS_STATS oops::LinearObsOper::aircft_winds_235::requiredVars :         0.00       2            0.0002
+OOPS_STATS oops::LinearObsOper::aircft_winds_235::setTrajector :         0.06       2            0.0311
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::aircft_winds_235::simulateObsA :         0.24     102            0.0023
+OOPS_STATS oops::LinearObsOper::aircft_winds_235::simulateObsT :         0.24     100            0.0024
+OOPS_STATS oops::LinearObsOper::aircft_winds_235::~LinearObsOp :         0.01       2            0.0030
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::amsua_metop-b::LinearObsOperat :         0.64       2            0.3211
+OOPS_STATS oops::LinearObsOper::amsua_metop-b::requiredVars    :         0.00       2            0.0002
+OOPS_STATS oops::LinearObsOper::amsua_metop-b::setTrajectory   :        93.97       2           46.9827
+OOPS_STATS oops::LinearObsOper::amsua_metop-b::simulateObsAD   :       462.85     102            4.5377
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::amsua_metop-b::simulateObsTL   :         2.14     100            0.0214
+OOPS_STATS oops::LinearObsOper::amsua_metop-b::~LinearObsOpera :         0.06       2            0.0279
+OOPS_STATS oops::LinearObsOper::amsua_metop-c::LinearObsOperat :         0.62       2            0.3093
+OOPS_STATS oops::LinearObsOper::amsua_metop-c::requiredVars    :         0.00       2            0.0003
+OOPS_STATS oops::LinearObsOper::amsua_metop-c::setTrajectory   :       119.60       2           59.8018
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::amsua_metop-c::simulateObsAD   :       453.09     102            4.4421
+OOPS_STATS oops::LinearObsOper::amsua_metop-c::simulateObsTL   :         2.89     100            0.0289
+OOPS_STATS oops::LinearObsOper::amsua_metop-c::~LinearObsOpera :         0.06       2            0.0316
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::amsua_n19::LinearObsOperator   :         0.67       2            0.3332
+OOPS_STATS oops::LinearObsOper::amsua_n19::requiredVars        :         0.00       2            0.0003
+OOPS_STATS oops::LinearObsOper::amsua_n19::setTrajectory       :        75.75       2           37.8743
+OOPS_STATS oops::LinearObsOper::amsua_n19::simulateObsAD       :       463.26     102            4.5418
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::amsua_n19::simulateObsTL       :         2.11     100            0.0211
+OOPS_STATS oops::LinearObsOper::amsua_n19::~LinearObsOperator  :         0.05       2            0.0264
+OOPS_STATS oops::LinearObsOper::atms_n20::LinearObsOperator    :         0.63       2            0.3173
+OOPS_STATS oops::LinearObsOper::atms_n20::requiredVars         :         0.00       2            0.0003
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::atms_n20::setTrajectory        :        96.10       2           48.0497
+OOPS_STATS oops::LinearObsOper::atms_n20::simulateObsAD        :       706.06     102            6.9221
+OOPS_STATS oops::LinearObsOper::atms_n20::simulateObsTL        :         3.86     100            0.0386
+OOPS_STATS oops::LinearObsOper::atms_n20::~LinearObsOperator   :         0.05       2            0.0256
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::atms_n21::LinearObsOperator    :         0.65       2            0.3260
+OOPS_STATS oops::LinearObsOper::atms_n21::requiredVars         :         0.00       2            0.0003
+OOPS_STATS oops::LinearObsOper::atms_n21::setTrajectory        :      1296.70       2          648.3513
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::atms_n21::simulateObsAD        :       666.23     102            6.5317
+OOPS_STATS oops::LinearObsOper::atms_n21::simulateObsTL        :        38.56     100            0.3856
+OOPS_STATS oops::LinearObsOper::atms_n21::~LinearObsOperator   :         0.08       2            0.0423
+OOPS_STATS oops::LinearObsOper::atms_npp::LinearObsOperator    :         0.64       2            0.3212
+OOPS_STATS oops::LinearObsOper::atms_npp::requiredVars         :         0.00       2            0.0002
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::atms_npp::setTrajectory        :      1111.44       2          555.7179
+OOPS_STATS oops::LinearObsOper::atms_npp::simulateObsAD        :       656.03     102            6.4316
+OOPS_STATS oops::LinearObsOper::atms_npp::simulateObsTL        :        31.90     100            0.3190
+OOPS_STATS oops::LinearObsOper::atms_npp::~LinearObsOperator   :         0.08       2            0.0405
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::iasi_metop-b::LinearObsOperato :        23.77       2           11.8875
+OOPS_STATS oops::LinearObsOper::iasi_metop-b::requiredVars     :         0.00       2            0.0002
+OOPS_STATS oops::LinearObsOper::iasi_metop-b::setTrajectory    :      1099.56       2          549.7793
+OOPS_STATS oops::LinearObsOper::iasi_metop-b::simulateObsAD    :     16695.15     102          163.6780
+OOPS_STATS oops::LinearObsOper::iasi_metop-b::simulateObsTL    :         4.73     100            0.0473
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::iasi_metop-b::~LinearObsOperat :         0.26       2            0.1293
+OOPS_STATS oops::LinearObsOper::iasi_metop-c::LinearObsOperato :        24.17       2           12.0864
+OOPS_STATS oops::LinearObsOper::iasi_metop-c::requiredVars     :         0.00       2            0.0003
+OOPS_STATS oops::LinearObsOper::iasi_metop-c::setTrajectory    :      1073.62       2          536.8098
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::iasi_metop-c::simulateObsAD    :     16304.62     102          159.8492
+OOPS_STATS oops::LinearObsOper::iasi_metop-c::simulateObsTL    :         5.04     100            0.0504
+OOPS_STATS oops::LinearObsOper::iasi_metop-c::~LinearObsOperat :         0.26       2            0.1276
+OOPS_STATS oops::LinearObsOper::msonet_airTemperatureAt2M_188: :         0.05       2            0.0236
+OOPS_STATS oops::LinearObsOper::msonet_airTemperatureAt2M_188: :         0.00       2            0.0004
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::msonet_airTemperatureAt2M_188: :         0.06       2            0.0298
+OOPS_STATS oops::LinearObsOper::msonet_airTemperatureAt2M_188: :         0.32     102            0.0031
+OOPS_STATS oops::LinearObsOper::msonet_airTemperatureAt2M_188: :         0.26     100            0.0026
+OOPS_STATS oops::LinearObsOper::msonet_airTemperatureAt2M_188: :         0.00       2            0.0019
+OOPS_STATS oops::LinearObsOper::msonet_specificHumidityAt2M_18 :         0.05       2            0.0226
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::msonet_specificHumidityAt2M_18 :         0.00       2            0.0002
+OOPS_STATS oops::LinearObsOper::msonet_specificHumidityAt2M_18 :         0.06       2            0.0294
+OOPS_STATS oops::LinearObsOper::msonet_specificHumidityAt2M_18 :         0.33     102            0.0032
+OOPS_STATS oops::LinearObsOper::msonet_specificHumidityAt2M_18 :         0.27     100            0.0027
+OOPS_STATS oops::LinearObsOper::msonet_specificHumidityAt2M_18 :         0.00       2            0.0015
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::msonet_stationPressure_188::Li :         0.03       2            0.0148
+OOPS_STATS oops::LinearObsOper::msonet_stationPressure_188::re :         0.00       2            0.0003
+OOPS_STATS oops::LinearObsOper::msonet_stationPressure_188::se :         0.06       2            0.0292
+OOPS_STATS oops::LinearObsOper::msonet_stationPressure_188::si :         0.30     102            0.0029
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::msonet_stationPressure_188::si :         0.24     100            0.0024
+OOPS_STATS oops::LinearObsOper::msonet_stationPressure_188::~L :         0.00       2            0.0018
+OOPS_STATS oops::LinearObsOper::msonet_winds_288::LinearObsOpe :         0.12       2            0.0585
+OOPS_STATS oops::LinearObsOper::msonet_winds_288::requiredVars :         0.00       2            0.0003
+OOPS_STATS oops::LinearObsOper::msonet_winds_288::setTrajector :         0.10       2            0.0518
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::msonet_winds_288::simulateObsA :         0.35     102            0.0034
+OOPS_STATS oops::LinearObsOper::msonet_winds_288::simulateObsT :         0.41     100            0.0041
+OOPS_STATS oops::LinearObsOper::msonet_winds_288::~LinearObsOp :         0.01       2            0.0036
+OOPS_STATS oops::LinearObsOper::proflr_winds_227::LinearObsOpe :         0.09       2            0.0450
+OOPS_STATS oops::LinearObsOper::proflr_winds_227::requiredVars :         0.00       2            0.0003
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::proflr_winds_227::setTrajector :         0.07       2            0.0352
+OOPS_STATS oops::LinearObsOper::proflr_winds_227::simulateObsA :         0.26     102            0.0026
+OOPS_STATS oops::LinearObsOper::proflr_winds_227::simulateObsT :         0.28     100            0.0028
+OOPS_STATS oops::LinearObsOper::proflr_winds_227::~LinearObsOp :         0.01       2            0.0030
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::rassda_airTemperature_126::Lin :         0.08       2            0.0397
+OOPS_STATS oops::LinearObsOper::rassda_airTemperature_126::req :         0.00       2            0.0002
+OOPS_STATS oops::LinearObsOper::rassda_airTemperature_126::set :         0.10       2            0.0477
+OOPS_STATS oops::LinearObsOper::rassda_airTemperature_126::sim :         0.26     102            0.0025
+OOPS_STATS oops::LinearObsOper::rassda_airTemperature_126::sim :         0.26     100            0.0026
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::rassda_airTemperature_126::~Li :         0.01       2            0.0030
+OOPS_STATS oops::LinearObsOper::refl10cm::LinearObsOperator    :         0.08       2            0.0417
+OOPS_STATS oops::LinearObsOper::refl10cm::requiredVars         :         0.00       2            0.0002
+OOPS_STATS oops::LinearObsOper::refl10cm::setTrajectory        :         0.21       2            0.1075
+OOPS_STATS oops::LinearObsOper::refl10cm::simulateObsAD        :         1.14     102            0.0112
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::refl10cm::simulateObsTL        :         1.25     100            0.0125
+OOPS_STATS oops::LinearObsOper::refl10cm::~LinearObsOperator   :         0.01       2            0.0037
+OOPS_STATS oops::LinearObsOper::satwnd_winds_245_270::LinearOb :         0.08       2            0.0416
+OOPS_STATS oops::LinearObsOper::satwnd_winds_245_270::required :         0.00       2            0.0002
+OOPS_STATS oops::LinearObsOper::satwnd_winds_245_270::setTraje :         0.07       2            0.0373
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::satwnd_winds_245_270::simulate :         0.30     102            0.0029
+OOPS_STATS oops::LinearObsOper::satwnd_winds_245_270::simulate :         0.24     100            0.0024
+OOPS_STATS oops::LinearObsOper::satwnd_winds_245_270::~LinearO :         0.01       2            0.0030
+OOPS_STATS oops::LinearObsOper::satwnd_winds_245_272::LinearOb :         0.08       2            0.0413
+OOPS_STATS oops::LinearObsOper::satwnd_winds_245_272::required :         0.00       2            0.0003
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::satwnd_winds_245_272::setTraje :         0.08       2            0.0379
+OOPS_STATS oops::LinearObsOper::satwnd_winds_245_272::simulate :         0.30     102            0.0030
+OOPS_STATS oops::LinearObsOper::satwnd_winds_245_272::simulate :         0.27     100            0.0027
+OOPS_STATS oops::LinearObsOper::satwnd_winds_245_272::~LinearO :         0.01       2            0.0028
+OOPS_STATS oops::LinearObsOper::satwnd_winds_246_270::LinearOb :         0.09       2            0.0430
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::satwnd_winds_246_270::required :         0.00       2            0.0002
+OOPS_STATS oops::LinearObsOper::satwnd_winds_246_270::setTraje :         0.07       2            0.0348
+OOPS_STATS oops::LinearObsOper::satwnd_winds_246_270::simulate :         0.28     102            0.0027
+OOPS_STATS oops::LinearObsOper::satwnd_winds_246_270::simulate :         0.24     100            0.0024
+OOPS_STATS oops::LinearObsOper::satwnd_winds_246_270::~LinearO :         0.01       2            0.0026
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::satwnd_winds_246_272::LinearOb :         0.08       2            0.0395
+OOPS_STATS oops::LinearObsOper::satwnd_winds_246_272::required :         0.00       2            0.0003
+OOPS_STATS oops::LinearObsOper::satwnd_winds_246_272::setTraje :         0.07       2            0.0357
+OOPS_STATS oops::LinearObsOper::satwnd_winds_246_272::simulate :         0.26     102            0.0025
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::satwnd_winds_246_272::simulate :         0.22     100            0.0022
+OOPS_STATS oops::LinearObsOper::satwnd_winds_246_272::~LinearO :         0.01       2            0.0028
+OOPS_STATS oops::LinearObsOper::satwnd_winds_247_270::LinearOb :         0.08       2            0.0417
+OOPS_STATS oops::LinearObsOper::satwnd_winds_247_270::required :         0.00       2            0.0003
+OOPS_STATS oops::LinearObsOper::satwnd_winds_247_270::setTraje :         0.07       2            0.0342
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::satwnd_winds_247_270::simulate :         0.27     102            0.0026
+OOPS_STATS oops::LinearObsOper::satwnd_winds_247_270::simulate :         0.24     100            0.0024
+OOPS_STATS oops::LinearObsOper::satwnd_winds_247_270::~LinearO :         0.01       2            0.0030
+OOPS_STATS oops::LinearObsOper::satwnd_winds_247_272::LinearOb :         0.08       2            0.0424
+OOPS_STATS oops::LinearObsOper::satwnd_winds_247_272::required :         0.00       2            0.0003
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::satwnd_winds_247_272::setTraje :         0.07       2            0.0337
+OOPS_STATS oops::LinearObsOper::satwnd_winds_247_272::simulate :         0.29     102            0.0029
+OOPS_STATS oops::LinearObsOper::satwnd_winds_247_272::simulate :         0.23     100            0.0023
+OOPS_STATS oops::LinearObsOper::satwnd_winds_247_272::~LinearO :         0.01       2            0.0030
+OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_180: :         0.05       2            0.0234
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_180: :         0.00       2            0.0003
+OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_180: :         0.06       2            0.0275
+OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_180: :         0.29     102            0.0028
+OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_180: :         0.21     100            0.0021
+OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_180: :         0.00       2            0.0019
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_182: :         0.04       2            0.0225
+OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_182: :         0.00       2            0.0003
+OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_182: :         0.05       2            0.0263
+OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_182: :         0.25     102            0.0024
+OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_182: :         0.19     100            0.0019
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_182: :         0.00       2            0.0021
+OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_183: :         0.04       2            0.0214
+OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_183: :         0.00       2            0.0003
+OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_183: :         0.05       2            0.0253
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_183: :         0.24     102            0.0023
+OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_183: :         0.18     100            0.0018
+OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_183: :         0.00       2            0.0021
+OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.04       2            0.0220
+OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.00       2            0.0003
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.05       2            0.0264
+OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.26     102            0.0026
+OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.19     100            0.0019
+OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.00       2            0.0014
+OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.04       2            0.0218
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.00       2            0.0004
+OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.07       2            0.0345
+OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.25     102            0.0024
+OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.18     100            0.0018
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.00       2            0.0017
+OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.04       2            0.0208
+OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.00       2            0.0002
+OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.06       2            0.0292
+OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.27     102            0.0026
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.19     100            0.0019
+OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.00       2            0.0021
+OOPS_STATS oops::LinearObsOper::sfcshp_stationPressure_180::Li :         0.03       2            0.0141
+OOPS_STATS oops::LinearObsOper::sfcshp_stationPressure_180::re :         0.00       2            0.0003
+OOPS_STATS oops::LinearObsOper::sfcshp_stationPressure_180::se :         0.06       2            0.0288
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::sfcshp_stationPressure_180::si :         0.26     102            0.0025
+OOPS_STATS oops::LinearObsOper::sfcshp_stationPressure_180::si :         0.18     100            0.0018
+OOPS_STATS oops::LinearObsOper::sfcshp_stationPressure_180::~L :         0.00       2            0.0017
+OOPS_STATS oops::LinearObsOper::sfcshp_stationPressure_182::Li :         0.03       2            0.0160
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::sfcshp_stationPressure_182::re :         0.00       2            0.0003
+OOPS_STATS oops::LinearObsOper::sfcshp_stationPressure_182::se :         0.05       2            0.0250
+OOPS_STATS oops::LinearObsOper::sfcshp_stationPressure_182::si :         0.26     102            0.0025
+OOPS_STATS oops::LinearObsOper::sfcshp_stationPressure_182::si :         0.19     100            0.0019
+OOPS_STATS oops::LinearObsOper::sfcshp_stationPressure_182::~L :         0.00       2            0.0017
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::sfcshp_winds_280::LinearObsOpe :         0.13       2            0.0656
+OOPS_STATS oops::LinearObsOper::sfcshp_winds_280::requiredVars :         0.00       2            0.0004
+OOPS_STATS oops::LinearObsOper::sfcshp_winds_280::setTrajector :         0.08       2            0.0407
+OOPS_STATS oops::LinearObsOper::sfcshp_winds_280::simulateObsA :         0.33     102            0.0033
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::sfcshp_winds_280::simulateObsT :         0.28     100            0.0028
+OOPS_STATS oops::LinearObsOper::sfcshp_winds_280::~LinearObsOp :         0.01       2            0.0037
+OOPS_STATS oops::LinearObsOper::sfcshp_winds_282::LinearObsOpe :         0.11       2            0.0571
+OOPS_STATS oops::LinearObsOper::sfcshp_winds_282::requiredVars :         0.00       2            0.0002
+OOPS_STATS oops::LinearObsOper::sfcshp_winds_282::setTrajector :         0.08       2            0.0377
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::sfcshp_winds_282::simulateObsA :         0.27     102            0.0026
+OOPS_STATS oops::LinearObsOper::sfcshp_winds_282::simulateObsT :         0.21     100            0.0021
+OOPS_STATS oops::LinearObsOper::sfcshp_winds_282::~LinearObsOp :         0.01       2            0.0031
+OOPS_STATS oops::LinearObsOper::sfcshp_winds_284::LinearObsOpe :         0.11       2            0.0562
+OOPS_STATS oops::LinearObsOper::sfcshp_winds_284::requiredVars :         0.00       2            0.0003
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearObsOper::sfcshp_winds_284::setTrajector :         0.08       2            0.0377
+OOPS_STATS oops::LinearObsOper::sfcshp_winds_284::simulateObsA :         0.27     102            0.0027
+OOPS_STATS oops::LinearObsOper::sfcshp_winds_284::simulateObsT :         0.22     100            0.0022
+OOPS_STATS oops::LinearObsOper::sfcshp_winds_284::~LinearObsOp :         0.01       2            0.0028
+OOPS_STATS oops::LinearVariableChange::LinearVariableChange    :         2.00       4            0.4988
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearVariableChange::changeVarAD             :      3259.56     204           15.9782
+OOPS_STATS oops::LinearVariableChange::changeVarTL             :      3953.02     202           19.5694
+OOPS_STATS oops::LinearVariableChange::changeVarTraj           :       151.84       4           37.9610
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LinearVariableChange::~LinearVariableChange   :         1.21       4            0.3022
+OOPS_STATS oops::LocalInterpolator::LocalInterpolator          :       268.55     320            0.8392
+OOPS_STATS oops::LocalInterpolator::apply                      :         4.06     320            0.0127
+OOPS_STATS oops::LocalInterpolator::applyAD                    :       240.62    6528            0.0369
+OOPS_STATS oops::LocalInterpolator::applyTL                    :        14.04    6400            0.0022
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::LocalInterpolator::preprocess                 :      2981.30     105           28.3933
+OOPS_STATS oops::LocalInterpolator::preprocessAD               :      1625.56     102           15.9369
+OOPS_STATS oops::LocalInterpolator::~LocalInterpolator         :         0.17     320            0.0005
+OOPS_STATS oops::Localization::Localization                    :      4170.58       2         2085.2917
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::Localization::multiply                        :    149302.63    3060           48.7917
+OOPS_STATS oops::Localization::~Localization                   :      3018.55       2         1509.2747
+OOPS_STATS oops::MeshTriangulation::containingTriangleAndBaryc :       550.92  134641            0.0041
+OOPS_STATS oops::MeshTriangulation::setLocalTree               :         3.14       4            0.7838
+OOPS_STATS oops::MeshTriangulationache::setMeshAndTriangulatio :       936.81       4          234.2013
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ModelAuxControl::ModelAuxControl              :         0.01       5            0.0024
+OOPS_STATS oops::ModelAuxControl::print                        :         0.01       6            0.0016
+OOPS_STATS oops::ModelAuxControl::~ModelAuxControl             :         0.01       5            0.0014
+OOPS_STATS oops::ModelAuxCovariance::ModelAuxCovariance        :         0.00       1            0.0032
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ModelAuxCovariance::linearize                 :         0.00       2            0.0002
+OOPS_STATS oops::ModelAuxCovariance::multiply                  :         0.04     102            0.0004
+OOPS_STATS oops::ModelAuxCovariance::~ModelAuxCovariance       :         0.00       1            0.0009
+OOPS_STATS oops::ModelAuxIncrement::ModelAuxIncrement          :         0.25     441            0.0006
+OOPS_STATS oops::ModelAuxIncrement::axpy                       :         0.97    2750            0.0004
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ModelAuxIncrement::diff                       :         0.00       5            0.0009
+OOPS_STATS oops::ModelAuxIncrement::dot_product_with           :         1.02    2959            0.0003
+OOPS_STATS oops::ModelAuxIncrement::operator*=                 :         0.04     198            0.0002
+OOPS_STATS oops::ModelAuxIncrement::operator+=                 :         0.08     300            0.0003
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ModelAuxIncrement::operator+=ModelAuxControl  :         0.00       2            0.0003
+OOPS_STATS oops::ModelAuxIncrement::operator=                  :         0.04     108            0.0003
+OOPS_STATS oops::ModelAuxIncrement::print                      :         0.01      13            0.0007
+OOPS_STATS oops::ModelAuxIncrement::serialSize                 :         0.03     441            0.0001
+OOPS_STATS oops::ModelAuxIncrement::zero                       :         0.02     102            0.0002
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ModelAuxIncrement::~ModelAuxIncrement         :         0.13     441            0.0003
+OOPS_STATS oops::ModelData::ModelData                          :         0.13       4            0.0316
+OOPS_STATS oops::ModelData::modelData                          :         0.41       4            0.1026
+OOPS_STATS oops::ModelData::~ModelData                         :         0.03       4            0.0077
+OOPS_STATS oops::ObsAuxControl::ObsAuxControl                  :      6698.21     320           20.9319
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsAuxControl::print                          :         5.66     384            0.0147
+OOPS_STATS oops::ObsAuxControl::requiredHdiagnostics           :         0.03     192            0.0002
+OOPS_STATS oops::ObsAuxControl::requiredVars                   :         0.14     640            0.0002
+OOPS_STATS oops::ObsAuxControl::write                          :       648.54      64           10.1335
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsAuxControl::~ObsAuxControl                 :         3.05     320            0.0095
+OOPS_STATS oops::ObsAuxCovariance::ObsAuxCovariance            :       552.08      64            8.6263
+OOPS_STATS oops::ObsAuxCovariance::inverseMultiply             :         3.25    6528            0.0005
+OOPS_STATS oops::ObsAuxCovariance::linearize                   :       321.79     128            2.5140
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsAuxCovariance::multiply                    :         6.84    6528            0.0010
+OOPS_STATS oops::ObsAuxCovariance::preconditioner              :         0.15     128            0.0012
+OOPS_STATS oops::ObsAuxCovariance::write                       :        73.72      64            1.1519
+OOPS_STATS oops::ObsAuxCovariance::~ObsAuxCovariance           :         0.14      64            0.0021
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsAuxIncrement::ObsAuxIncrement              :       214.41   28224            0.0076
+OOPS_STATS oops::ObsAuxIncrement::axpy                         :        84.80  176000            0.0005
+OOPS_STATS oops::ObsAuxIncrement::diff                         :         0.27     320            0.0009
+OOPS_STATS oops::ObsAuxIncrement::dot_product_with             :        69.94  189376            0.0004
+OOPS_STATS oops::ObsAuxIncrement::operator*=                   :         5.29   12672            0.0004
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsAuxIncrement::operator+=                   :        11.53   19200            0.0006
+OOPS_STATS oops::ObsAuxIncrement::operator=                    :         7.81    6912            0.0011
+OOPS_STATS oops::ObsAuxIncrement::print                        :        16.00     832            0.0192
+OOPS_STATS oops::ObsAuxIncrement::serialSize                   :         2.40   56448            0.0000
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsAuxIncrement::zero                         :         3.53    6528            0.0005
+OOPS_STATS oops::ObsAuxIncrement::~ObsAuxIncrement             :        22.54   28224            0.0008
+OOPS_STATS oops::ObsAuxPreconditioner::multiply                :         1.60    6528            0.0002
+OOPS_STATS oops::ObsAuxPreconditioner::~ObsAuxPreconditioner   :         0.06     382            0.0002
+OOPS_STATS oops::ObsDataVector::ObsDataVector                  :       119.38     319            0.3742
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsDataVector::mask                           :         0.12     192            0.0006
+OOPS_STATS oops::ObsDataVector::operator=                      :         0.47     192            0.0024
+OOPS_STATS oops::ObsDataVector::print                          :      1075.40     192            5.6010
+OOPS_STATS oops::ObsDataVector::save                           :       121.56     384            0.3166
+OOPS_STATS oops::ObsDataVector::~ObsDataVector                 :         0.35     319            0.0011
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsDiagnostics::ObsDiagnostics                :        29.49     192            0.1536
+OOPS_STATS oops::ObsDiagnostics::~ObsDiagnostics               :         5.02     192            0.0261
+OOPS_STATS oops::ObsError::getRMSE                             :        23.18     165            0.1405
+OOPS_STATS oops::ObsError::inverseMultiply                     :         3.54    6592            0.0005
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsError::obserrors                           :         1.57     357            0.0044
+OOPS_STATS oops::ObsError::update                              :        55.89     192            0.2911
+OOPS_STATS oops::ObsError::~ObsError                           :         0.37      64            0.0058
+OOPS_STATS oops::ObsOperator::abi_g16::ObsOperator             :       217.59       3           72.5310
+OOPS_STATS oops::ObsOperator::abi_g16::computeReducedVars      :         0.40       5            0.0807
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::abi_g16::locations               :         0.44       5            0.0878
+OOPS_STATS oops::ObsOperator::abi_g16::requiredVars            :         0.00       5            0.0010
+OOPS_STATS oops::ObsOperator::abi_g16::simulateObs             :      2287.38       3          762.4587
+OOPS_STATS oops::ObsOperator::abi_g16::~ObsOperator            :         0.10       3            0.0324
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::abi_g18::ObsOperator             :        10.71       3            3.5693
+OOPS_STATS oops::ObsOperator::abi_g18::computeReducedVars      :         0.36       5            0.0724
+OOPS_STATS oops::ObsOperator::abi_g18::locations               :         0.17       5            0.0347
+OOPS_STATS oops::ObsOperator::abi_g18::requiredVars            :         0.00       5            0.0005
+OOPS_STATS oops::ObsOperator::abi_g18::simulateObs             :        21.66       3            7.2201
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::abi_g18::~ObsOperator            :         0.03       3            0.0114
+OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_181::O :         0.07       3            0.0238
+OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_181::c :         0.03       5            0.0061
+OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_181::l :         0.15       5            0.0298
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_181::r :         0.00       5            0.0010
+OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_181::s :         0.01       3            0.0041
+OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_181::~ :         0.01       3            0.0036
+OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_183::O :         0.04       3            0.0141
+OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_183::c :         0.03       5            0.0061
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_183::l :         0.16       5            0.0318
+OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_183::r :         0.00       5            0.0006
+OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_183::s :         0.01       3            0.0027
+OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_183::~ :         0.01       3            0.0018
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_187::O :         0.04       3            0.0139
+OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_187::c :         0.03       5            0.0058
+OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_187::l :         0.14       5            0.0286
+OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_187::r :         0.00       5            0.0006
+OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_187::s :         0.01       3            0.0029
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_187::~ :         0.00       3            0.0017
+OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_181: :         0.04       3            0.0138
+OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_181: :         0.04       5            0.0072
+OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_181: :         0.14       5            0.0289
+OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_181: :         0.00       5            0.0005
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_181: :         0.01       3            0.0030
+OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_181: :         0.00       3            0.0016
+OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_183: :         0.04       3            0.0132
+OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_183: :         0.03       5            0.0062
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_183: :         0.16       5            0.0316
+OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_183: :         0.00       5            0.0005
+OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_183: :         0.01       3            0.0025
+OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_183: :         0.01       3            0.0020
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_187: :         0.05       3            0.0153
+OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_187: :         0.03       5            0.0065
+OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_187: :         0.15       5            0.0295
+OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_187: :         0.00       5            0.0005
+OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_187: :         0.01       3            0.0027
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_187: :         0.00       3            0.0016
+OOPS_STATS oops::ObsOperator::adpsfc_stationPressure_181::ObsO :         0.20       3            0.0650
+OOPS_STATS oops::ObsOperator::adpsfc_stationPressure_181::comp :         0.07       5            0.0135
+OOPS_STATS oops::ObsOperator::adpsfc_stationPressure_181::loca :         0.14       5            0.0286
+OOPS_STATS oops::ObsOperator::adpsfc_stationPressure_181::requ :         0.00       5            0.0008
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::adpsfc_stationPressure_181::simu :         0.20       3            0.0664
+OOPS_STATS oops::ObsOperator::adpsfc_stationPressure_181::~Obs :         0.03       3            0.0085
+OOPS_STATS oops::ObsOperator::adpsfc_stationPressure_187::ObsO :         0.16       3            0.0544
+OOPS_STATS oops::ObsOperator::adpsfc_stationPressure_187::comp :         0.06       5            0.0129
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::adpsfc_stationPressure_187::loca :         0.14       5            0.0275
+OOPS_STATS oops::ObsOperator::adpsfc_stationPressure_187::requ :         0.00       5            0.0005
+OOPS_STATS oops::ObsOperator::adpsfc_stationPressure_187::simu :         0.15       3            0.0499
+OOPS_STATS oops::ObsOperator::adpsfc_stationPressure_187::~Obs :         0.02       3            0.0074
+OOPS_STATS oops::ObsOperator::adpsfc_winds_281::ObsOperator    :         0.31       3            0.1020
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::adpsfc_winds_281::computeReduced :         0.05       5            0.0096
+OOPS_STATS oops::ObsOperator::adpsfc_winds_281::locations      :         0.14       5            0.0287
+OOPS_STATS oops::ObsOperator::adpsfc_winds_281::requiredVars   :         0.01       5            0.0011
+OOPS_STATS oops::ObsOperator::adpsfc_winds_281::simulateObs    :         0.08       3            0.0271
+OOPS_STATS oops::ObsOperator::adpsfc_winds_281::~ObsOperator   :         0.01       3            0.0025
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::adpsfc_winds_284::ObsOperator    :         0.29       3            0.0979
+OOPS_STATS oops::ObsOperator::adpsfc_winds_284::computeReduced :         0.05       5            0.0105
+OOPS_STATS oops::ObsOperator::adpsfc_winds_284::locations      :         0.15       5            0.0310
+OOPS_STATS oops::ObsOperator::adpsfc_winds_284::requiredVars   :         0.00       5            0.0004
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::adpsfc_winds_284::simulateObs    :         0.07       3            0.0236
+OOPS_STATS oops::ObsOperator::adpsfc_winds_284::~ObsOperator   :         0.01       3            0.0024
+OOPS_STATS oops::ObsOperator::adpsfc_winds_287::ObsOperator    :         0.29       3            0.0974
+OOPS_STATS oops::ObsOperator::adpsfc_winds_287::computeReduced :         0.05       5            0.0099
+OOPS_STATS oops::ObsOperator::adpsfc_winds_287::locations      :         0.14       5            0.0280
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::adpsfc_winds_287::requiredVars   :         0.00       5            0.0004
+OOPS_STATS oops::ObsOperator::adpsfc_winds_287::simulateObs    :         0.07       3            0.0244
+OOPS_STATS oops::ObsOperator::adpsfc_winds_287::~ObsOperator   :         0.01       3            0.0021
+OOPS_STATS oops::ObsOperator::adpupa_airTemperature_120::ObsOp :       362.17       3          120.7239
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::adpupa_airTemperature_120::compu :         0.27       5            0.0548
+OOPS_STATS oops::ObsOperator::adpupa_airTemperature_120::locat :         0.75       5            0.1503
+OOPS_STATS oops::ObsOperator::adpupa_airTemperature_120::requi :         0.01       5            0.0012
+OOPS_STATS oops::ObsOperator::adpupa_airTemperature_120::simul :        17.93       3            5.9772
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::adpupa_airTemperature_120::~ObsO :         0.05       3            0.0163
+OOPS_STATS oops::ObsOperator::adpupa_airTemperature_132::ObsOp :         0.27       3            0.0899
+OOPS_STATS oops::ObsOperator::adpupa_airTemperature_132::compu :         0.04       5            0.0075
+OOPS_STATS oops::ObsOperator::adpupa_airTemperature_132::locat :         0.28       5            0.0559
+OOPS_STATS oops::ObsOperator::adpupa_airTemperature_132::requi :         0.00       5            0.0010
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::adpupa_airTemperature_132::simul :         0.07       3            0.0237
+OOPS_STATS oops::ObsOperator::adpupa_airTemperature_132::~ObsO :         0.02       3            0.0054
+OOPS_STATS oops::ObsOperator::adpupa_specificHumidity_120::Obs :         0.21       3            0.0714
+OOPS_STATS oops::ObsOperator::adpupa_specificHumidity_120::com :         0.04       5            0.0078
+OOPS_STATS oops::ObsOperator::adpupa_specificHumidity_120::loc :         0.37       5            0.0749
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::adpupa_specificHumidity_120::req :         0.00       5            0.0005
+OOPS_STATS oops::ObsOperator::adpupa_specificHumidity_120::sim :         0.67       3            0.2218
+OOPS_STATS oops::ObsOperator::adpupa_specificHumidity_120::~Ob :         0.01       3            0.0038
+OOPS_STATS oops::ObsOperator::adpupa_specificHumidity_132::Obs :         0.21       3            0.0690
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::adpupa_specificHumidity_132::com :         0.04       5            0.0070
+OOPS_STATS oops::ObsOperator::adpupa_specificHumidity_132::loc :         0.16       5            0.0322
+OOPS_STATS oops::ObsOperator::adpupa_specificHumidity_132::req :         0.00       5            0.0004
+OOPS_STATS oops::ObsOperator::adpupa_specificHumidity_132::sim :         0.05       3            0.0171
+OOPS_STATS oops::ObsOperator::adpupa_specificHumidity_132::~Ob :         0.01       3            0.0031
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::adpupa_stationPressure_120::ObsO :       227.08       3           75.6934
+OOPS_STATS oops::ObsOperator::adpupa_stationPressure_120::comp :         0.06       5            0.0124
+OOPS_STATS oops::ObsOperator::adpupa_stationPressure_120::loca :         0.16       5            0.0320
+OOPS_STATS oops::ObsOperator::adpupa_stationPressure_120::requ :         0.00       5            0.0009
+OOPS_STATS oops::ObsOperator::adpupa_stationPressure_120::simu :        28.98       3            9.6601
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::adpupa_stationPressure_120::~Obs :         0.04       3            0.0149
+OOPS_STATS oops::ObsOperator::adpupa_winds_220::ObsOperator    :         0.37       3            0.1226
+OOPS_STATS oops::ObsOperator::adpupa_winds_220::computeReduced :         0.04       5            0.0087
+OOPS_STATS oops::ObsOperator::adpupa_winds_220::locations      :         0.29       5            0.0582
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::adpupa_winds_220::requiredVars   :         0.00       5            0.0006
+OOPS_STATS oops::ObsOperator::adpupa_winds_220::simulateObs    :         0.58       3            0.1942
+OOPS_STATS oops::ObsOperator::adpupa_winds_220::~ObsOperator   :         0.01       3            0.0033
+OOPS_STATS oops::ObsOperator::adpupa_winds_232::ObsOperator    :         0.38       3            0.1268
+OOPS_STATS oops::ObsOperator::adpupa_winds_232::computeReduced :         0.04       5            0.0082
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::adpupa_winds_232::locations      :         0.15       5            0.0309
+OOPS_STATS oops::ObsOperator::adpupa_winds_232::requiredVars   :         0.00       5            0.0005
+OOPS_STATS oops::ObsOperator::adpupa_winds_232::simulateObs    :         0.05       3            0.0175
+OOPS_STATS oops::ObsOperator::adpupa_winds_232::~ObsOperator   :         0.01       3            0.0030
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::aircar_airTemperature_133::ObsOp :         0.31       3            0.1030
+OOPS_STATS oops::ObsOperator::aircar_airTemperature_133::compu :         0.03       5            0.0067
+OOPS_STATS oops::ObsOperator::aircar_airTemperature_133::locat :         0.16       5            0.0320
+OOPS_STATS oops::ObsOperator::aircar_airTemperature_133::requi :         0.00       5            0.0005
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::aircar_airTemperature_133::simul :         0.14       3            0.0463
+OOPS_STATS oops::ObsOperator::aircar_airTemperature_133::~ObsO :         0.01       3            0.0026
+OOPS_STATS oops::ObsOperator::aircar_specificHumidity_133::Obs :         0.30       3            0.1004
+OOPS_STATS oops::ObsOperator::aircar_specificHumidity_133::com :         0.03       5            0.0068
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::aircar_specificHumidity_133::loc :         0.16       5            0.0323
+OOPS_STATS oops::ObsOperator::aircar_specificHumidity_133::req :         0.00       5            0.0004
+OOPS_STATS oops::ObsOperator::aircar_specificHumidity_133::sim :         0.06       3            0.0186
+OOPS_STATS oops::ObsOperator::aircar_specificHumidity_133::~Ob :         0.01       3            0.0028
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::aircar_winds_233::ObsOperator    :         0.28       3            0.0936
+OOPS_STATS oops::ObsOperator::aircar_winds_233::computeReduced :         0.04       5            0.0085
+OOPS_STATS oops::ObsOperator::aircar_winds_233::locations      :         0.15       5            0.0310
+OOPS_STATS oops::ObsOperator::aircar_winds_233::requiredVars   :         0.00       5            0.0004
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::aircar_winds_233::simulateObs    :         0.06       3            0.0187
+OOPS_STATS oops::ObsOperator::aircar_winds_233::~ObsOperator   :         0.01       3            0.0032
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_130::ObsOp :         0.21       3            0.0712
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::aircft_airTemperature_130::compu :         0.04       5            0.0070
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_130::locat :         0.15       5            0.0307
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_130::requi :         0.00       5            0.0003
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_130::simul :         0.05       3            0.0162
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_130::~ObsO :         0.01       3            0.0025
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::aircft_airTemperature_131::ObsOp :         0.22       3            0.0735
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_131::compu :         0.04       5            0.0070
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_131::locat :         0.16       5            0.0310
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::aircft_airTemperature_131::requi :         0.00       5            0.0004
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_131::simul :         0.05       3            0.0160
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_131::~ObsO :         0.01       3            0.0025
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_134::ObsOp :         0.22       3            0.0740
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::aircft_airTemperature_134::compu :         0.03       5            0.0069
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_134::locat :         0.16       5            0.0318
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_134::requi :         0.00       5            0.0002
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_134::simul :         0.05       3            0.0175
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_134::~ObsO :         0.01       3            0.0025
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::aircft_airTemperature_135::ObsOp :         0.21       3            0.0696
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_135::compu :         0.03       5            0.0065
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_135::locat :         0.15       5            0.0305
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_135::requi :         0.00       5            0.0003
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::aircft_airTemperature_135::simul :         0.05       3            0.0155
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_135::~ObsO :         0.01       3            0.0026
+OOPS_STATS oops::ObsOperator::aircft_specificHumidity_134::Obs :         0.22       3            0.0725
+OOPS_STATS oops::ObsOperator::aircft_specificHumidity_134::com :         0.04       5            0.0076
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::aircft_specificHumidity_134::loc :         0.17       5            0.0341
+OOPS_STATS oops::ObsOperator::aircft_specificHumidity_134::req :         0.00       5            0.0004
+OOPS_STATS oops::ObsOperator::aircft_specificHumidity_134::sim :         0.05       3            0.0166
+OOPS_STATS oops::ObsOperator::aircft_specificHumidity_134::~Ob :         0.01       3            0.0023
+OOPS_STATS oops::ObsOperator::aircft_winds_230::ObsOperator    :         0.26       3            0.0852
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::aircft_winds_230::computeReduced :         0.06       5            0.0128
+OOPS_STATS oops::ObsOperator::aircft_winds_230::locations      :         0.15       5            0.0308
+OOPS_STATS oops::ObsOperator::aircft_winds_230::requiredVars   :         0.00       5            0.0004
+OOPS_STATS oops::ObsOperator::aircft_winds_230::simulateObs    :         0.05       3            0.0172
+OOPS_STATS oops::ObsOperator::aircft_winds_230::~ObsOperator   :         0.01       3            0.0028
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::aircft_winds_231::ObsOperator    :         0.26       3            0.0867
+OOPS_STATS oops::ObsOperator::aircft_winds_231::computeReduced :         0.04       5            0.0084
+OOPS_STATS oops::ObsOperator::aircft_winds_231::locations      :         0.16       5            0.0318
+OOPS_STATS oops::ObsOperator::aircft_winds_231::requiredVars   :         0.00       5            0.0004
+OOPS_STATS oops::ObsOperator::aircft_winds_231::simulateObs    :         0.05       3            0.0163
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::aircft_winds_231::~ObsOperator   :         0.01       3            0.0025
+OOPS_STATS oops::ObsOperator::aircft_winds_234::ObsOperator    :         0.25       3            0.0834
+OOPS_STATS oops::ObsOperator::aircft_winds_234::computeReduced :         0.04       5            0.0084
+OOPS_STATS oops::ObsOperator::aircft_winds_234::locations      :         0.17       5            0.0333
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::aircft_winds_234::requiredVars   :         0.00       5            0.0004
+OOPS_STATS oops::ObsOperator::aircft_winds_234::simulateObs    :         0.05       3            0.0173
+OOPS_STATS oops::ObsOperator::aircft_winds_234::~ObsOperator   :         0.01       3            0.0023
+OOPS_STATS oops::ObsOperator::aircft_winds_235::ObsOperator    :         0.26       3            0.0864
+OOPS_STATS oops::ObsOperator::aircft_winds_235::computeReduced :         0.04       5            0.0084
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::aircft_winds_235::locations      :         0.16       5            0.0319
+OOPS_STATS oops::ObsOperator::aircft_winds_235::requiredVars   :         0.00       5            0.0003
+OOPS_STATS oops::ObsOperator::aircft_winds_235::simulateObs    :         0.07       3            0.0245
+OOPS_STATS oops::ObsOperator::aircft_winds_235::~ObsOperator   :         0.01       3            0.0024
+OOPS_STATS oops::ObsOperator::amsua_metop-b::ObsOperator       :        61.58       3           20.5253
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::amsua_metop-b::computeReducedVar :         0.44       5            0.0878
+OOPS_STATS oops::ObsOperator::amsua_metop-b::locations         :         0.16       5            0.0311
+OOPS_STATS oops::ObsOperator::amsua_metop-b::requiredVars      :         0.00       5            0.0003
+OOPS_STATS oops::ObsOperator::amsua_metop-b::simulateObs       :       152.08       3           50.6920
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::amsua_metop-b::~ObsOperator      :         0.03       3            0.0106
+OOPS_STATS oops::ObsOperator::amsua_metop-c::ObsOperator       :         4.44       3            1.4799
+OOPS_STATS oops::ObsOperator::amsua_metop-c::computeReducedVar :         0.45       5            0.0906
+OOPS_STATS oops::ObsOperator::amsua_metop-c::locations         :         0.16       5            0.0316
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::amsua_metop-c::requiredVars      :         0.00       5            0.0003
+OOPS_STATS oops::ObsOperator::amsua_metop-c::simulateObs       :       193.70       3           64.5668
+OOPS_STATS oops::ObsOperator::amsua_metop-c::~ObsOperator      :         0.03       3            0.0114
+OOPS_STATS oops::ObsOperator::amsua_n19::ObsOperator           :       164.19       3           54.7291
+OOPS_STATS oops::ObsOperator::amsua_n19::computeReducedVars    :         0.39       5            0.0784
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::amsua_n19::locations             :         0.15       5            0.0305
+OOPS_STATS oops::ObsOperator::amsua_n19::requiredVars          :         0.00       5            0.0003
+OOPS_STATS oops::ObsOperator::amsua_n19::simulateObs           :       167.28       3           55.7614
+OOPS_STATS oops::ObsOperator::amsua_n19::~ObsOperator          :         0.04       3            0.0123
+OOPS_STATS oops::ObsOperator::atms_n20::ObsOperator            :         4.05       3            1.3511
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::atms_n20::computeReducedVars     :         0.44       5            0.0874
+OOPS_STATS oops::ObsOperator::atms_n20::locations              :         0.16       5            0.0328
+OOPS_STATS oops::ObsOperator::atms_n20::requiredVars           :         0.00       5            0.0003
+OOPS_STATS oops::ObsOperator::atms_n20::simulateObs            :       188.86       3           62.9549
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::atms_n20::~ObsOperator           :         0.03       3            0.0103
+OOPS_STATS oops::ObsOperator::atms_n21::ObsOperator            :         3.39       3            1.1296
+OOPS_STATS oops::ObsOperator::atms_n21::computeReducedVars     :         0.51       5            0.1017
+OOPS_STATS oops::ObsOperator::atms_n21::locations              :         0.20       5            0.0400
+OOPS_STATS oops::ObsOperator::atms_n21::requiredVars           :         0.00       5            0.0003
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::atms_n21::simulateObs            :      1979.33       3          659.7781
+OOPS_STATS oops::ObsOperator::atms_n21::~ObsOperator           :         0.03       3            0.0112
+OOPS_STATS oops::ObsOperator::atms_npp::ObsOperator            :         4.08       3            1.3607
+OOPS_STATS oops::ObsOperator::atms_npp::computeReducedVars     :         0.49       5            0.0983
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::atms_npp::locations              :         0.20       5            0.0399
+OOPS_STATS oops::ObsOperator::atms_npp::requiredVars           :         0.00       5            0.0004
+OOPS_STATS oops::ObsOperator::atms_npp::simulateObs            :      1668.85       3          556.2828
+OOPS_STATS oops::ObsOperator::atms_npp::~ObsOperator           :         0.04       3            0.0120
+OOPS_STATS oops::ObsOperator::iasi_metop-b::ObsOperator        :       110.02       3           36.6740
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::iasi_metop-b::computeReducedVars :         0.33       5            0.0651
+OOPS_STATS oops::ObsOperator::iasi_metop-b::locations          :         0.20       5            0.0395
+OOPS_STATS oops::ObsOperator::iasi_metop-b::requiredVars       :         0.00       5            0.0007
+OOPS_STATS oops::ObsOperator::iasi_metop-b::simulateObs        :      3664.94       3         1221.6455
+OOPS_STATS oops::ObsOperator::iasi_metop-b::~ObsOperator       :         0.03       3            0.0098
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::iasi_metop-c::ObsOperator        :       135.43       3           45.1431
+OOPS_STATS oops::ObsOperator::iasi_metop-c::computeReducedVars :         0.35       5            0.0700
+OOPS_STATS oops::ObsOperator::iasi_metop-c::locations          :         0.20       5            0.0395
+OOPS_STATS oops::ObsOperator::iasi_metop-c::requiredVars       :         0.00       5            0.0009
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::iasi_metop-c::simulateObs        :      3629.01       3         1209.6714
+OOPS_STATS oops::ObsOperator::iasi_metop-c::~ObsOperator       :        26.77       3            8.9228
+OOPS_STATS oops::ObsOperator::msonet_airTemperatureAt2M_188::O :         0.05       3            0.0164
+OOPS_STATS oops::ObsOperator::msonet_airTemperatureAt2M_188::c :         0.03       5            0.0059
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::msonet_airTemperatureAt2M_188::l :         0.20       5            0.0395
+OOPS_STATS oops::ObsOperator::msonet_airTemperatureAt2M_188::r :         0.00       5            0.0008
+OOPS_STATS oops::ObsOperator::msonet_airTemperatureAt2M_188::s :         0.01       3            0.0030
+OOPS_STATS oops::ObsOperator::msonet_airTemperatureAt2M_188::~ :         0.01       3            0.0018
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::msonet_specificHumidityAt2M_188: :         0.05       3            0.0154
+OOPS_STATS oops::ObsOperator::msonet_specificHumidityAt2M_188: :         0.03       5            0.0061
+OOPS_STATS oops::ObsOperator::msonet_specificHumidityAt2M_188: :         0.18       5            0.0362
+OOPS_STATS oops::ObsOperator::msonet_specificHumidityAt2M_188: :         0.00       5            0.0008
+OOPS_STATS oops::ObsOperator::msonet_specificHumidityAt2M_188: :         0.01       3            0.0031
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::msonet_specificHumidityAt2M_188: :         0.00       3            0.0016
+OOPS_STATS oops::ObsOperator::msonet_stationPressure_188::ObsO :         0.18       3            0.0605
+OOPS_STATS oops::ObsOperator::msonet_stationPressure_188::comp :         0.06       5            0.0114
+OOPS_STATS oops::ObsOperator::msonet_stationPressure_188::loca :         0.16       5            0.0326
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::msonet_stationPressure_188::requ :         0.00       5            0.0007
+OOPS_STATS oops::ObsOperator::msonet_stationPressure_188::simu :         0.20       3            0.0668
+OOPS_STATS oops::ObsOperator::msonet_stationPressure_188::~Obs :         0.02       3            0.0070
+OOPS_STATS oops::ObsOperator::msonet_winds_288::ObsOperator    :         0.31       3            0.1039
+OOPS_STATS oops::ObsOperator::msonet_winds_288::computeReduced :         0.05       5            0.0098
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::msonet_winds_288::locations      :         0.16       5            0.0320
+OOPS_STATS oops::ObsOperator::msonet_winds_288::requiredVars   :         0.01       5            0.0010
+OOPS_STATS oops::ObsOperator::msonet_winds_288::simulateObs    :         0.08       3            0.0271
+OOPS_STATS oops::ObsOperator::msonet_winds_288::~ObsOperator   :         0.01       3            0.0024
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::proflr_winds_227::ObsOperator    :         0.29       3            0.0961
+OOPS_STATS oops::ObsOperator::proflr_winds_227::computeReduced :         0.04       5            0.0089
+OOPS_STATS oops::ObsOperator::proflr_winds_227::locations      :         0.15       5            0.0303
+OOPS_STATS oops::ObsOperator::proflr_winds_227::requiredVars   :         0.00       5            0.0004
+OOPS_STATS oops::ObsOperator::proflr_winds_227::simulateObs    :         0.06       3            0.0189
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::proflr_winds_227::~ObsOperator   :         0.01       3            0.0025
+OOPS_STATS oops::ObsOperator::rassda_airTemperature_126::ObsOp :         0.21       3            0.0694
+OOPS_STATS oops::ObsOperator::rassda_airTemperature_126::compu :         0.04       5            0.0073
+OOPS_STATS oops::ObsOperator::rassda_airTemperature_126::locat :         0.15       5            0.0310
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::rassda_airTemperature_126::requi :         0.00       5            0.0004
+OOPS_STATS oops::ObsOperator::rassda_airTemperature_126::simul :         0.09       3            0.0306
+OOPS_STATS oops::ObsOperator::rassda_airTemperature_126::~ObsO :         0.01       3            0.0021
+OOPS_STATS oops::ObsOperator::refl10cm::ObsOperator            :         0.37       3            0.1218
+OOPS_STATS oops::ObsOperator::refl10cm::computeReducedVars     :         0.04       5            0.0086
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::refl10cm::locations              :         0.33       5            0.0670
+OOPS_STATS oops::ObsOperator::refl10cm::requiredVars           :         0.00       5            0.0003
+OOPS_STATS oops::ObsOperator::refl10cm::simulateObs            :         0.23       3            0.0757
+OOPS_STATS oops::ObsOperator::refl10cm::~ObsOperator           :         0.01       3            0.0022
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::satwnd_winds_245_270::ObsOperato :         0.27       3            0.0887
+OOPS_STATS oops::ObsOperator::satwnd_winds_245_270::computeRed :         0.05       5            0.0091
+OOPS_STATS oops::ObsOperator::satwnd_winds_245_270::locations  :         0.15       5            0.0292
+OOPS_STATS oops::ObsOperator::satwnd_winds_245_270::requiredVa :         0.00       5            0.0005
+OOPS_STATS oops::ObsOperator::satwnd_winds_245_270::simulateOb :         0.07       3            0.0243
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::satwnd_winds_245_270::~ObsOperat :         0.01       3            0.0023
+OOPS_STATS oops::ObsOperator::satwnd_winds_245_272::ObsOperato :         0.26       3            0.0879
+OOPS_STATS oops::ObsOperator::satwnd_winds_245_272::computeRed :         0.04       5            0.0087
+OOPS_STATS oops::ObsOperator::satwnd_winds_245_272::locations  :         0.16       5            0.0310
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::satwnd_winds_245_272::requiredVa :         0.00       5            0.0004
+OOPS_STATS oops::ObsOperator::satwnd_winds_245_272::simulateOb :         0.07       3            0.0235
+OOPS_STATS oops::ObsOperator::satwnd_winds_245_272::~ObsOperat :         0.01       3            0.0019
+OOPS_STATS oops::ObsOperator::satwnd_winds_246_270::ObsOperato :         0.26       3            0.0876
+OOPS_STATS oops::ObsOperator::satwnd_winds_246_270::computeRed :         0.04       5            0.0084
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::satwnd_winds_246_270::locations  :         0.14       5            0.0288
+OOPS_STATS oops::ObsOperator::satwnd_winds_246_270::requiredVa :         0.00       5            0.0004
+OOPS_STATS oops::ObsOperator::satwnd_winds_246_270::simulateOb :         0.06       3            0.0200
+OOPS_STATS oops::ObsOperator::satwnd_winds_246_270::~ObsOperat :         0.01       3            0.0020
+OOPS_STATS oops::ObsOperator::satwnd_winds_246_272::ObsOperato :         0.27       3            0.0892
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::satwnd_winds_246_272::computeRed :         0.04       5            0.0089
+OOPS_STATS oops::ObsOperator::satwnd_winds_246_272::locations  :         0.14       5            0.0280
+OOPS_STATS oops::ObsOperator::satwnd_winds_246_272::requiredVa :         0.00       5            0.0003
+OOPS_STATS oops::ObsOperator::satwnd_winds_246_272::simulateOb :         0.06       3            0.0192
+OOPS_STATS oops::ObsOperator::satwnd_winds_246_272::~ObsOperat :         0.01       3            0.0020
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::satwnd_winds_247_270::ObsOperato :         0.27       3            0.0899
+OOPS_STATS oops::ObsOperator::satwnd_winds_247_270::computeRed :         0.04       5            0.0089
+OOPS_STATS oops::ObsOperator::satwnd_winds_247_270::locations  :         0.14       5            0.0286
+OOPS_STATS oops::ObsOperator::satwnd_winds_247_270::requiredVa :         0.00       5            0.0004
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::satwnd_winds_247_270::simulateOb :         0.06       3            0.0203
+OOPS_STATS oops::ObsOperator::satwnd_winds_247_270::~ObsOperat :         0.01       3            0.0024
+OOPS_STATS oops::ObsOperator::satwnd_winds_247_272::ObsOperato :         0.27       3            0.0914
+OOPS_STATS oops::ObsOperator::satwnd_winds_247_272::computeRed :         0.05       5            0.0095
+OOPS_STATS oops::ObsOperator::satwnd_winds_247_272::locations  :         0.14       5            0.0284
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::satwnd_winds_247_272::requiredVa :         0.00       5            0.0004
+OOPS_STATS oops::ObsOperator::satwnd_winds_247_272::simulateOb :         0.06       3            0.0192
+OOPS_STATS oops::ObsOperator::satwnd_winds_247_272::~ObsOperat :         0.01       3            0.0023
+OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_180::O :         0.05       3            0.0163
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_180::c :         0.03       5            0.0064
+OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_180::l :         0.17       5            0.0333
+OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_180::r :         0.00       5            0.0006
+OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_180::s :         0.01       3            0.0025
+OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_180::~ :         0.01       3            0.0021
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_182::O :         0.05       3            0.0154
+OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_182::c :         0.03       5            0.0063
+OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_182::l :         0.16       5            0.0323
+OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_182::r :         0.00       5            0.0003
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_182::s :         0.01       3            0.0026
+OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_182::~ :         0.01       3            0.0017
+OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_183::O :         0.04       3            0.0150
+OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_183::c :         0.03       5            0.0064
+OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_183::l :         0.16       5            0.0318
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_183::r :         0.00       5            0.0003
+OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_183::s :         0.01       3            0.0027
+OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_183::~ :         0.00       3            0.0013
+OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_180: :         0.04       3            0.0149
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_180: :         0.03       5            0.0064
+OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_180: :         0.16       5            0.0311
+OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_180: :         0.00       5            0.0003
+OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_180: :         0.01       3            0.0027
+OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_180: :         0.00       3            0.0017
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_182: :         0.04       3            0.0143
+OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_182: :         0.03       5            0.0065
+OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_182: :         0.16       5            0.0318
+OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_182: :         0.00       5            0.0003
+OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_182: :         0.01       3            0.0027
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_182: :         0.01       3            0.0019
+OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_183: :         0.04       3            0.0142
+OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_183: :         0.03       5            0.0064
+OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_183: :         0.16       5            0.0317
+OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_183: :         0.00       5            0.0004
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_183: :         0.01       3            0.0028
+OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_183: :         0.00       3            0.0014
+OOPS_STATS oops::ObsOperator::sfcshp_stationPressure_180::ObsO :         0.17       3            0.0572
+OOPS_STATS oops::ObsOperator::sfcshp_stationPressure_180::comp :         0.06       5            0.0125
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::sfcshp_stationPressure_180::loca :         0.16       5            0.0318
+OOPS_STATS oops::ObsOperator::sfcshp_stationPressure_180::requ :         0.00       5            0.0007
+OOPS_STATS oops::ObsOperator::sfcshp_stationPressure_180::simu :         0.14       3            0.0451
+OOPS_STATS oops::ObsOperator::sfcshp_stationPressure_180::~Obs :         0.02       3            0.0059
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::sfcshp_stationPressure_182::ObsO :         0.20       3            0.0652
+OOPS_STATS oops::ObsOperator::sfcshp_stationPressure_182::comp :         0.06       5            0.0118
+OOPS_STATS oops::ObsOperator::sfcshp_stationPressure_182::loca :         0.16       5            0.0315
+OOPS_STATS oops::ObsOperator::sfcshp_stationPressure_182::requ :         0.00       5            0.0003
+OOPS_STATS oops::ObsOperator::sfcshp_stationPressure_182::simu :         0.13       3            0.0446
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::sfcshp_stationPressure_182::~Obs :         0.02       3            0.0065
+OOPS_STATS oops::ObsOperator::sfcshp_winds_280::ObsOperator    :         0.36       3            0.1194
+OOPS_STATS oops::ObsOperator::sfcshp_winds_280::computeReduced :         0.05       5            0.0101
+OOPS_STATS oops::ObsOperator::sfcshp_winds_280::locations      :         0.15       5            0.0293
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::sfcshp_winds_280::requiredVars   :         0.01       5            0.0012
+OOPS_STATS oops::ObsOperator::sfcshp_winds_280::simulateObs    :         0.07       3            0.0250
+OOPS_STATS oops::ObsOperator::sfcshp_winds_280::~ObsOperator   :         0.01       3            0.0025
+OOPS_STATS oops::ObsOperator::sfcshp_winds_282::ObsOperator    :         0.31       3            0.1020
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::sfcshp_winds_282::computeReduced :         0.05       5            0.0102
+OOPS_STATS oops::ObsOperator::sfcshp_winds_282::locations      :         0.15       5            0.0302
+OOPS_STATS oops::ObsOperator::sfcshp_winds_282::requiredVars   :         0.00       5            0.0004
+OOPS_STATS oops::ObsOperator::sfcshp_winds_282::simulateObs    :         0.07       3            0.0239
+OOPS_STATS oops::ObsOperator::sfcshp_winds_282::~ObsOperator   :         0.01       3            0.0024
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::sfcshp_winds_284::ObsOperator    :         0.30       3            0.0996
+OOPS_STATS oops::ObsOperator::sfcshp_winds_284::computeReduced :         0.05       5            0.0095
+OOPS_STATS oops::ObsOperator::sfcshp_winds_284::locations      :         0.15       5            0.0306
+OOPS_STATS oops::ObsOperator::sfcshp_winds_284::requiredVars   :         0.00       5            0.0003
+OOPS_STATS oops::ObsOperator::sfcshp_winds_284::simulateObs    :         0.07       3            0.0229
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::sfcshp_winds_284::~ObsOperator   :         0.01       3            0.0023
+OOPS_STATS oops::ObsSpace::ObsSpace                            :     18596.42      64          290.5691
+OOPS_STATS oops::ObsSpace::obsvariables                        :         0.02     192            0.0001
+OOPS_STATS oops::ObsSpace::save                                :    357928.42      64         5592.6315
+OOPS_STATS oops::ObsSpace::~ObsSpace                           :        10.34      64            0.1615
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsVector::ObsVector                          :        42.64   14309            0.0030
+OOPS_STATS oops::ObsVector::dot_product                        :         6.02     165            0.0365
+OOPS_STATS oops::ObsVector::info                               :       380.34     576            0.6603
+OOPS_STATS oops::ObsVector::operator*=                         :         0.03     192            0.0002
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsVector::operator-=                         :         0.06     192            0.0003
+OOPS_STATS oops::ObsVector::operator=                          :         2.07     384            0.0054
+OOPS_STATS oops::ObsVector::rms                                :        11.23     165            0.0681
+OOPS_STATS oops::ObsVector::save                               :       100.83     576            0.1751
+OOPS_STATS oops::ObsVector::zero                               :         0.85    6592            0.0001
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsVector::~ObsVector                         :        14.29   14309            0.0010
+OOPS_STATS oops::Parameters::deserialize                       :     12843.25    5388            2.3837
+OOPS_STATS oops::Parameters::serialize                         :       159.29    8160            0.0195
+OOPS_STATS oops::ProximitySearch::setGlobalTree                :      8247.80       4         2061.9505
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::Run::execute                                  :   1111359.85       1      1111359.8471
+OOPS_STATS oops::SampledLocations::SampledLocations            :         0.08     448            0.0002
+OOPS_STATS oops::SampledLocations::latitudes                   :         0.02     320            0.0001
+OOPS_STATS oops::SampledLocations::longitudes                  :         0.02     320            0.0001
+OOPS_STATS oops::SampledLocations::times                       :         0.02     320            0.0000
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::SampledLocations::~SampledLocations           :         0.30     896            0.0003
+OOPS_STATS oops::State::State                                  :    195638.07     202          968.5053
+OOPS_STATS oops::State::print                                  :       147.29       6           24.5475
+OOPS_STATS oops::State::toFieldSet                             :       194.47      12           16.2062
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::State::variables                              :         0.00     116            0.0000
+OOPS_STATS oops::State::zero                                   :        16.72      60            0.2787
+OOPS_STATS oops::State::~State                                 :        26.63     202            0.1318
+OOPS_STATS oops::UnstructuredInterpolator::UnstructuredInterpo :      7453.06  162944            0.0457
+OOPS_STATS oops::UnstructuredInterpolator::apply               :       964.55 6287104            0.0002
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::UnstructuredInterpolator::applyAD             :       261.74 6128160            0.0000
+OOPS_STATS oops::VariableChange::VariableChange                :        82.66       5           16.5323
+OOPS_STATS oops::VariableChange::changeVar                     :      2084.90       5          416.9796
+OOPS_STATS oops::VariableChange::~VariableChange               :         0.67       5            0.1343
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS saber::ErrorCovariance::ErrorCovariance             :     25722.35       2        12861.1743
+OOPS_STATS saber::ErrorCovariance::doMultiply                  :    116359.09     102         1140.7754
+OOPS_STATS saber::ErrorCovariance::~ErrorCovariance            :         0.00       2            0.0004
+OOPS_STATS saber::Localization::Localization                   :      4170.55       2         2085.2755
+OOPS_STATS saber::Localization::multiply                       :    144540.63    3060           47.2355
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS saber::Localization::~Localization                  :         0.00       2            0.0003
+OOPS_STATS saber::gsi::StaticCovariance::multiply              :    108956.13     102         1068.1974
+OOPS_STATS saber::gsi::StaticCovariance::~StaticCovariance     :         0.03       2            0.0152
+OOPS_STATS saber::mgbf::Covariance::Covariance                 :      1459.89       2          729.9467
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS saber::mgbf::Covariance::multiply                   :     68057.65    3060           22.2411
+OOPS_STATS saber::mgbf::Covariance::~Covariance                :      3017.90       2         1508.9521
+OOPS_STATS ufo::ObsFilter::ObsFilter                           :       323.72    1768            0.1831
+OOPS_STATS ufo::ObsFilter::checkFilterData                     :         8.98    4730            0.0019
+OOPS_STATS ufo::ObsFilter::postFilter                          :     26604.95    1720           15.4680
+OOPS_STATS ufo::ObsFilter::preProcess                          :      4709.01    1523            3.0919
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS ufo::ObsFilter::priorFilter                         :       464.66    1487            0.3125
+OOPS_STATS ufo::ObsFilter::~ObsFilter                          :        23.93    4232            0.0057
+OOPS_STATS util::Timers::measured                              :   1104034.11       1      1104034.1140
+OOPS_STATS ------------------------------------ Timing Statistics -------------------------------------
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: 
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS ------------------------------------------------------------------------------------------------------------------
+OOPS_STATS ---------------------------------- Parallel Timing Statistics (1936 MPI tasks) -----------------------------------
+OOPS_STATS ------------------------------------------------------------------------------------------------------------------
+OOPS_STATS Name                                                :     min (ms)    max (ms)    avg (ms)     % total   imbal (%)
+OOPS_STATS oops::Covariance::EnsembleCovariance                :    185750.06   186892.43   186203.57       16.75        0.61
+OOPS_STATS oops::Covariance::HybridCovariance                  :    212278.51   212283.49   212280.14       19.10        0.00
+OOPS_STATS oops::Covariance::SABER::multiply                   :    121653.64   121828.41   121711.72       10.95        0.14
+OOPS_STATS oops::Covariance::ensemble::multiply                :    168258.71   168822.15   168619.27       15.17        0.33
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::Covariance::hybrid::multiply                  :    290729.43   291327.68   291110.42       26.19        0.21
+OOPS_STATS oops::Geometry::Geometry                            :     14680.84    15958.79    15218.74        1.37        8.40
+OOPS_STATS oops::GetValues::GetValues                          :      9525.23     9908.53     9678.79        0.87        3.96
+OOPS_STATS oops::GetValues::fillGeoVaLsTL                      :       502.92     7510.77     1285.55        0.12      545.13
+OOPS_STATS oops::Increment::Increment                          :      7809.52    10251.33     9114.16        0.82       26.79
+OOPS_STATS oops::Increment::axpy                               :      2778.00     3271.99     3059.44        0.28       16.15
+OOPS_STATS oops::Increment::diff                               :     22671.69    25562.65    24002.98        2.16       12.04
+OOPS_STATS oops::Increment::dot_product_with                   :      4457.73    12831.98     8754.57        0.79       95.66
+OOPS_STATS oops::Increment::fromFieldSet                       :     17654.53    20449.35    19281.69        1.73       14.49
+OOPS_STATS oops::Increment::operator+=                         :      3851.09     6441.69     5304.87        0.48       48.83
+OOPS_STATS oops::Increment::operator+=(State, Increment)       :      1441.37     1487.89     1462.96        0.13        3.18
+OOPS_STATS oops::Increment::operator=                          :      3051.86     5508.10     4857.79        0.44       50.56
+OOPS_STATS oops::Increment::schur_product_with                 :      5899.30     9920.80     9090.43        0.82       44.24
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::Increment::toFieldSet                         :     13219.43    15561.36    13952.46        1.26       16.79
+OOPS_STATS oops::LinearObsOper::abi_g16::simulateObsAD         :       430.26    10689.99     9867.66        0.89      103.97
+OOPS_STATS oops::LinearObsOper::atms_n21::setTrajectory        :      1162.44     1374.28     1243.73        0.11       17.03
+OOPS_STATS oops::LinearObsOper::iasi_metop-b::simulateObsAD    :     16673.14    16702.80    16695.84        1.50        0.18
+OOPS_STATS oops::LinearObsOper::iasi_metop-c::setTrajectory    :       972.55     3259.26     2325.53        0.21       98.33
+OOPS_STATS oops::LinearObsOper::iasi_metop-c::simulateObsAD    :     16303.80    16308.59    16307.46        1.47        0.03
+OOPS_STATS oops::LinearVariableChange::changeVarAD             :      2727.15     3317.35     3130.86        0.28       18.85
+OOPS_STATS oops::LinearVariableChange::changeVarTL             :      2142.58     4435.19     3079.19        0.28       74.46
+OOPS_STATS oops::LocalInterpolator::preprocess                 :      1119.56     3491.40     2331.52        0.21      101.73
+OOPS_STATS oops::LocalInterpolator::preprocessAD               :       867.32     8344.56     3893.46        0.35      192.05
+OOPS_STATS oops::Localization::Localization                    :      4101.77     4314.17     4185.43        0.38        5.07
+OOPS_STATS oops::Localization::multiply                        :    146074.39   151504.72   147726.77       13.29        3.68
+OOPS_STATS oops::Localization::~Localization                   :      3018.55     3195.07     3127.22        0.28        5.64
+OOPS_STATS oops::ObsAuxControl::ObsAuxControl                  :      6604.77     7240.58     6730.19        0.61        9.45
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::ObsOperator::abi_g16::simulateObs             :      1553.05     2618.26     2211.22        0.20       48.17
+OOPS_STATS oops::ObsOperator::atms_n21::simulateObs            :      1827.31     2170.51     1916.40        0.17       17.91
+OOPS_STATS oops::ObsOperator::atms_npp::simulateObs            :      1483.66     1840.77     1609.51        0.14       22.19
+OOPS_STATS oops::ObsOperator::iasi_metop-b::simulateObs        :      3416.99     3797.21     3523.82        0.32       10.79
+OOPS_STATS oops::ObsOperator::iasi_metop-c::simulateObs        :      3400.82     5836.26     4736.99        0.43       51.41
+OOPS_STATS oops::ObsSpace::ObsSpace                            :     18535.92    18605.25    18585.48        1.67        0.37
+OOPS_STATS oops::ObsSpace::save                                :    357928.42   358583.25   358579.09       32.26        0.18
+OOPS_STATS oops::Parameters::deserialize                       :     12544.91    13392.60    12893.85        1.16        6.57
+OOPS_STATS oops::ProximitySearch::setGlobalTree                :      8158.80     8332.45     8243.17        0.74        2.11
+OOPS_STATS oops::State::State                                  :    195527.07   195810.68   195709.19       17.61        0.14
+OOPS_STATS oops::UnstructuredInterpolator::apply               :       838.87     4443.24     3509.38        0.32      102.71
+OOPS_STATS oops::UnstructuredInterpolator::applyAD             :       237.42     3335.68     2388.76        0.21      129.70
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS oops::VariableChange::changeVar                     :      1207.86     5807.89     3800.71        0.34      121.03
+OOPS_STATS saber::ErrorCovariance::ErrorCovariance             :     25266.21    26407.03    25954.36        2.34        4.40
+OOPS_STATS saber::ErrorCovariance::doMultiply                  :    116317.92   118476.77   117533.63       10.58        1.84
+OOPS_STATS saber::Localization::Localization                   :      4101.74     4314.14     4185.40        0.38        5.07
+OOPS_STATS saber::Localization::multiply                       :    141141.32   147752.91   143228.40       12.89        4.62
+OOPS_STATS saber::gsi::StaticCovariance::multiply              :    108406.71   108993.89   108712.61        9.78        0.54
+OOPS_STATS saber::mgbf::Covariance::Covariance                 :      1285.76     1463.50     1429.53        0.13       12.43
+OOPS_STATS saber::mgbf::Covariance::multiply                   :     63655.78    79621.82    67897.91        6.11       23.51
+OOPS_STATS saber::mgbf::Covariance::~Covariance                :      3017.90     3194.30     3125.70        0.28        5.64
+OOPS_STATS util::Timers::measured                              :   1103708.92  1105722.29  1104754.38       99.40        0.18
+OOPS_STATS oops::Run::execute                                  :   1111301.18  1111477.36  1111425.01      100.00        0.02
+OOPS_STATS ---------------------------------- Parallel Timing Statistics (1936 MPI tasks) -----------------------------------
+
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0: OOPS_STATS Run end                                  - Runtime:   1180.03 sec,  Memory: total: 11997.79 GB, per task: min =     6.04 GB, max =     7.17 GB
+nid003489.dogwood.wcoss2.ncep.noaa.gov 0:  Run: Finishing oops::Variational<FV3JEDI, UFO and IODA observations> with status = 0
+ OOPS Ending   2026-12-12 00:26:50 (UTC+0000)
+PBS: Running epilogue on parent mom node: nid003489...
+nid002036: hostfile_replace_entries: link /root/.ssh/known_hosts to /root/.ssh/known_hosts.old: File exists
+nid002036: update_known_hosts: hostfile_replace_entries failed for /root/.ssh/known_hosts: File exists
+nid002025: hostfile_replace_entries: link /root/.ssh/known_hosts to /root/.ssh/known_hosts.old: File exists
+nid002025: update_known_hosts: hostfile_replace_entries failed for /root/.ssh/known_hosts: File exists
+nid002030: hostfile_replace_entries: link /root/.ssh/known_hosts to /root/.ssh/known_hosts.old: File exists
+nid002030: update_known_hosts: hostfile_replace_entries failed for /root/.ssh/known_hosts: File exists
+nid002374: hostfile_replace_entries: link /root/.ssh/known_hosts to /root/.ssh/known_hosts.old: File exists
+nid002374: update_known_hosts: hostfile_replace_entries failed for /root/.ssh/known_hosts: File exists
+nid002218: hostfile_replace_entries: link /root/.ssh/known_hosts to /root/.ssh/known_hosts.old: File exists
+nid002218: update_known_hosts: hostfile_replace_entries failed for /root/.ssh/known_hosts: File exists
+nid002018: hostfile_replace_entries: link /root/.ssh/known_hosts to /root/.ssh/known_hosts.old: File exists
+nid002018: update_known_hosts: hostfile_replace_entries failed for /root/.ssh/known_hosts: File exists
+nid002021: hostfile_replace_entries: link /root/.ssh/known_hosts to /root/.ssh/known_hosts.old: File exists
+nid002021: update_known_hosts: hostfile_replace_entries failed for /root/.ssh/known_hosts: File exists
+nid002357: hostfile_replace_entries: link /root/.ssh/known_hosts to /root/.ssh/known_hosts.old: File exists
+nid002357: update_known_hosts: hostfile_replace_entries failed for /root/.ssh/known_hosts: File exists
+nid002231: hostfile_replace_entries: link /root/.ssh/known_hosts to /root/.ssh/known_hosts.old: File exists
+nid002231: update_known_hosts: hostfile_replace_entries failed for /root/.ssh/known_hosts: File exists
+nid002361: hostfile_replace_entries: link /root/.ssh/known_hosts to /root/.ssh/known_hosts.old: File exists
+nid002361: update_known_hosts: hostfile_replace_entries failed for /root/.ssh/known_hosts: File exists
+nid002411: hostfile_replace_entries: link /root/.ssh/known_hosts to /root/.ssh/known_hosts.old: File exists
+nid002411: update_known_hosts: hostfile_replace_entries failed for /root/.ssh/known_hosts: File exists
+nid002030: hostfile_replace_entries: link /root/.ssh/known_hosts to /root/.ssh/known_hosts.old: File exists
+nid002030: update_known_hosts: hostfile_replace_entries failed for /root/.ssh/known_hosts: File exists
+##### Job 157059206.dbqs01 - PBS Job Script:
+(Note: Duplicate #PBS entries are a function how PBS interprets and caches the original job script.)
+
+#!/bin/bash
+#PBS -A RRFS-DEV
+#PBS -q dev
+#PBS -l walltime=01:45:00
+#PBS -l select=62:mpiprocs=128:ncpus=128
+#PBS -l place=vscatter:exclhost
+#PBS -N dev-jed-bundle-p1936 
+##PBS -l debug=true
+#PBS -j oe -o dev-jedi-bundle.log
+
+
+#/lfs/h2/emc/da/noscrub/Shun.Liu/rrfs/testD/ufs-srweather-app/regional_workflow/ush/load_modules_run_task.sh run_anal_gsi /lfs/h2/emc/da/noscrub/Shun.Liu/rrfs/testD/ufs-srweather-app/regional_workflow/jobs/JREGIONAL_RUN_ANAL
+
+#source /lfs/h2/emc/lam/noscrub/emc.lam/rrfs/v0.6.9/ufs-srweather-app/env/build_wcoss2_intel.env
+moduledir="/lfs/h2/emc/da/noscrub/Ting.Lei/dr-rdasapp-fork/RDASApp/modulefiles"
+module use $moduledir
+module load RDAS/wcoss2.intel
+export LD_LIBRARY_PATH="${LD_LIBRARY_PATH}:/opt/cray/pe/mpich/8.1.19/ofi/intel/19.0/lib"
+
+
+ulimit -s unlimited
+ulimit -a
+
+echo "start time:"
+date
+
+
+#rundir=/lfs/h2/emc/ptmp/emc.lam/Shun.Liu/anal_conv_gsi_spinup
+rundir=/lfs/h2/emc/da/noscrub/Ting.Lei/dr-rdasapp-fork/RDASApp/build/rrfs-test-na3km/rundir-rrfs_fv3jedi_na3km_2024052701_analysis/
+
+cd $rundir
+
+export OMP_NUM_THREADS=4
+export OMP_PLACES=cores
+export OMP_PROC_BIND=close
+export OMP_STACKSIZE=1G
+export OOPS_TRACE=0
+export OOPS_DEBUG=0
+#last_run=$(ls nodiagwrt_nosat_stdout.* 2>/dev/null | sort -n -t. -k 2 | tail -1)
+
+EXEC=/lfs/h2/emc/da/noscrub/Ting.Lei/dr-jedi-bundle-dev/jedi-bundle/build/bin/fv3jedi_var.x
+export JEDI_LIBS="/lfs/h2/emc/da/noscrub/Ting.Lei/dr-jedi-bundle-dev/jedi-bundle/build/lib64:/lfs/h2/emc/da/noscrub/Ting.Lei/dr-jedi-bundle-dev/jedi-bundle/build/lib"
+# add subproject libs if present:
+# JEDI_LIBS="$JEDI_LIBS:/lfs/.../oops/build/lib64:/lfs/.../saber/build/lib64:/lfs/.../ufo/build/lib64"
+
+# include MKL/compiler runtimes if you linked them:
+module load intel-oneapi-mkl intel-oneapi-compiler  # or whatever sets MKLROOT
+export LD_LIBRARY_PATH="$JEDI_LIBS:$MKLROOT/lib/intel64:$LD_LIBRARY_PATH"
+export MPICH_OFI_STARTUP_CONNECT=1
+
+#cltdeb export MPICH_SHARED_MEM_COLL_OPT=0
+#clt test the "file not found" issue
+#F="/lfs/h2/emc/da/noscrub/Ting.Lei/dr-NA-Ens3Dvar-MGBF/fv3_2024052700_nadomain/data/bkg/20240527.010000.coupler.res"
+#TARGET="$(readlink -f "$F")"
+#mpiexec -n 32 bash -lc "hostname; ls -l '$F' || echo FAIL_link; ls -l '$TARGET' || echo FAIL_target" | sort
+
+
+
+
+
+# make sure mpiexec propagates env (Hydra/PALS understands -env or -genv):
+mpiexec -n 1936 -ppn 32 --cpu-bind core --depth 4 --label \
+  -env LD_LIBRARY_PATH "$LD_LIBRARY_PATH" \
+  $EXEC \
+     analysis_jedibundle.yaml  dev-jedi-bundle.out
+exit
+
+
+##### End of job script
+------------------------------------------------------------------
+
