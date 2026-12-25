@@ -1,0 +1,65 @@
+OOPS_STATS ------------------------------------ Timing Statistics -------------------------------------
+
+OOPS_STATS ------------------------------------------------------------------------------------------------------------------
+OOPS_STATS ---------------------------------- Parallel Timing Statistics (1936 MPI tasks) -----------------------------------
+OOPS_STATS ------------------------------------------------------------------------------------------------------------------
+OOPS_STATS Name                                                :     min (ms)    max (ms)    avg (ms)     % total   imbal (%)
+OOPS_STATS oops::Covariance::HybridCovariance                  :    225066.07   225094.89   225081.48       25.28        0.01
+OOPS_STATS oops::Covariance::SABER::multiply                   :    380654.35   381388.47   381018.38       42.79        0.19
+OOPS_STATS oops::Covariance::hybrid::multiply                  :    381395.75   381910.12   381692.48       42.86        0.13
+OOPS_STATS oops::Geometry::Geometry                            :     25355.68    26124.01    25744.80        2.89        2.98
+OOPS_STATS oops::GetValues::GetValues                          :     16388.81    20951.21    20503.59        2.30       22.25
+OOPS_STATS oops::GetValues::fillGeoVaLsTL                      :       519.90     8600.86     1219.79        0.14      662.49
+OOPS_STATS oops::GetValues::finalizeAD                         :       248.55    10173.11     1491.80        0.17      665.27
+OOPS_STATS oops::Increment::Increment                          :      1001.81     3044.98     1598.87        0.18      127.79
+OOPS_STATS oops::Increment::axpy                               :      2133.59     3376.97     2964.07        0.33       41.95
+OOPS_STATS oops::Increment::diff                               :     20170.76    23984.25    22491.25        2.53       16.96
+OOPS_STATS oops::Increment::dot_product_with                   :     10579.37    20962.00    15945.69        1.79       65.11
+OOPS_STATS oops::Increment::operator+=(State, Increment)       :      1227.64     5224.31     1406.99        0.16      284.06
+OOPS_STATS oops::Increment::operator=                          :       664.19     1256.68     1087.67        0.12       54.47
+OOPS_STATS oops::Increment::print                              :       221.65     1820.06     1158.53        0.13      137.97
+OOPS_STATS oops::Increment::toFieldSet                         :       983.50     1327.85     1142.68        0.13       30.13
+OOPS_STATS oops::Increment::write                              :       598.67     5863.87     2502.60        0.28      210.39
+OOPS_STATS oops::LinearObsOper::abi_g16::simulateObsAD         :      5158.90    14353.28    13253.40        1.49       69.37
+OOPS_STATS oops::LinearObsOper::iasi_metop-c::setTrajectory    :       711.98     3875.28     1801.78        0.20      175.57
+OOPS_STATS oops::LinearVariableChange::changeVarAD             :      3322.32     3979.11     3575.48        0.40       18.37
+OOPS_STATS oops::LinearVariableChange::changeVarTL             :      4197.60     5884.48     4826.27        0.54       34.95
+OOPS_STATS oops::LocalInterpolator::preprocess                 :      1084.17     3116.01     2603.15        0.29       78.05
+OOPS_STATS oops::LocalInterpolator::preprocessAD               :      1697.78    12347.34     6284.24        0.71      169.46
+OOPS_STATS oops::MeshTriangulationache::setMeshAndTriangulatio :      2469.66     2484.90     2481.41        0.28        0.61
+OOPS_STATS oops::ObsAuxControl::ObsAuxControl                  :      4510.83     5014.34     4654.35        0.52       10.82
+OOPS_STATS oops::ObsAuxCovariance::ObsAuxCovariance            :      1109.69     1234.23     1133.30        0.13       10.99
+OOPS_STATS oops::ObsAuxIncrement::ObsAuxIncrement              :       988.98     1916.16     1461.92        0.16       63.42
+OOPS_STATS oops::ObsDataVector::print                          :      1521.18     1545.06     1535.70        0.17        1.56
+OOPS_STATS oops::ObsOperator::abi_g16::simulateObs             :      1943.68     2067.39     2015.74        0.23        6.14
+OOPS_STATS oops::ObsOperator::iasi_metop-b::simulateObs        :      2530.76     3153.60     2669.51        0.30       23.33
+OOPS_STATS oops::ObsOperator::iasi_metop-c::simulateObs        :      2532.70     4806.53     3604.19        0.40       63.09
+OOPS_STATS oops::ObsSpace::ObsSpace                            :     19816.60    19832.78    19827.28        2.23        0.08
+OOPS_STATS oops::ObsSpace::save                                :      7367.92     7415.88     7411.53        0.83        0.65
+OOPS_STATS oops::Parameters::deserialize                       :      8917.03    10050.85     9190.14        1.03       12.34
+OOPS_STATS oops::ProximitySearch::setGlobalTree                :      8109.32     8546.28     8336.22        0.94        5.24
+OOPS_STATS oops::State::State                                  :    170318.06   171237.19   170904.12       19.19        0.54
+OOPS_STATS oops::State::print                                  :      1068.32     5067.75     4870.02        0.55       82.12
+OOPS_STATS oops::UnstructuredInterpolator::UnstructuredInterpo :       415.19    10898.51      949.24        0.11     1104.39
+OOPS_STATS oops::UnstructuredInterpolator::apply               :       794.14     6306.30     4212.88        0.47      130.84
+OOPS_STATS oops::UnstructuredInterpolator::applyAD             :       379.15     4288.83     3187.37        0.36      122.66
+OOPS_STATS oops::VariableChange::changeVar                     :       847.70     8482.75     4713.28        0.53      161.99
+OOPS_STATS saber::ErrorCovariance::ErrorCovariance             :    224924.14   224990.05   224959.06       25.26        0.03
+OOPS_STATS saber::ErrorCovariance::doMultiply                  :    373666.40   375058.80   374528.47       42.06        0.37
+OOPS_STATS saber::gsi::StaticCovariance::multiply              :    115328.91   115883.97   115560.35       12.98        0.48
+OOPS_STATS saber::mgbf::Covariance::Covariance                 :      1282.63     1790.85     1686.50        0.19       30.13
+OOPS_STATS saber::mgbf::Covariance::multiply                   :      2968.71     3153.08     3060.98        0.34        6.02
+OOPS_STATS saber::mgbf::Covariance::multiplySqrt               :     50573.16    63730.77    55717.28        6.26       23.61
+OOPS_STATS saber::mgbf::Covariance::multiplySqrtAD             :     40392.59    50064.75    43720.90        4.91       22.12
+OOPS_STATS saber::mgbf::Covariance::~Covariance                :     36415.15    37938.27    37749.98        4.24        4.03
+OOPS_STATS saber::mgbf::Filter::multiply                       :      5063.07     5908.30     5420.92        0.61       15.59
+OOPS_STATS saber::mgbf::Filter::separation MGBF                :      2969.26     3154.16     3061.65        0.34        6.04
+OOPS_STATS saber::mgbf::Filter::separation interpolation       :      2219.84     3175.13     2575.28        0.29       37.09
+OOPS_STATS saber::mgbf::Filter::separation setup               :      4238.02     5516.93     5056.94        0.57       25.29
+OOPS_STATS util::Timers::measured                              :    879883.57   883871.59   882571.37       99.11        0.45
+OOPS_STATS oops::Run::execute                                  :    890366.64   890688.14   890470.27      100.00        0.04
+OOPS_STATS ---------------------------------- Parallel Timing Statistics (1936 MPI tasks) -----------------------------------
+
+OOPS_STATS Run end                                  - Runtime:    893.95 sec,  Memory: total: 14054.98 GB, per task: min =     6.10 GB, max =     8.11 GB, current: min =     4.54 GB, max =     6.67 GB
+ Run: Finishing oops::Variational<FV3JEDI, UFO and IODA observations> with status = 0
+ OOPS Ending   2026-12-25 15:07:57 (UTC+0000)
