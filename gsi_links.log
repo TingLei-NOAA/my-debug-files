@@ -1,0 +1,142 @@
+== 1. re-link ensemble dynvars and tracer
+linked 60 of 60
+lrwxrwxrwx 1 ting.lei da  94 Dec 28 15:24 fv3SAR01_ens_mem001-fv3_dynvars -> /lfs/h3/emc/lam/noscrub/samuel.degelia/rrfs-test-na3km_data/inputs/mem001/fv_core.res.tile1.nc
+lrwxrwxrwx 1 ting.lei da 114 Dec 25 16:49 fv3SAR01_ens_mem001-fv3_phyvars -> /scratch3/NCEPDEV/fv3-cam/Ting.Lei/dr-rdas-fork/RDASApp/expr/gsi_na3km_2024052701_ss220/physics_ensemble/mem001.nc
+lrwxrwxrwx 1 ting.lei da  96 Dec 28 15:24 fv3SAR01_ens_mem001-fv3_tracer -> /lfs/h3/emc/lam/noscrub/samuel.degelia/rrfs-test-na3km_data/inputs/mem001/fv_tracer.res.tile1.nc
+lrwxrwxrwx 1 ting.lei da  94 Dec 28 15:24 fv3SAR01_ens_mem030-fv3_dynvars -> /lfs/h3/emc/lam/noscrub/samuel.degelia/rrfs-test-na3km_data/inputs/mem030/fv_core.res.tile1.nc
+lrwxrwxrwx 1 ting.lei da 114 Dec 25 16:49 fv3SAR01_ens_mem030-fv3_phyvars -> /scratch3/NCEPDEV/fv3-cam/Ting.Lei/dr-rdas-fork/RDASApp/expr/gsi_na3km_2024052701_ss220/physics_ensemble/mem030.nc
+lrwxrwxrwx 1 ting.lei da  96 Dec 28 15:24 fv3SAR01_ens_mem030-fv3_tracer -> /lfs/h3/emc/lam/noscrub/samuel.degelia/rrfs-test-na3km_data/inputs/mem030/fv_tracer.res.tile1.nc
+== 2. other broken links
+abibufr -> /scratch4/BMC/rtrr/RRFS2_RETRO_DATA/May2024/obs_rap/2024052701.rap.t01z.gsrcsr.tm00.bufr_d
+amsuabufrears -> /scratch4/BMC/rtrr/RRFS2_RETRO_DATA/May2024/obs_rap/2024052701.rap.t01z.esamua.tm00.bufr_d
+amsuabufr -> /scratch4/BMC/rtrr/RRFS2_RETRO_DATA/May2024/obs_rap/2024052701.rap.t01z.1bamua.tm00.bufr_d
+anavinfo -> /scratch3/NCEPDEV/fv3-cam/Ting.Lei/dr-tlei_fork-rrfs-workflow/rrfs-workflow/fix/gsi/anavinfo.rrfs_conv_dbz
+atms_beamwidth.txt -> /scratch3/NCEPDEV/fv3-cam/Ting.Lei/dr-tlei_fork-rrfs-workflow/rrfs-workflow/fix/gsi/atms_beamwidth.txt
+atmsbufr_db -> /scratch4/BMC/rtrr/RRFS2_RETRO_DATA/May2024/obs_rap/2024052701.rap.t01z.atmsdb.tm00.bufr_d
+atmsbufrears -> /scratch4/BMC/rtrr/RRFS2_RETRO_DATA/May2024/obs_rap/2024052701.rap.t01z.esatms.tm00.bufr_d
+atmsbufr -> /scratch4/BMC/rtrr/RRFS2_RETRO_DATA/May2024/obs_rap/2024052701.rap.t01z.atms.tm00.bufr_d
+berror_stats -> /scratch4/BMC/rtrr/FIX_RRFS/gsi/rrfs_glb_berror.l127y770.f77
+convinfo -> /scratch3/NCEPDEV/fv3-cam/Ting.Lei/dr-tlei_fork-rrfs-workflow/rrfs-workflow/fix/gsi/convinfo.rrfs
+crisfsbufr_db -> /scratch4/BMC/rtrr/RRFS2_RETRO_DATA/May2024/obs_rap/2024052701.rap.t01z.crsfdb.tm00.bufr_d
+crisfsbufr -> /scratch4/BMC/rtrr/RRFS2_RETRO_DATA/May2024/obs_rap/2024052701.rap.t01z.crisf4.tm00.bufr_d
+crtm_coeffs -> /scratch3/NCEPDEV/fv3-cam/Ting.Lei/dr-rdas-fork/RDASApp/expr/gsi_na3km_2024052701_ss220/crtm_coeffs
+current_bad_aircraft -> /scratch3/NCEPDEV/fv3-cam/Ting.Lei/dr-tlei_fork-rrfs-workflow/rrfs-workflow/fix/gsi/current_bad_aircraft.txt
+errtable -> /scratch3/NCEPDEV/fv3-cam/Ting.Lei/dr-tlei_fork-rrfs-workflow/rrfs-workflow/fix/gsi/errtable.rrfs
+fv3_akbk -> /scratch4/BMC/zrtrr/Samuel.Degelia/rrfs-test-na3km_data/fix/fv3_akbk
+fv3_grid_spec -> /scratch4/BMC/zrtrr/Samuel.Degelia/rrfs-test-na3km_data/fix/fv3_grid_spec
+gsd_sfcobs_provider.txt -> /scratch3/NCEPDEV/fv3-cam/Ting.Lei/dr-tlei_fork-rrfs-workflow/rrfs-workflow/fix/gsi/gsd_sfcobs_provider.txt
+gsd_sfcobs_uselist.txt -> /scratch4/BMC/rtrr/FIX_RRFS/gsi/gsd_sfcobs_uselist.txt
+hybens_info -> /scratch3/NCEPDEV/fv3-cam/Ting.Lei/dr-tlei_fork-rrfs-workflow/rrfs-workflow/fix/gsi/hybens_info.rrfs
+iasibufr_db -> /scratch4/BMC/rtrr/RRFS2_RETRO_DATA/May2024/obs_rap/2024052701.rap.t01z.iasidb.tm00.bufr_d
+iasibufrears -> /scratch4/BMC/rtrr/RRFS2_RETRO_DATA/May2024/obs_rap/2024052701.rap.t01z.esiasi.tm00.bufr_d
+iasibufr -> /scratch4/BMC/rtrr/RRFS2_RETRO_DATA/May2024/obs_rap/2024052701.rap.t01z.mtiasi.tm00.bufr_d
+l2rwbufr -> /scratch4/BMC/rtrr/RRFS2_RETRO_DATA/May2024/obs_rap/2024052701.rap.t01z.nexrad.tm00.bufr_d
+mhsbufrears -> /scratch4/BMC/rtrr/RRFS2_RETRO_DATA/May2024/obs_rap/2024052701.rap.t01z.esmhs.tm00.bufr_d
+mhsbufr -> /scratch4/BMC/rtrr/RRFS2_RETRO_DATA/May2024/obs_rap/2024052701.rap.t01z.1bmhs.tm00.bufr_d
+ozinfo -> /scratch3/NCEPDEV/fv3-cam/Ting.Lei/dr-tlei_fork-rrfs-workflow/rrfs-workflow/fix/gsi/global_ozinfo.txt
+pcpinfo -> /scratch3/NCEPDEV/fv3-cam/Ting.Lei/dr-tlei_fork-rrfs-workflow/rrfs-workflow/fix/gsi/global_pcpinfo.txt
+prepbufr -> /scratch4/BMC/rtrr/RRFS2_RETRO_DATA/May2024/obs_rap/2024052701.rap.t01z.prepbufr.tm00
+prepobs_prep.bufrtable -> /scratch3/NCEPDEV/fv3-cam/Ting.Lei/dr-tlei_fork-rrfs-workflow/rrfs-workflow/fix/gsi/prepobs_prep_RAP.bufrtable
+satinfo -> /scratch3/NCEPDEV/fv3-cam/Ting.Lei/dr-tlei_fork-rrfs-workflow/rrfs-workflow/fix/gsi/global_satinfo.txt
+satwndbufr -> /scratch4/BMC/rtrr/RRFS2_RETRO_DATA/May2024/obs_rap/2024052701.rap.t01z.satwnd.tm00.bufr_d
+ssmisbufr -> /scratch4/BMC/rtrr/RRFS2_RETRO_DATA/May2024/obs_rap/2024052701.rap.t01z.ssmisu.tm00.bufr_d
+== 3. physics files
+-rw-r--r-- 1 samuel.degelia emc  2772956787 Oct 21 15:13 phy_data.nc_prepdbz
+no rrfs-test-na3km/gsi in RDASApp
+== 4. what the tar brought
+total 85760352
+-rw-r--r-- 1 ting.lei da      143833 Dec 25 22:39 1
+lrwxrwxrwx 1 ting.lei da          90 Dec 25 16:49 abibufr -> /scratch4/BMC/rtrr/RRFS2_RETRO_DATA/May2024/obs_rap/2024052701.rap.t01z.gsrcsr.tm00.bufr_d
+lrwxrwxrwx 1 ting.lei da          90 Dec 25 16:49 amsuabufr -> /scratch4/BMC/rtrr/RRFS2_RETRO_DATA/May2024/obs_rap/2024052701.rap.t01z.1bamua.tm00.bufr_d
+lrwxrwxrwx 1 ting.lei da          90 Dec 25 16:49 amsuabufrears -> /scratch4/BMC/rtrr/RRFS2_RETRO_DATA/May2024/obs_rap/2024052701.rap.t01z.esamua.tm00.bufr_d
+lrwxrwxrwx 1 ting.lei da         106 Dec 25 16:49 anavinfo -> /scratch3/NCEPDEV/fv3-cam/Ting.Lei/dr-tlei_fork-rrfs-workflow/rrfs-workflow/fix/gsi/anavinfo.rrfs_conv_dbz
+lrwxrwxrwx 1 ting.lei da         102 Dec 25 16:49 atms_beamwidth.txt -> /scratch3/NCEPDEV/fv3-cam/Ting.Lei/dr-tlei_fork-rrfs-workflow/rrfs-workflow/fix/gsi/atms_beamwidth.txt
+lrwxrwxrwx 1 ting.lei da          88 Dec 25 16:49 atmsbufr -> /scratch4/BMC/rtrr/RRFS2_RETRO_DATA/May2024/obs_rap/2024052701.rap.t01z.atms.tm00.bufr_d
+lrwxrwxrwx 1 ting.lei da          90 Dec 25 16:49 atmsbufr_db -> /scratch4/BMC/rtrr/RRFS2_RETRO_DATA/May2024/obs_rap/2024052701.rap.t01z.atmsdb.tm00.bufr_d
+lrwxrwxrwx 1 ting.lei da          90 Dec 25 16:49 atmsbufrears -> /scratch4/BMC/rtrr/RRFS2_RETRO_DATA/May2024/obs_rap/2024052701.rap.t01z.esatms.tm00.bufr_d
+-rw-r--r-- 1 ting.lei da    17652200 Dec 25 17:15 berror_prewgt_reg_vIntrp.dat
+lrwxrwxrwx 1 ting.lei da          60 Dec 25 16:49 berror_stats -> /scratch4/BMC/rtrr/FIX_RRFS/gsi/rrfs_glb_berror.l127y770.f77
+lrwxrwxrwx 1 ting.lei da          97 Dec 25 16:49 convinfo -> /scratch3/NCEPDEV/fv3-cam/Ting.Lei/dr-tlei_fork-rrfs-workflow/rrfs-workflow/fix/gsi/convinfo.rrfs
+-rw------- 1 ting.lei da         300 Dec 16 21:53 coupler.res
+lrwxrwxrwx 1 ting.lei da          90 Dec 25 16:49 crisfsbufr -> /scratch4/BMC/rtrr/RRFS2_RETRO_DATA/May2024/obs_rap/2024052701.rap.t01z.crisf4.tm00.bufr_d
+lrwxrwxrwx 1 ting.lei da          90 Dec 25 16:49 crisfsbufr_db -> /scratch4/BMC/rtrr/RRFS2_RETRO_DATA/May2024/obs_rap/2024052701.rap.t01z.crsfdb.tm00.bufr_d
+lrwxrwxrwx 1 ting.lei da          99 Dec 25 16:49 crtm_coeffs -> /scratch3/NCEPDEV/fv3-cam/Ting.Lei/dr-rdas-fork/RDASApp/expr/gsi_na3km_2024052701_ss220/crtm_coeffs
+lrwxrwxrwx 1 ting.lei da         108 Dec 25 16:49 current_bad_aircraft -> /scratch3/NCEPDEV/fv3-cam/Ting.Lei/dr-tlei_fork-rrfs-workflow/rrfs-workflow/fix/gsi/current_bad_aircraft.txt
+-rw-r--r-- 1 ting.lei da  1493100520 Dec 16 21:59 dbzobs.nc
+lrwxrwxrwx 1 ting.lei da          97 Dec 25 16:49 errtable -> /scratch3/NCEPDEV/fv3-cam/Ting.Lei/dr-tlei_fork-rrfs-workflow/rrfs-workflow/fix/gsi/errtable.rrfs
+-rw-r--r-- 1 ting.lei da        6091 Dec 25 17:31 fort.201
+-rw-r--r-- 1 ting.lei da      246556 Dec 25 17:31 fort.202
+-rw-r--r-- 1 ting.lei da      103638 Dec 25 17:31 fort.203
+-rw-r--r-- 1 ting.lei da       80588 Dec 25 17:31 fort.204
+-rw-r--r-- 1 ting.lei da        2070 Dec 25 17:31 fort.205
+-rw-r--r-- 1 ting.lei da       18361 Dec 25 17:31 fort.206
+-rw-r--r-- 1 ting.lei da     2053924 Dec 25 17:31 fort.207
+-rw-r--r-- 1 ting.lei da        1973 Dec 25 17:31 fort.208
+-rw-r--r-- 1 ting.lei da       30557 Dec 25 17:31 fort.209
+-rw-r--r-- 1 ting.lei da        3186 Dec 25 17:31 fort.213
+-rw-r--r-- 1 ting.lei da      178937 Dec 25 17:31 fort.220
+-rw-r--r-- 1 ting.lei da       28911 Dec 25 17:31 fort.238
+lrwxrwxrwx 1 ting.lei da          68 Dec 25 16:49 fv3_akbk -> /scratch4/BMC/zrtrr/Samuel.Degelia/rrfs-test-na3km_data/fix/fv3_akbk
+-rw------- 1 ting.lei da 22227756443 Dec 25 17:31 fv3_dynvars
+lrwxrwxrwx 1 ting.lei da          73 Dec 25 16:49 fv3_grid_spec -> /scratch4/BMC/zrtrr/Samuel.Degelia/rrfs-test-na3km_data/fix/fv3_grid_spec
+-rw-r--r-- 1 ting.lei da  2772947863 Dec 25 17:31 fv3_phyvars
+-rw------- 1 ting.lei da 11134675699 Dec 25 17:31 fv3_sfcdata
+-rw------- 1 ting.lei da 47139539099 Dec 25 17:31 fv3_tracer
+lrwxrwxrwx 1 ting.lei da         107 Dec 25 16:49 gsd_sfcobs_provider.txt -> /scratch3/NCEPDEV/fv3-cam/Ting.Lei/dr-tlei_fork-rrfs-workflow/rrfs-workflow/fix/gsi/gsd_sfcobs_provider.txt
+lrwxrwxrwx 1 ting.lei da          54 Dec 25 16:49 gsd_sfcobs_uselist.txt -> /scratch4/BMC/rtrr/FIX_RRFS/gsi/gsd_sfcobs_uselist.txt
+-rw-r--r-- 1 ting.lei da           0 Dec 25 17:31 GSI_COMPLETE
+-rw-r--r-- 1 ting.lei da           0 Dec 25 17:12 gsifull10km_30125574.log
+-rw-r--r-- 1 ting.lei da         494 Dec 25 16:58 gsifull10km_stage_30125573.log
+-rw-r--r-- 1 ting.lei da           9 Dec 25 16:51 GSI_JOB
+-rw-r--r-- 1 ting.lei da       11803 Dec 25 16:49 gsiparm.anl
+-rw-r--r-- 1 ting.lei da       11815 Dec 16 23:03 gsiparm.anl.ref
+-rw-r--r-- 1 ting.lei da           0 Dec 25 17:12 GSI_STARTED
+-rw-r--r-- 1 ting.lei da         800 Dec 25 17:31 gsi.stderr
+-rw-r--r-- 1 ting.lei da    61440008 Dec 25 17:31 gsi.stdout
+-rw-r--r-- 1 ting.lei da    69135917 Dec 25 17:31 gsi.stdout.ts
+-rwxr-xr-x 1 ting.lei da    49030072 Dec 25 17:12 gsi.x
+lrwxrwxrwx 1 ting.lei da         100 Dec 25 16:49 hybens_info -> /scratch3/NCEPDEV/fv3-cam/Ting.Lei/dr-tlei_fork-rrfs-workflow/rrfs-workflow/fix/gsi/hybens_info.rrfs
+lrwxrwxrwx 1 ting.lei da          90 Dec 25 16:49 iasibufr -> /scratch4/BMC/rtrr/RRFS2_RETRO_DATA/May2024/obs_rap/2024052701.rap.t01z.mtiasi.tm00.bufr_d
+lrwxrwxrwx 1 ting.lei da          90 Dec 25 16:49 iasibufr_db -> /scratch4/BMC/rtrr/RRFS2_RETRO_DATA/May2024/obs_rap/2024052701.rap.t01z.iasidb.tm00.bufr_d
+lrwxrwxrwx 1 ting.lei da          90 Dec 25 16:49 iasibufrears -> /scratch4/BMC/rtrr/RRFS2_RETRO_DATA/May2024/obs_rap/2024052701.rap.t01z.esiasi.tm00.bufr_d
+lrwxrwxrwx 1 ting.lei da          90 Dec 25 16:49 l2rwbufr -> /scratch4/BMC/rtrr/RRFS2_RETRO_DATA/May2024/obs_rap/2024052701.rap.t01z.nexrad.tm00.bufr_d
+lrwxrwxrwx 1 ting.lei da          89 Dec 25 16:49 mhsbufr -> /scratch4/BMC/rtrr/RRFS2_RETRO_DATA/May2024/obs_rap/2024052701.rap.t01z.1bmhs.tm00.bufr_d
+lrwxrwxrwx 1 ting.lei da          89 Dec 25 16:49 mhsbufrears -> /scratch4/BMC/rtrr/RRFS2_RETRO_DATA/May2024/obs_rap/2024052701.rap.t01z.esmhs.tm00.bufr_d
+lrwxrwxrwx 1 ting.lei da         101 Dec 25 16:49 ozinfo -> /scratch3/NCEPDEV/fv3-cam/Ting.Lei/dr-tlei_fork-rrfs-workflow/rrfs-workflow/fix/gsi/global_ozinfo.txt
+-rw-r--r-- 1 ting.lei da         156 Dec 25 17:31 pcpbias_out
+lrwxrwxrwx 1 ting.lei da         102 Dec 25 16:49 pcpinfo -> /scratch3/NCEPDEV/fv3-cam/Ting.Lei/dr-tlei_fork-rrfs-workflow/rrfs-workflow/fix/gsi/global_pcpinfo.txt
+-rw-r--r-- 1 ting.lei da         240 Dec 25 16:49 PREPARED_INFO
+lrwxrwxrwx 1 ting.lei da          85 Dec 25 16:49 prepbufr -> /scratch4/BMC/rtrr/RRFS2_RETRO_DATA/May2024/obs_rap/2024052701.rap.t01z.prepbufr.tm00
+lrwxrwxrwx 1 ting.lei da         110 Dec 25 16:49 prepobs_prep.bufrtable -> /scratch3/NCEPDEV/fv3-cam/Ting.Lei/dr-tlei_fork-rrfs-workflow/rrfs-workflow/fix/gsi/prepobs_prep_RAP.bufrtable
+-rw-r--r-- 1 ting.lei da     6188292 Dec 25 17:15 radar_supobs_from_level2
+-rw-r--r-- 1 ting.lei da        1562 Dec 28 15:24 re-setup.sh
+-rw-r--r-- 1 ting.lei da        1516 Dec 25 17:31 run_manifest.txt
+-rw-r--r-- 1 ting.lei da      965144 Dec 16 21:51 satbias_in
+-rw-r--r-- 1 ting.lei da      965144 Dec 25 17:31 satbias_out
+-rw-r--r-- 1 ting.lei da      965144 Dec 25 17:15 satbias_out.int
+-rw-r--r-- 1 ting.lei da     1030064 Dec 16 21:51 satbias_pc
+-rw-r--r-- 1 ting.lei da     1030064 Dec 25 17:31 satbias_pc.out
+lrwxrwxrwx 1 ting.lei da         102 Dec 25 16:49 satinfo -> /scratch3/NCEPDEV/fv3-cam/Ting.Lei/dr-tlei_fork-rrfs-workflow/rrfs-workflow/fix/gsi/global_satinfo.txt
+lrwxrwxrwx 1 ting.lei da          90 Dec 25 16:49 satwndbufr -> /scratch4/BMC/rtrr/RRFS2_RETRO_DATA/May2024/obs_rap/2024052701.rap.t01z.satwnd.tm00.bufr_d
+-rw-r--r-- 1 ting.lei da        1760 Dec 25 16:49 sbatch_gsi.sh
+-rw-r--r-- 1 ting.lei da        1117 Dec 25 16:49 sbatch_stage.sh
+lrwxrwxrwx 1 ting.lei da          90 Dec 25 16:49 ssmisbufr -> /scratch4/BMC/rtrr/RRFS2_RETRO_DATA/May2024/obs_rap/2024052701.rap.t01z.ssmisu.tm00.bufr_d
+-rw-r--r-- 1 ting.lei da           0 Dec 25 16:58 STAGED_COMPLETE
+-rw-r--r-- 1 ting.lei da           9 Dec 25 16:51 STAGE_JOB
+3:   miter=2,niter(1)=50,niter(2)=50,
+159:   beta_s0=0.15,s_ens_h=328.632,82.158,10,10,82.158,s_ens_v=3,3,-0.30125,-0.30125,0.0,
+== 5. GSI executables and space
+-rwxr-xr-x 1 ting.lei da  62038456 Feb 21  2023 /lfs/h2/emc/da/noscrub/Ting.Lei/dr-daprediction-fork-gsi-developbranch/GSI/build/src/gsi/gsi.x
+-rwxr-xr-x 1 ting.lei da  62038456 Feb 21  2023 /lfs/h2/emc/da/noscrub/Ting.Lei/dr-daprediction-fork-gsi-developbranch/GSI/install/bin/gsi.x
+-rwxr-xr-x 1 ting.lei da  66191480 Dec 26 17:21 /lfs/h2/emc/da/noscrub/Ting.Lei/dr-emc-gsi/GSI/build/src/gsi/gsi.x
+-rwxr-xr-x 1 ting.lei da  70273456 Jul  1  2025 /lfs/h2/emc/da/noscrub/Ting.Lei/dr-emc-gsi/GSI/install/bin/gsi.x
+-rwxr-xr-x 1 ting.lei da  69500880 Jun 12  2025 /lfs/h2/emc/da/noscrub/Ting.Lei/dr-emc-gsi-release/GSI/build/src/gsi/gsi.x
+-rwxr-xr-x 1 ting.lei da  69500880 Jun 12  2025 /lfs/h2/emc/da/noscrub/Ting.Lei/dr-emc-gsi-release/GSI/install/bin/gsi.x
+-rwxr-xr-x 1 ting.lei da  69352912 Mar 17  2025 /lfs/h2/emc/da/noscrub/Ting.Lei/dr-emc-gsi-release/GSI_norecursive/build/src/gsi/gsi.x
+-rwxr-xr-x 1 ting.lei da  69352912 Mar 17  2025 /lfs/h2/emc/da/noscrub/Ting.Lei/dr-emc-gsi-release/GSI_norecursive/install/bin/gsi.x
+-rwxr-xr-x 1 ting.lei da  69377064 Dec  5  2024 /lfs/h2/emc/da/noscrub/Ting.Lei/dr-emc-gsi-release/GSI_org/build_opt/src/gsi/gsi.x
+-rwxr-xr-x 1 ting.lei da 180346288 Dec  5  2024 /lfs/h2/emc/da/noscrub/Ting.Lei/dr-emc-gsi-release/GSI_org/build_out/src/gsi/gsi.x
+-rwxr-xr-x 1 ting.lei da  69372576 Feb  4  2025 /lfs/h2/emc/da/noscrub/Ting.Lei/dr-emc-gsi-release/GSI_org/build/src/gsi/gsi.x
+-rwxr-xr-x 1 ting.lei da  69372576 Feb  4  2025 /lfs/h2/emc/da/noscrub/Ting.Lei/dr-emc-gsi-release/GSI_org/install/bin/gsi.x
+-rwxr-xr-x 1 ting.lei da 172490648 Jan  9  2024 /lfs/h2/emc/da/noscrub/Ting.Lei/dr-TingLei-NOAA-GSI-fork/GSI/install/bin/gsi.x
+10.253.126.53@o2ib,10.253.126.54@o2ib:10.253.126.55@o2ib,10.253.126.56@o2ib:/vah2  123T   93T   31T  76% /lfs/h2
