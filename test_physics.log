@@ -1,0 +1,184 @@
+== 1. gsi.x
+a_en_loc.sub2grid 1
+intall.intjo 1
+gsisub.radar_bufr_read_all 1
+CMAKE_BUILD_TYPE:STRING=Release
+ENKF_MODE:STRING=GFS
+GSI_MODE:STRING=GFS
+OPENMP:BOOL=OFF
+CMAKE_BUILD_TYPE-STRINGS:INTERNAL=Debug;Release;MinSizeRel;RelWithDebInfo
+ENKF_MODE-STRINGS:INTERNAL=GFS;WRF;NMMB;FV3REG
+GSI_MODE-STRINGS:INTERNAL=GFS;Regional
+== 2. files from Ursa
+ursa_inputs:
+total 1619144
+-rw-r--r-- 1 ting.lei da  21376072 May 22  2025 abibufr
+-rw-r--r-- 1 ting.lei da   1321448 May 22  2025 amsuabufr
+-rw-r--r-- 1 ting.lei da    794256 May 22  2025 amsuabufrears
+-rw-r--r-- 1 ting.lei da      3116 Jun  5  2026 anavinfo
+-rwxr-xr-x 1 ting.lei da      1033 Jun  5  2026 atms_beamwidth.txt
+-rw-r--r-- 1 ting.lei da  15827504 May 22  2025 atmsbufr
+-rw-r--r-- 1 ting.lei da  15131120 May 22  2025 atmsbufr_db
+-rw-r--r-- 1 ting.lei da   3715144 May 22  2025 atmsbufrears
+-rw-r--r-- 1 ting.lei da  67363540 Apr 23  2022 berror_stats
+-rw-r--r-- 1 ting.lei da      1255 Nov 10 21:38 case_ursa.json
+-rw-r--r-- 1 ting.lei da      1268 Dec 16 22:01 case_ursa_ss220.json
+-rw-r--r-- 1 ting.lei da      1275 Dec 17 01:25 case_ursa_ss220_timers.json
+-rw-r--r-- 1 ting.lei da     28160 Jun  5  2026 convinfo
+-rw-r--r-- 1 ting.lei da  87536232 May 22  2025 crisfsbufr
+-rw-r--r-- 1 ting.lei da  71462936 May 22  2025 crisfsbufr_db
+drwxr-sr-x 2 ting.lei da     16384 Dec 16 21:51 crtm_coeffs
+-rw-r--r-- 1 ting.lei da     25213 Jun  5  2026 current_bad_aircraft
+-rwxr-xr-x 1 ting.lei da    492800 Jun  5  2026 errtable
+-r--r--r-- 1 ting.lei da     21036 Oct  1  2021 fv3_akbk
+-rw-r--r-- 1 ting.lei da 213427437 May 13  2022 fv3_grid_spec
+-rwxr-xr-x 1 ting.lei da       235 Jun  5  2026 gsd_sfcobs_provider.txt
+-rw-r--r-- 1 ting.lei da   5732188 Sep 29 21:06 gsd_sfcobs_uselist.txt
+-rw-r--r-- 1 ting.lei da      2540 Jun  5  2026 hybens_info
+-rw-r--r-- 1 ting.lei da  32958080 May 22  2025 iasibufr
+-rw-r--r-- 1 ting.lei da  45756832 May 22  2025 iasibufr_db
+-rw-r--r-- 1 ting.lei da 102739528 May 22  2025 iasibufrears
+-rw-r--r-- 1 ting.lei da 800279496 May 22  2025 l2rwbufr
+-rw-r--r-- 1 ting.lei da   4091752 May 22  2025 mhsbufr
+-rw-r--r-- 1 ting.lei da   4160824 May 22  2025 mhsbufrears
+-rwxr-xr-x 1 ting.lei da      8929 Jun  5  2026 ozinfo
+-rwxr-xr-x 1 ting.lei da       266 Jun  5  2026 pcpinfo
+drwxr-sr-x 2 ting.lei da      4096 Dec 28 15:44 physics_ensemble
+-rwxr-xr-x 1 ting.lei da     25502 Nov 30 03:19 prepare_case.py
+-rw-r--r-- 1 ting.lei da  41362768 May 22  2025 prepbufr
+-rwxr-xr-x 1 ting.lei da     58080 Jun  5  2026 prepobs_prep.bufrtable
+-rw-r--r-- 1 ting.lei da    419939 Jun  5  2026 satinfo
+-rw-r--r-- 1 ting.lei da  12389960 May 22  2025 satwndbufr
+-rw-r--r-- 1 ting.lei da   2563264 May 22  2025 ssmisbufr
+-rw-r--r-- 1 ting.lei da     11025 Nov 30 03:20 test_prepare_case.py
+-rw-r--r-- 1 ting.lei da 106783048 Dec 26 01:27 xnorm_new.480.1351.1976
+
+ursa_inputs/physics_ensemble:
+total 2708008
+-rw-r--r-- 1 ting.lei da 2772947864 Dec 16 21:53 mem001.nc
+{
+  "analysis_cycle": "2024052701",
+  "case_root": "/scratch4/BMC/zrtrr/Samuel.Degelia/rrfs-test-na3km_data",
+  "work_dir": "/scratch3/NCEPDEV/fv3-cam/Ting.Lei/dr-rdas-fork/RDASApp/expr/gsi_na3km_2024052701_ss220",
+  "workflow_root": "/scratch4/NCEPDEV/fv3-cam/Ting.Lei/dr-wcoss2/dr-rrfsv1.0-workflow/dr-ecf/rrfs-workflow",
+  "text_fix_root": "/scratch3/NCEPDEV/fv3-cam/Ting.Lei/dr-tlei_fork-rrfs-workflow/rrfs-workflow/fix/gsi",
+  "binary_fix_root": "/scratch4/BMC/rtrr/FIX_RRFS/gsi",
+  "crtm_root": "/scratch4/BMC/rtrr/RDAS_DATA/crtm/2.4.0",
+  "raw_bufr_root": "/scratch3/BMC/zrtrr/RRFS_RETRO_DATA/obs_rap",
+  "raw_mrms_root": "/scratch3/BMC/zrtrr/RRFS_RETRO_DATA/reflectivity",
+  "gsi_executable": "/scratch3/NCEPDEV/fv3-cam/Ting.Lei/dr-emc-gsi/GSI/install/bin/gsi.x",
+  "radar_executable": "/scratch4/BMC/zrtrr/Samuel.Degelia/rrfs-workflow/exec/process_NSSL_mosaic.exe",
+  "environment_script": "/scratch3/NCEPDEV/fv3-cam/Ting.Lei/dr-rdas-fork/RDASApp/ush/load_rdas.sh",
+  "gsi_launcher": [
+    "srun",
+    "--ntasks=480",
+    "--cpus-per-task=16"
+  ],
+  "radar_launcher": [
+    "srun",
+    "--ntasks=64",
+    "--cpus-per-task=1"
+  ],
+  "gsi_threads": 16,
+  "members": 30,
+  "radar_minutes": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "optional_raw": [
+    "sevcsr"
+  ]
+}
+-- extract_physics
+def extract_physics(source, target, reverse):
+    """GSI itself reverses native ref_f3d. Undo the JEDI reversal, if present.
+
+    Preserve native negative values when extracting from an original file.
+    JEDI-prepared values are already floored; GSI floors them too, so this
+    loses no information that its reflectivity reader would retain.
+    """
+    import netCDF4 as nc
+    target = Path(target)
+    if target.exists():
+        with nc.Dataset(target) as d:
+            if getattr(d, 'gsi_prep_source', '') != str(Path(source).resolve()):
+                fail('Existing physics file has another source: ' + str(target))
+        return
+    tmp = target.with_name(target.name + '.partial')
+    if tmp.exists():
+        fail('Incomplete physics file exists: ' + str(tmp))
+    with nc.Dataset(source) as src, nc.Dataset(tmp, 'w', format='NETCDF4') as out:
+        v = src.variables['ref_f3d']
+        if v.ndim != 4 or v.shape[0] != 1 or v.shape[1] != 65:
+            fail('Expected (Time=1, vertical=65, y, x) reflectivity: ' + str(source))
+        # The operational reader inspects dimension ID 1 for xaxis_1.
+        # Declare x, y, vertical, Time in native FV3 order, even though
+        # the Python variable's indexing order is Time, vertical, y, x.
+        for name in reversed(v.dimensions):
+            out.createDimension(name, len(src.dimensions[name]))
+            if name in src.variables:
+                coord = src.variables[name]
+                cv = out.createVariable(name, coord.dtype, coord.dimensions)
+                cv.setncatts({a: coord.getncattr(a) for a in coord.ncattrs() if a != '_FillValue'})
+                cv[:] = coord[:]
+        attrs = {a: v.getncattr(a) for a in v.ncattrs()}
+        fill = attrs.pop('_FillValue', None)
+        # No compression: GSI rewrites ref_f3d in place with parallel netCDF in
+        # independent mode, and HDF5 rejects independent writes to filtered
+        # (deflated) datasets with "NetCDF: HDF error", hanging the job.
+        # One chunk per level matches the native FV3 restart layout.
+        opts = dict(chunksizes=(1, 1, v.shape[2], v.shape[3]))
+        if fill is not None:
+            opts['fill_value'] = fill
+        dst = out.createVariable('ref_f3d', v.dtype, v.dimensions, **opts)
+        dst.setncatts(attrs)
+        v.set_auto_maskandscale(False)
+        dst.set_auto_maskandscale(False)
+        for k in range(v.shape[1]):
+            dst[0, k, :, :] = v[0, v.shape[1] - 1 - k if reverse else k, :, :]
+        out.setncattr('gsi_prep_source', str(Path(source).resolve()))
+        out.setncattr('gsi_prep_reversed_jedi_vertical_order', int(reverse))
+    tmp.rename(target)
+
+
+def validate_headers(c, groups):
+    import netCDF4 as nc
+    for label, path in [('background', groups['backgrounds']['fv3_dynvars'])] + [
+            (f'member {m:03d}', groups['ensemble'][f'fv3SAR01_ens_mem{m:03d}-fv3_dynvars'])
+            for m in range(1, 31)]:
+        with nc.Dataset(path) as d:
+            actual = {k: len(d.dimensions[k]) for k in ['xaxis_1', 'yaxis_2', 'zaxis_1']}
+            if actual != dict(xaxis_1=3950, yaxis_2=2700, zaxis_1=65):
+                fail(f'{label}: expected NA3km 3950 x 2700 x 65, got {actual}')
+    lines = groups['backgrounds']['coupler.res'].read_text().splitlines()
+    current = [int(x) for x in lines[2].split()[:6]]
+    expected = datetime.strptime(c['analysis_cycle'], '%Y%m%d%H')
+    if current != [expected.year, expected.month, expected.day, expected.hour, 0, 0]:
+        fail('Background coupler.res does not match analysis_cycle')
+
+
+def validate_bufr_headers(raw, cycle):
+    # No unpacking or repacking: inspecting headers does not change the data.
+    import eccodes as ec
+    inventory = {}
+    for name, path in raw.items():
+        if not path.is_file():
+            continue
+        with path.open('rb') as stream:
+            for _ in range(1000):
+                handle = ec.codes_bufr_new_from_file(stream)
+                if handle is None:
+                    fail('No data BUFR message in ' + str(path))
+                try:
+== 3. convert member 1 and compare with Ursa
+
+Lmod is automatically replacing "intel/19.1.3.304" with "intel-oneapi/2024.2".
+
+/lfs/h2/emc/da/noscrub/samuel.degelia/rdas-mpl-311/bin/python3
+variables, new : {'xaxis_1': (3950,), 'yaxis_1': (2700,), 'zaxis_1': (65,), 'Time': (1,), 'ref_f3d': (1, 65, 2700, 3950)}
+variables, Ursa: {'xaxis_1': (3950,), 'yaxis_1': (2700,), 'zaxis_1': (65,), 'Time': (1,), 'ref_f3d': (1, 65, 2700, 3950)}
+levels equal to the Ursa file: 1 of 65
+levels equal to the source, upside down: 1 of 65
+python status 0
