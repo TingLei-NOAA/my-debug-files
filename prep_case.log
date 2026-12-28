@@ -1,0 +1,160 @@
+PBS: Running prologue on parent mom node: nid002755...
+Job 159312920.dbqs01 nodelist: nid002755
+
+Lmod is automatically replacing "intel/19.1.3.304" with "intel-oneapi/2024.2".
+
+== 1. member 1, compared with Ursa
+converted physics_ensemble/mem001.nc
+member 1: 65 of 65 levels equal to the Ursa file
+== 2. members 2-30, 8 at a time
+converted physics_ensemble/mem005.nc
+converted physics_ensemble/mem002.nc
+converted physics_ensemble/mem004.nc
+converted physics_ensemble/mem007.nc
+converted physics_ensemble/mem003.nc
+converted physics_ensemble/mem009.nc
+converted physics_ensemble/mem006.nc
+converted physics_ensemble/mem008.nc
+converted physics_ensemble/mem013.nc
+converted physics_ensemble/mem010.nc
+converted physics_ensemble/mem014.nc
+converted physics_ensemble/mem016.nc
+converted physics_ensemble/mem011.nc
+converted physics_ensemble/mem012.nc
+converted physics_ensemble/mem017.nc
+converted physics_ensemble/mem015.nc
+converted physics_ensemble/mem021.nc
+converted physics_ensemble/mem022.nc
+converted physics_ensemble/mem019.nc
+converted physics_ensemble/mem018.nc
+converted physics_ensemble/mem023.nc
+converted physics_ensemble/mem020.nc
+converted physics_ensemble/mem025.nc
+converted physics_ensemble/mem024.nc
+converted physics_ensemble/mem026.nc
+converted physics_ensemble/mem030.nc
+converted physics_ensemble/mem029.nc
+converted physics_ensemble/mem027.nc
+converted physics_ensemble/mem028.nc
+== 3. new case: background
+converted /lfs/h2/emc/da/noscrub/Ting.Lei/dr-gsi-3km-run/gsi_na3km_2024052701_ss220_dbz10km_wcoss2/fv3_phyvars
+-- how Ursa made its fv3_phyvars, then ours
+/scratch4/BMC/zrtrr/Samuel.Degelia/rrfs-test-na3km_data/bkg/phy_data.nc_prepdbz 1
+/lfs/h3/emc/lam/noscrub/samuel.degelia/rrfs-test-na3km_data/bkg/phy_data.nc_prepdbz 1
+== 4. new case: other inputs
+input links: 33 (expected 33)
+ensemble links: 90 (expected 90)
+broken links: 0 (expected 0)
+total 2197250298
+-rw-r--r-- 1 ting.lei       da     21376072 May 22  2025 abibufr
+-rw-r--r-- 1 ting.lei       da      1321448 May 22  2025 amsuabufr
+-rw-r--r-- 1 ting.lei       da       794256 May 22  2025 amsuabufrears
+-rw-r--r-- 1 ting.lei       da         3116 Jun  5  2026 anavinfo
+-rwxr-xr-x 1 ting.lei       da         1033 Jun  5  2026 atms_beamwidth.txt
+-rw-r--r-- 1 ting.lei       da     15827504 May 22  2025 atmsbufr
+-rw-r--r-- 1 ting.lei       da     15131120 May 22  2025 atmsbufr_db
+-rw-r--r-- 1 ting.lei       da      3715144 May 22  2025 atmsbufrears
+-rw-r--r-- 1 ting.lei       da     67363540 Apr 23  2022 berror_stats
+-rw-r--r-- 1 ting.lei       da        28160 Jun  5  2026 convinfo
+-rw------- 1 ting.lei       da          300 Dec 16 21:53 coupler.res
+-rw-r--r-- 1 ting.lei       da     87536232 May 22  2025 crisfsbufr
+-rw-r--r-- 1 ting.lei       da     71462936 May 22  2025 crisfsbufr_db
+drwxr-sr-x 2 ting.lei       da        16384 Dec 16 21:51 crtm_coeffs
+-rw-r--r-- 1 ting.lei       da        25213 Jun  5  2026 current_bad_aircraft
+-rw-r--r-- 1 ting.lei       da   1493100520 Dec 16 21:59 dbzobs.nc
+-rwxr-xr-x 1 ting.lei       da       492800 Jun  5  2026 errtable
+-r--r--r-- 1 ting.lei       da        21036 Oct  1  2021 fv3_akbk
+-rw-r--r-- 1 ting.lei       da  22227756443 Dec 28 16:36 fv3_dynvars
+-rw-r--r-- 1 ting.lei       da    213427437 May 13  2022 fv3_grid_spec
+-rw-r--r-- 1 ting.lei       da   2772947864 Dec 28 16:36 fv3_phyvars
+-rw-r--r-- 1 ting.lei       da  11134675699 Dec 28 16:36 fv3_sfcdata
+-rw-r--r-- 1 ting.lei       da  47139539099 Dec 28 16:36 fv3_tracer
+-rwxr-xr-x 1 ting.lei       da          235 Jun  5  2026 gsd_sfcobs_provider.txt
+-rw-r--r-- 1 ting.lei       da      5732188 Sep 29 21:06 gsd_sfcobs_uselist.txt
+-rw-r--r-- 1 ting.lei       da        11803 Dec 25 16:49 gsiparm.anl
+-rw-r--r-- 1 ting.lei       da         2540 Jun  5  2026 hybens_info
+-rw-r--r-- 1 ting.lei       da     32958080 May 22  2025 iasibufr
+-rw-r--r-- 1 ting.lei       da     45756832 May 22  2025 iasibufr_db
+-rw-r--r-- 1 ting.lei       da    102739528 May 22  2025 iasibufrears
+-rw-r--r-- 1 ting.lei       da    800279496 May 22  2025 l2rwbufr
+-rw-r--r-- 1 ting.lei       da      4091752 May 22  2025 mhsbufr
+-rw-r--r-- 1 ting.lei       da      4160824 May 22  2025 mhsbufrears
+-rwxr-xr-x 1 ting.lei       da         8929 Jun  5  2026 ozinfo
+-rwxr-xr-x 1 ting.lei       da          266 Jun  5  2026 pcpinfo
+-rw-r--r-- 1 ting.lei       da     41362768 May 22  2025 prepbufr
+-rwxr-xr-x 1 ting.lei       da        58080 Jun  5  2026 prepobs_prep.bufrtable
+-rw-r--r-- 1 ting.lei       da       965144 Dec 16 21:51 satbias_in
+-rw-r--r-- 1 ting.lei       da      1030064 Dec 16 21:51 satbias_pc
+-rw-r--r-- 1 ting.lei       da       419939 Jun  5  2026 satinfo
+-rw-r--r-- 1 ting.lei       da     12389960 May 22  2025 satwndbufr
+-rw-r--r-- 1 ting.lei       da      2563264 May 22  2025 ssmisbufr
+-rw-r--r-- 1 ting.lei       da    106783048 Dec 26 01:27 xnorm_new.480.1351.1976
+PREPARED /lfs/h2/emc/da/noscrub/Ting.Lei/dr-gsi-3km-run/gsi_na3km_2024052701_ss220_dbz10km_wcoss2
+PBS: Running epilogue on parent mom node: nid002755...
+##### Job 159312920.dbqs01 - PBS Job Script:
+(Note: Duplicate #PBS entries are a function how PBS interprets and caches the original job script.)
+
+#!/bin/bash
+#PBS -A RRFS-DEV
+#PBS -q dev
+#PBS -l walltime=01:00:00
+#PBS -l select=1:mpiprocs=32:ncpus=32
+#PBS -l place=vscatter:exclhost
+#PBS -N gsi-prep
+#PBS -j oe -o prep_case.log
+W=/lfs/h2/emc/da/noscrub/Ting.Lei/dr-gsi-3km-run
+OLD=$W/gsi_na3km_2024052701_ss220_dbz10km
+NEW=${OLD}_wcoss2
+D=/lfs/h3/emc/lam/noscrub/samuel.degelia/rrfs-test-na3km_data
+die() { echo "STOP: $*"; exit 1; }
+module use /lfs/h2/emc/da/noscrub/Ting.Lei/dr-rdasapp-fork/RDASApp/modulefiles
+module load RDAS/wcoss2.intel
+cd $W || exit 1
+[ ! -e $NEW ] || die "$NEW exists already"
+
+echo "== 1. member 1, compared with Ursa"
+rm -f physics_ensemble/mem001.nc physics_ensemble/*.partial
+python3 conv.py $D/inputs/mem001/phy_data.nc_prepdbz physics_ensemble/mem001.nc || die "conversion failed"
+python3 conv.py compare physics_ensemble/mem001.nc ursa_inputs/physics_ensemble/mem001.nc || die "member 1 differs from Ursa"
+
+echo "== 2. members 2-30, 8 at a time"
+for i in $(seq 2 30); do printf 'mem%03d\n' $i; done |
+  xargs -P 8 -I{} python3 conv.py $D/inputs/{}/phy_data.nc_prepdbz physics_ensemble/{}.nc || die "a member failed"
+
+echo "== 3. new case: background"
+mkdir $NEW || exit 1
+cp $D/bkg/fv_core.res.tile1.nc   $NEW/fv3_dynvars & p1=$!
+cp $D/bkg/fv_tracer.res.tile1.nc $NEW/fv3_tracer  & p2=$!
+cp $D/bkg/sfc_data.nc            $NEW/fv3_sfcdata & p3=$!
+python3 conv.py $D/bkg/phy_data.nc_prepdbz $NEW/fv3_phyvars & p4=$!
+for p in $p1 $p2 $p3 $p4; do wait $p || die "a background file failed"; done
+chmod u+w $NEW/fv3_*
+echo "-- how Ursa made its fv3_phyvars, then ours"
+for f in $OLD $NEW; do
+  python3 -c "import sys,netCDF4 as n; d=n.Dataset(sys.argv[1]); print(getattr(d,'gsi_prep_source','?'), getattr(d,'gsi_prep_reversed_jedi_vertical_order','?'))" $f/fv3_phyvars
+done
+
+echo "== 4. new case: other inputs"
+for f in gsiparm.anl dbzobs.nc satbias_in satbias_pc coupler.res; do cp -p $OLD/$f $NEW/ || die "$f"; done
+cp -p ursa_inputs/xnorm_new.480.1351.1976 $NEW/ || die xnorm
+n=0
+for l in $(find $OLD -maxdepth 1 -type l ! -name 'fv3SAR01_ens_*' -printf '%f\n'); do
+  [ -e ursa_inputs/$l ] || die "ursa_inputs/$l is missing"
+  ln -s $W/ursa_inputs/$l $NEW/$l && n=$((n+1))
+done
+echo "input links: $n (expected 33)"
+for i in $(seq 1 30); do
+  m=$(printf 'mem%03d' $i)
+  ln -s $D/inputs/$m/fv_core.res.tile1.nc   $NEW/fv3SAR01_ens_$m-fv3_dynvars
+  ln -s $D/inputs/$m/fv_tracer.res.tile1.nc $NEW/fv3SAR01_ens_$m-fv3_tracer
+  ln -s $W/physics_ensemble/$m.nc           $NEW/fv3SAR01_ens_$m-fv3_phyvars
+done
+echo "ensemble links: $(ls $NEW | grep -c fv3SAR01_ens_) (expected 90)"
+echo "broken links: $(find $NEW -maxdepth 1 -xtype l | wc -l) (expected 0)"
+ls -lL $NEW | grep -v fv3SAR01_ens_
+touch $NEW/STAGED_COMPLETE
+echo "PREPARED $NEW"
+
+##### End of job script
+------------------------------------------------------------------
+
