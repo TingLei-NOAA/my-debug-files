@@ -1,0 +1,1166 @@
+OOPS_STATS ------------------------------------ Timing Statistics -------------------------------------
+OOPS_STATS --------------------------------------------------------------------------------------------
+OOPS_STATS Name                                                :   total (ms)   count    time/call (ms)
+OOPS_STATS ObsFilter::AcceptList::ObsFilter                    :        63.63     142            0.4481
+OOPS_STATS ObsFilter::AcceptList::postFilter                   :         0.02     140            0.0002
+OOPS_STATS ObsFilter::AcceptList::preProcess                   :       295.38     142            2.0801
+OOPS_STATS ObsFilter::AcceptList::priorFilter                  :         0.07     140            0.0005
+OOPS_STATS ObsFilter::Background Check::ObsFilter              :        10.22     288            0.0355
+OOPS_STATS ObsFilter::Background Check::postFilter             :      3675.82     288           12.7633
+OOPS_STATS ObsFilter::Background Check::preProcess             :        15.55     276            0.0563
+OOPS_STATS ObsFilter::Background Check::priorFilter            :         0.18     276            0.0006
+OOPS_STATS ObsFilter::BlackList::ObsFilter                     :         1.46      15            0.0971
+OOPS_STATS ObsFilter::BlackList::postFilter                    :       193.26      15           12.8842
+OOPS_STATS ObsFilter::Bounds Check::ObsFilter                  :        35.58     303            0.1174
+OOPS_STATS ObsFilter::Bounds Check::postFilter                 :     15077.59     295           51.1105
+OOPS_STATS ObsFilter::Bounds Check::preProcess                 :       203.46     234            0.8695
+OOPS_STATS ObsFilter::Bounds Check::priorFilter                :       201.97     226            0.8937
+OOPS_STATS ObsFilter::Create Diagnostic Flags::ObsFilter       :        32.00       8            4.0002
+OOPS_STATS ObsFilter::Create Diagnostic Flags::preProcess      :        14.33       8            1.7911
+OOPS_STATS ObsFilter::Difference Check::ObsFilter              :         1.04      12            0.0868
+OOPS_STATS ObsFilter::Difference Check::postFilter             :         0.00      12            0.0003
+OOPS_STATS ObsFilter::Difference Check::preProcess             :         0.02      12            0.0018
+OOPS_STATS ObsFilter::Difference Check::priorFilter            :         2.03      12            0.1688
+OOPS_STATS ObsFilter::Domain Check::ObsFilter                  :        24.73      22            1.1239
+OOPS_STATS ObsFilter::Domain Check::postFilter                 :       186.11      16           11.6317
+OOPS_STATS ObsFilter::Domain Check::preProcess                 :       203.98       7           29.1394
+OOPS_STATS ObsFilter::Domain Check::priorFilter                :         0.00       1            0.0007
+OOPS_STATS ObsFilter::DuplicateThinning::ObsFilter             :         9.30      53            0.1755
+OOPS_STATS ObsFilter::DuplicateThinning::postFilter            :         0.01      53            0.0002
+OOPS_STATS ObsFilter::DuplicateThinning::preProcess            :       224.88      53            4.2430
+OOPS_STATS ObsFilter::DuplicateThinning::priorFilter           :         0.03      53            0.0006
+OOPS_STATS ObsFilter::Gaussian Thinning::ObsFilter             :        10.37      10            1.0368
+OOPS_STATS ObsFilter::Gaussian Thinning::postFilter            :       253.29       6           42.2143
+OOPS_STATS ObsFilter::Gaussian Thinning::preProcess            :       193.70       4           48.4244
+OOPS_STATS ObsFilter::Perform Action::ObsFilter                :       101.73     677            0.1503
+OOPS_STATS ObsFilter::Perform Action::postFilter               :     12827.47     671           19.1169
+OOPS_STATS ObsFilter::Perform Action::preProcess               :      3055.59     628            4.8656
+OOPS_STATS ObsFilter::Perform Action::priorFilter              :       307.02     626            0.4904
+OOPS_STATS ObsFilter::RejectList::ObsFilter                    :        24.96      59            0.4231
+OOPS_STATS ObsFilter::RejectList::postFilter                   :         2.28      59            0.0386
+OOPS_STATS ObsFilter::RejectList::preProcess                   :       510.02      51           10.0003
+OOPS_STATS ObsFilter::RejectList::priorFilter                  :         0.03      51            0.0007
+OOPS_STATS ObsFilter::Variable Assignment::ObsFilter           :        20.01     163            0.1228
+OOPS_STATS ObsFilter::Variable Assignment::postFilter          :       323.94     151            2.1453
+OOPS_STATS ObsFilter::Variable Assignment::preProcess          :       248.50      92            2.7011
+OOPS_STATS ObsFilter::Variable Assignment::priorFilter         :         8.09      88            0.0920
+OOPS_STATS ObsFilter::Variable Transforms::ObsFilter           :        44.97      16            2.8104
+OOPS_STATS ObsFilter::Variable Transforms::postFilter          :         0.00      14            0.0002
+OOPS_STATS ObsFilter::Variable Transforms::preProcess          :       197.55      16           12.3467
+OOPS_STATS ObsFilter::Variable Transforms::priorFilter         :        41.26      14            2.9469
+OOPS_STATS Vader::Vader                                        :       115.10       8           14.3876
+OOPS_STATS Vader::changeVar                                    :       183.46       5           36.6924
+OOPS_STATS Vader::changeVarTraj                                :        85.62       4           21.4040
+OOPS_STATS fv3jedi::IOFms::IOFms                               :        48.22      32            1.5070
+OOPS_STATS fv3jedi::IOFms::read state                          :     35547.52      31         1146.6943
+OOPS_STATS fv3jedi::IOFms::write increment                     :      2225.32       1         2225.3191
+OOPS_STATS fv3jedi::IOFms::~IOFms                              :         0.15      32            0.0048
+OOPS_STATS fv3jedi::LinVarChaC2A::LinVarChaC2A                 :        17.10       2            8.5500
+OOPS_STATS fv3jedi::LinVarChaC2A::multiply                     :       368.78     102            3.6155
+OOPS_STATS fv3jedi::LinVarChaC2A::multiplyAD                   :       361.11     102            3.5403
+OOPS_STATS fv3jedi::LinVarChaC2A::~LinVarChaC2A                :         0.05       2            0.0265
+OOPS_STATS fv3jedi::LinVarChaModel2GeoVaLs::LinVarChaModel2Geo :         8.10       2            4.0484
+OOPS_STATS fv3jedi::LinVarChaModel2GeoVaLs::multiply           :       468.57     100            4.6857
+OOPS_STATS fv3jedi::LinVarChaModel2GeoVaLs::multiplyAD         :       489.60     102            4.8000
+OOPS_STATS fv3jedi::LinVarChaModel2GeoVaLs::~LinVarChaModel2Ge :         0.05       2            0.0273
+OOPS_STATS fv3jedi::State::changeResolution build interpolator :      5034.81      46          109.4524
+OOPS_STATS fv3jedi::State::changeResolution fromFieldSet       :       396.88      46            8.6278
+OOPS_STATS fv3jedi::State::changeResolution interpolate        :      2862.21      46           62.2220
+OOPS_STATS fv3jedi::State::changeResolution toFieldSet         :      1469.00      46           31.9349
+OOPS_STATS fv3jedi::VarChaModel2GeoVaLs::VarChaModel2GeoVaLs   :         0.14       5            0.0277
+OOPS_STATS fv3jedi::VarChaModel2GeoVaLs::changeVar             :      1611.15       5          322.2296
+OOPS_STATS fv3jedi::VarChaModel2GeoVaLs::~VarChaModel2GeoVaLs  :         0.02       5            0.0040
+OOPS_STATS ioda::ObsSpace::get_db(DateTime)                    :        32.28     497            0.0650
+OOPS_STATS ioda::ObsSpace::get_db(bool)                        :      1228.32  165998            0.0074
+OOPS_STATS ioda::ObsSpace::get_db(double)                      :       284.48   41661            0.0068
+OOPS_STATS ioda::ObsSpace::get_db(float)                       :       200.25   14509            0.0138
+OOPS_STATS ioda::ObsSpace::get_db(int)                         :        29.04    4701            0.0062
+OOPS_STATS ioda::ObsSpace::get_db(string)                      :         4.36     276            0.0158
+OOPS_STATS ioda::ObsSpace::load                                :     16239.94      64          253.7490
+OOPS_STATS ioda::ObsSpace::put_db(bool)                        :       537.87   61220            0.0088
+OOPS_STATS ioda::ObsSpace::put_db(double)                      :       337.67   45668            0.0074
+OOPS_STATS ioda::ObsSpace::put_db(float)                       :       192.80   23488            0.0082
+OOPS_STATS ioda::ObsSpace::put_db(int)                         :        79.00    8026            0.0098
+OOPS_STATS oops::Covariance::HybridCovariance                  :     76429.04       1        76429.0436
+OOPS_STATS oops::Covariance::SABER::Constructor                :         0.58       2            0.2906
+OOPS_STATS oops::Covariance::SABER::linearize                  :      4722.32       4         1180.5812
+OOPS_STATS oops::Covariance::SABER::multiply                   :    783052.29     204         3838.4916
+OOPS_STATS oops::Covariance::hybrid::Constructor               :         0.01       1            0.0090
+OOPS_STATS oops::Covariance::hybrid::linearize                 :      4722.35       2         2361.1738
+OOPS_STATS oops::Covariance::hybrid::multiply                  :    785320.50     102         7699.2206
+OOPS_STATS oops::GeoVaLs::GeoVaLs                              :       141.28   13248            0.0107
+OOPS_STATS oops::GeoVaLs::fill                                 :        88.08  117678            0.0007
+OOPS_STATS oops::GeoVaLs::fillAD                               :        43.78   90168            0.0005
+OOPS_STATS oops::GeoVaLs::~GeoVaLs                             :        17.58   13248            0.0013
+OOPS_STATS oops::Geometry::Geometry                            :      9063.08       4         2265.7691
+OOPS_STATS oops::Geometry::variableSizes                       :         3.95    1090            0.0036
+OOPS_STATS oops::Geometry::~Geometry                           :        99.18       4           24.7952
+OOPS_STATS oops::GetValues::GetValues                          :     12546.67     320           39.2083
+OOPS_STATS oops::GetValues::fillGeoVaLs                        :        65.93     320            0.2060
+OOPS_STATS oops::GetValues::fillGeoVaLsAD                      :       633.24    6528            0.0970
+OOPS_STATS oops::GetValues::fillGeoVaLsTL                      :      3085.17    6400            0.4821
+OOPS_STATS oops::GetValues::finalize                           :        40.49     320            0.1265
+OOPS_STATS oops::GetValues::finalizeAD                         :       492.07    6528            0.0754
+OOPS_STATS oops::GetValues::finalizeTL                         :       687.07    6400            0.1074
+OOPS_STATS oops::GetValues::initialize                         :        10.25     320            0.0320
+OOPS_STATS oops::GetValues::initializeAD                       :        91.20    6528            0.0140
+OOPS_STATS oops::GetValues::initializeTL                       :       199.06    6400            0.0311
+OOPS_STATS oops::GetValues::process                            :         5.61     320            0.0175
+OOPS_STATS oops::GetValues::processAD                          :       382.50    6528            0.0586
+OOPS_STATS oops::GetValues::processTL                          :        37.78    6400            0.0059
+OOPS_STATS oops::Increment::Increment                          :      4315.00     983            4.3896
+OOPS_STATS oops::Increment::axpy                               :     10764.09    2750            3.9142
+OOPS_STATS oops::Increment::diff                               :      6611.90      36          183.6639
+OOPS_STATS oops::Increment::dot_product_with                   :     29908.10    2959           10.1075
+OOPS_STATS oops::Increment::fromFieldSet                       :      2090.18     306            6.8307
+OOPS_STATS oops::Increment::operator*=                         :       861.12     403            2.1368
+OOPS_STATS oops::Increment::operator+=                         :      2724.02     636            4.2830
+OOPS_STATS oops::Increment::operator+=(State, Increment)       :       801.81       2          400.9031
+OOPS_STATS oops::Increment::operator-=                         :       145.28      30            4.8426
+OOPS_STATS oops::Increment::operator=                          :      3937.13    1047            3.7604
+OOPS_STATS oops::Increment::print                              :       839.63      15           55.9751
+OOPS_STATS oops::Increment::serialSize                         :         1.27     441            0.0029
+OOPS_STATS oops::Increment::toFieldSet                         :      2261.06     436            5.1859
+OOPS_STATS oops::Increment::write                              :      2335.11       1         2335.1060
+OOPS_STATS oops::Increment::zero                               :       415.99     307            1.3550
+OOPS_STATS oops::Increment::~Increment                         :        32.52     983            0.0331
+OOPS_STATS oops::IodaSave::a_poolCreateInit                    :      3614.32      64           56.4738
+OOPS_STATS oops::IodaSave::b_poolSave                          :      6335.57      64           98.9933
+OOPS_STATS oops::IodaSave::c_barrier1                          :      3928.73      64           61.3864
+OOPS_STATS oops::IodaSave::d_poolFinalize                      :      4934.97      64           77.1088
+OOPS_STATS oops::IodaSave::e_barrier2                          :      3203.13      64           50.0488
+OOPS_STATS oops::IodaSave::fin_post                            :      4933.87      64           77.0918
+OOPS_STATS oops::IodaSave::init_poolSetup                      :      3613.31      64           56.4580
+OOPS_STATS oops::IodaSave::init_writerProc                     :         0.60      64            0.0094
+OOPS_STATS oops::IodaSave::post_closeFiles                     :       342.62      64            5.3534
+OOPS_STATS oops::IodaSave::post_copyGroup                      :      4189.42      64           65.4596
+OOPS_STATS oops::IodaSave::post_createWriter                   :        74.76      64            1.1681
+OOPS_STATS oops::IodaSave::post_openReader                     :        84.27      64            1.3168
+OOPS_STATS oops::IodaSave::post_remove                         :       176.84      64            2.7632
+OOPS_STATS oops::IodaSave::post_rename                         :        63.98      64            0.9997
+OOPS_STATS oops::IodaSave::save_engineFinalize                 :         0.03      64            0.0005
+OOPS_STATS oops::IodaSave::save_fileClose                      :       403.13      64            6.2990
+OOPS_STATS oops::IodaSave::save_fileCreate                     :       596.86      64            9.3260
+OOPS_STATS oops::IodaSave::save_ioWriteGroup                   :      5334.95      64           83.3586
+OOPS_STATS oops::IodaSave::tv_poolRecv                         :       459.75    5243            0.0877
+OOPS_STATS oops::IodaSave::tv_poolWrite                        :       593.56    5243            0.1132
+OOPS_STATS oops::IodaSave::tv_selectPatch                      :        13.37    5243            0.0026
+OOPS_STATS oops::IodaSave::tv_writeNonLoc                      :         1.14      16            0.0714
+OOPS_STATS oops::IodaSave::wg_copyVarData                      :      1389.67      64           21.7135
+OOPS_STATS oops::IodaSave::wg_createVars                       :       620.79      64            9.6999
+OOPS_STATS oops::IodaSave::wg_dimScales                        :       359.37      64            5.6151
+OOPS_STATS oops::IodaSave::wg_maxStringLengths                 :      2919.54      64           45.6179
+OOPS_STATS oops::LinearObsOper::abi_g16::LinearObsOperator     :         5.68       2            2.8424
+OOPS_STATS oops::LinearObsOper::abi_g16::requiredVars          :         0.00       2            0.0008
+OOPS_STATS oops::LinearObsOper::abi_g16::setTrajectory         :        28.35       2           14.1735
+OOPS_STATS oops::LinearObsOper::abi_g16::simulateObsAD         :     25112.68     102          246.2027
+OOPS_STATS oops::LinearObsOper::abi_g16::simulateObsTL         :        12.04     100            0.1204
+OOPS_STATS oops::LinearObsOper::abi_g16::~LinearObsOperator    :        34.49       2           17.2438
+OOPS_STATS oops::LinearObsOper::abi_g18::LinearObsOperator     :         0.72       2            0.3584
+OOPS_STATS oops::LinearObsOper::abi_g18::requiredVars          :         0.00       2            0.0004
+OOPS_STATS oops::LinearObsOper::abi_g18::setTrajectory         :        16.57       2            8.2839
+OOPS_STATS oops::LinearObsOper::abi_g18::simulateObsAD         :       344.49     102            3.3774
+OOPS_STATS oops::LinearObsOper::abi_g18::simulateObsTL         :         3.70     100            0.0370
+OOPS_STATS oops::LinearObsOper::abi_g18::~LinearObsOperator    :         0.06       2            0.0290
+OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_181: :         0.06       2            0.0292
+OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_181: :         0.00       2            0.0008
+OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_181: :         0.06       2            0.0311
+OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_181: :         0.50     102            0.0049
+OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_181: :         0.39     100            0.0039
+OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_181: :         0.01       2            0.0038
+OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_183: :         0.05       2            0.0254
+OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_183: :         0.00       2            0.0005
+OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_183: :         0.06       2            0.0300
+OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_183: :         0.35     102            0.0034
+OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_183: :         0.31     100            0.0031
+OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_183: :         0.01       2            0.0035
+OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_187: :         0.05       2            0.0256
+OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_187: :         0.00       2            0.0004
+OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_187: :         0.06       2            0.0284
+OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_187: :         0.38     102            0.0038
+OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_187: :         0.31     100            0.0031
+OOPS_STATS oops::LinearObsOper::adpsfc_airTemperatureAt2M_187: :         0.01       2            0.0048
+OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.05       2            0.0246
+OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.00       2            0.0003
+OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.06       2            0.0312
+OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.39     102            0.0038
+OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.34     100            0.0034
+OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.01       2            0.0033
+OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.05       2            0.0233
+OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.00       2            0.0004
+OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.06       2            0.0298
+OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.40     102            0.0039
+OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.34     100            0.0034
+OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.01       2            0.0036
+OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.05       2            0.0229
+OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.00       2            0.0004
+OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.06       2            0.0293
+OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.43     102            0.0042
+OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.37     100            0.0037
+OOPS_STATS oops::LinearObsOper::adpsfc_specificHumidityAt2M_18 :         0.01       2            0.0040
+OOPS_STATS oops::LinearObsOper::adpsfc_stationPressure_181::Li :         0.03       2            0.0162
+OOPS_STATS oops::LinearObsOper::adpsfc_stationPressure_181::re :         0.00       2            0.0004
+OOPS_STATS oops::LinearObsOper::adpsfc_stationPressure_181::se :         0.06       2            0.0294
+OOPS_STATS oops::LinearObsOper::adpsfc_stationPressure_181::si :         0.41     102            0.0040
+OOPS_STATS oops::LinearObsOper::adpsfc_stationPressure_181::si :         0.32     100            0.0032
+OOPS_STATS oops::LinearObsOper::adpsfc_stationPressure_181::~L :         0.01       2            0.0036
+OOPS_STATS oops::LinearObsOper::adpsfc_stationPressure_187::Li :         0.03       2            0.0152
+OOPS_STATS oops::LinearObsOper::adpsfc_stationPressure_187::re :         0.00       2            0.0003
+OOPS_STATS oops::LinearObsOper::adpsfc_stationPressure_187::se :         0.06       2            0.0313
+OOPS_STATS oops::LinearObsOper::adpsfc_stationPressure_187::si :         0.37     102            0.0036
+OOPS_STATS oops::LinearObsOper::adpsfc_stationPressure_187::si :         0.29     100            0.0029
+OOPS_STATS oops::LinearObsOper::adpsfc_stationPressure_187::~L :         0.01       2            0.0038
+OOPS_STATS oops::LinearObsOper::adpsfc_winds_281::LinearObsOpe :         0.12       2            0.0614
+OOPS_STATS oops::LinearObsOper::adpsfc_winds_281::requiredVars :         0.00       2            0.0006
+OOPS_STATS oops::LinearObsOper::adpsfc_winds_281::setTrajector :         0.09       2            0.0466
+OOPS_STATS oops::LinearObsOper::adpsfc_winds_281::simulateObsA :         0.52     102            0.0051
+OOPS_STATS oops::LinearObsOper::adpsfc_winds_281::simulateObsT :         0.42     100            0.0042
+OOPS_STATS oops::LinearObsOper::adpsfc_winds_281::~LinearObsOp :         0.01       2            0.0070
+OOPS_STATS oops::LinearObsOper::adpsfc_winds_284::LinearObsOpe :         0.12       2            0.0589
+OOPS_STATS oops::LinearObsOper::adpsfc_winds_284::requiredVars :         0.00       2            0.0006
+OOPS_STATS oops::LinearObsOper::adpsfc_winds_284::setTrajector :         0.09       2            0.0449
+OOPS_STATS oops::LinearObsOper::adpsfc_winds_284::simulateObsA :         0.36     102            0.0035
+OOPS_STATS oops::LinearObsOper::adpsfc_winds_284::simulateObsT :         0.32     100            0.0032
+OOPS_STATS oops::LinearObsOper::adpsfc_winds_284::~LinearObsOp :         0.01       2            0.0053
+OOPS_STATS oops::LinearObsOper::adpsfc_winds_287::LinearObsOpe :         0.12       2            0.0588
+OOPS_STATS oops::LinearObsOper::adpsfc_winds_287::requiredVars :         0.00       2            0.0004
+OOPS_STATS oops::LinearObsOper::adpsfc_winds_287::setTrajector :         0.09       2            0.0441
+OOPS_STATS oops::LinearObsOper::adpsfc_winds_287::simulateObsA :         0.35     102            0.0034
+OOPS_STATS oops::LinearObsOper::adpsfc_winds_287::simulateObsT :         0.33     100            0.0033
+OOPS_STATS oops::LinearObsOper::adpsfc_winds_287::~LinearObsOp :         0.01       2            0.0043
+OOPS_STATS oops::LinearObsOper::adpupa_airTemperature_120::Lin :        22.10       2           11.0523
+OOPS_STATS oops::LinearObsOper::adpupa_airTemperature_120::req :         0.00       2            0.0011
+OOPS_STATS oops::LinearObsOper::adpupa_airTemperature_120::set :         0.68       2            0.3411
+OOPS_STATS oops::LinearObsOper::adpupa_airTemperature_120::sim :         1.23     102            0.0121
+OOPS_STATS oops::LinearObsOper::adpupa_airTemperature_120::sim :        43.95     100            0.4395
+OOPS_STATS oops::LinearObsOper::adpupa_airTemperature_120::~Li :        16.92       2            8.4594
+OOPS_STATS oops::LinearObsOper::adpupa_airTemperature_132::Lin :         0.09       2            0.0435
+OOPS_STATS oops::LinearObsOper::adpupa_airTemperature_132::req :         0.00       2            0.0011
+OOPS_STATS oops::LinearObsOper::adpupa_airTemperature_132::set :         0.09       2            0.0443
+OOPS_STATS oops::LinearObsOper::adpupa_airTemperature_132::sim :         0.64     102            0.0063
+OOPS_STATS oops::LinearObsOper::adpupa_airTemperature_132::sim :         1.16     100            0.0116
+OOPS_STATS oops::LinearObsOper::adpupa_airTemperature_132::~Li :         0.02       2            0.0108
+OOPS_STATS oops::LinearObsOper::adpupa_specificHumidity_120::L :         0.08       2            0.0424
+OOPS_STATS oops::LinearObsOper::adpupa_specificHumidity_120::r :         0.00       2            0.0006
+OOPS_STATS oops::LinearObsOper::adpupa_specificHumidity_120::s :         0.44       2            0.2194
+OOPS_STATS oops::LinearObsOper::adpupa_specificHumidity_120::s :         0.85     102            0.0084
+OOPS_STATS oops::LinearObsOper::adpupa_specificHumidity_120::s :         1.08     100            0.0108
+OOPS_STATS oops::LinearObsOper::adpupa_specificHumidity_120::~ :         0.01       2            0.0049
+OOPS_STATS oops::LinearObsOper::adpupa_specificHumidity_132::L :         0.08       2            0.0416
+OOPS_STATS oops::LinearObsOper::adpupa_specificHumidity_132::r :         0.00       2            0.0004
+OOPS_STATS oops::LinearObsOper::adpupa_specificHumidity_132::s :         0.07       2            0.0360
+OOPS_STATS oops::LinearObsOper::adpupa_specificHumidity_132::s :         0.33     102            0.0032
+OOPS_STATS oops::LinearObsOper::adpupa_specificHumidity_132::s :         0.32     100            0.0032
+OOPS_STATS oops::LinearObsOper::adpupa_specificHumidity_132::~ :         0.01       2            0.0043
+OOPS_STATS oops::LinearObsOper::adpupa_stationPressure_120::Li :         0.93       2            0.4654
+OOPS_STATS oops::LinearObsOper::adpupa_stationPressure_120::re :         0.00       2            0.0009
+OOPS_STATS oops::LinearObsOper::adpupa_stationPressure_120::se :         0.06       2            0.0325
+OOPS_STATS oops::LinearObsOper::adpupa_stationPressure_120::si :         0.76     102            0.0075
+OOPS_STATS oops::LinearObsOper::adpupa_stationPressure_120::si :        12.48     100            0.1248
+OOPS_STATS oops::LinearObsOper::adpupa_stationPressure_120::~L :        12.15       2            6.0739
+OOPS_STATS oops::LinearObsOper::adpupa_winds_220::LinearObsOpe :         0.09       2            0.0447
+OOPS_STATS oops::LinearObsOper::adpupa_winds_220::requiredVars :         0.00       2            0.0006
+OOPS_STATS oops::LinearObsOper::adpupa_winds_220::setTrajector :         0.42       2            0.2096
+OOPS_STATS oops::LinearObsOper::adpupa_winds_220::simulateObsA :         1.42     102            0.0139
+OOPS_STATS oops::LinearObsOper::adpupa_winds_220::simulateObsT :         1.73     100            0.0173
+OOPS_STATS oops::LinearObsOper::adpupa_winds_220::~LinearObsOp :         0.02       2            0.0082
+OOPS_STATS oops::LinearObsOper::adpupa_winds_232::LinearObsOpe :         0.09       2            0.0427
+OOPS_STATS oops::LinearObsOper::adpupa_winds_232::requiredVars :         0.00       2            0.0004
+OOPS_STATS oops::LinearObsOper::adpupa_winds_232::setTrajector :         0.07       2            0.0358
+OOPS_STATS oops::LinearObsOper::adpupa_winds_232::simulateObsA :         0.34     102            0.0033
+OOPS_STATS oops::LinearObsOper::adpupa_winds_232::simulateObsT :         0.31     100            0.0031
+OOPS_STATS oops::LinearObsOper::adpupa_winds_232::~LinearObsOp :         0.01       2            0.0044
+OOPS_STATS oops::LinearObsOper::aircar_airTemperature_133::Lin :         0.08       2            0.0421
+OOPS_STATS oops::LinearObsOper::aircar_airTemperature_133::req :         0.00       2            0.0007
+OOPS_STATS oops::LinearObsOper::aircar_airTemperature_133::set :         0.12       2            0.0614
+OOPS_STATS oops::LinearObsOper::aircar_airTemperature_133::sim :         0.45     102            0.0044
+OOPS_STATS oops::LinearObsOper::aircar_airTemperature_133::sim :         0.42     100            0.0042
+OOPS_STATS oops::LinearObsOper::aircar_airTemperature_133::~Li :         0.01       2            0.0052
+OOPS_STATS oops::LinearObsOper::aircar_specificHumidity_133::L :         0.08       2            0.0419
+OOPS_STATS oops::LinearObsOper::aircar_specificHumidity_133::r :         0.00       2            0.0004
+OOPS_STATS oops::LinearObsOper::aircar_specificHumidity_133::s :         0.08       2            0.0388
+OOPS_STATS oops::LinearObsOper::aircar_specificHumidity_133::s :         0.38     102            0.0038
+OOPS_STATS oops::LinearObsOper::aircar_specificHumidity_133::s :         0.33     100            0.0033
+OOPS_STATS oops::LinearObsOper::aircar_specificHumidity_133::~ :         0.01       2            0.0042
+OOPS_STATS oops::LinearObsOper::aircar_winds_233::LinearObsOpe :         0.08       2            0.0418
+OOPS_STATS oops::LinearObsOper::aircar_winds_233::requiredVars :         0.00       2            0.0003
+OOPS_STATS oops::LinearObsOper::aircar_winds_233::setTrajector :         0.07       2            0.0351
+OOPS_STATS oops::LinearObsOper::aircar_winds_233::simulateObsA :         0.31     102            0.0031
+OOPS_STATS oops::LinearObsOper::aircar_winds_233::simulateObsT :         0.32     100            0.0032
+OOPS_STATS oops::LinearObsOper::aircar_winds_233::~LinearObsOp :         0.01       2            0.0036
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_130::Lin :         0.08       2            0.0403
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_130::req :         0.00       2            0.0004
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_130::set :         0.07       2            0.0343
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_130::sim :         0.26     102            0.0025
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_130::sim :         0.24     100            0.0024
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_130::~Li :         0.01       2            0.0033
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_131::Lin :         0.08       2            0.0400
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_131::req :         0.00       2            0.0005
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_131::set :         0.07       2            0.0362
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_131::sim :         0.26     102            0.0026
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_131::sim :         0.24     100            0.0024
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_131::~Li :         0.01       2            0.0036
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_134::Lin :         0.08       2            0.0399
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_134::req :         0.00       2            0.0004
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_134::set :         0.07       2            0.0373
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_134::sim :         0.28     102            0.0027
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_134::sim :         0.24     100            0.0024
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_134::~Li :         0.01       2            0.0040
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_135::Lin :         0.09       2            0.0449
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_135::req :         0.00       2            0.0007
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_135::set :         0.07       2            0.0369
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_135::sim :         0.25     102            0.0025
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_135::sim :         0.22     100            0.0022
+OOPS_STATS oops::LinearObsOper::aircft_airTemperature_135::~Li :         0.01       2            0.0035
+OOPS_STATS oops::LinearObsOper::aircft_specificHumidity_134::L :         0.08       2            0.0413
+OOPS_STATS oops::LinearObsOper::aircft_specificHumidity_134::r :         0.00       2            0.0007
+OOPS_STATS oops::LinearObsOper::aircft_specificHumidity_134::s :         0.07       2            0.0360
+OOPS_STATS oops::LinearObsOper::aircft_specificHumidity_134::s :         0.28     102            0.0027
+OOPS_STATS oops::LinearObsOper::aircft_specificHumidity_134::s :         0.25     100            0.0025
+OOPS_STATS oops::LinearObsOper::aircft_specificHumidity_134::~ :         0.01       2            0.0045
+OOPS_STATS oops::LinearObsOper::aircft_winds_230::LinearObsOpe :         0.08       2            0.0417
+OOPS_STATS oops::LinearObsOper::aircft_winds_230::requiredVars :         0.00       2            0.0003
+OOPS_STATS oops::LinearObsOper::aircft_winds_230::setTrajector :         0.06       2            0.0325
+OOPS_STATS oops::LinearObsOper::aircft_winds_230::simulateObsA :         0.27     102            0.0026
+OOPS_STATS oops::LinearObsOper::aircft_winds_230::simulateObsT :         0.25     100            0.0025
+OOPS_STATS oops::LinearObsOper::aircft_winds_230::~LinearObsOp :         0.01       2            0.0037
+OOPS_STATS oops::LinearObsOper::aircft_winds_231::LinearObsOpe :         0.09       2            0.0426
+OOPS_STATS oops::LinearObsOper::aircft_winds_231::requiredVars :         0.00       2            0.0004
+OOPS_STATS oops::LinearObsOper::aircft_winds_231::setTrajector :         0.07       2            0.0346
+OOPS_STATS oops::LinearObsOper::aircft_winds_231::simulateObsA :         0.29     102            0.0029
+OOPS_STATS oops::LinearObsOper::aircft_winds_231::simulateObsT :         0.29     100            0.0029
+OOPS_STATS oops::LinearObsOper::aircft_winds_231::~LinearObsOp :         0.01       2            0.0038
+OOPS_STATS oops::LinearObsOper::aircft_winds_234::LinearObsOpe :         0.08       2            0.0420
+OOPS_STATS oops::LinearObsOper::aircft_winds_234::requiredVars :         0.00       2            0.0004
+OOPS_STATS oops::LinearObsOper::aircft_winds_234::setTrajector :         0.07       2            0.0343
+OOPS_STATS oops::LinearObsOper::aircft_winds_234::simulateObsA :         0.27     102            0.0027
+OOPS_STATS oops::LinearObsOper::aircft_winds_234::simulateObsT :         0.26     100            0.0026
+OOPS_STATS oops::LinearObsOper::aircft_winds_234::~LinearObsOp :         0.01       2            0.0039
+OOPS_STATS oops::LinearObsOper::aircft_winds_235::LinearObsOpe :         0.09       2            0.0426
+OOPS_STATS oops::LinearObsOper::aircft_winds_235::requiredVars :         0.00       2            0.0003
+OOPS_STATS oops::LinearObsOper::aircft_winds_235::setTrajector :         0.07       2            0.0346
+OOPS_STATS oops::LinearObsOper::aircft_winds_235::simulateObsA :         0.29     102            0.0029
+OOPS_STATS oops::LinearObsOper::aircft_winds_235::simulateObsT :         0.26     100            0.0026
+OOPS_STATS oops::LinearObsOper::aircft_winds_235::~LinearObsOp :         0.01       2            0.0039
+OOPS_STATS oops::LinearObsOper::amsua_metop-b::LinearObsOperat :         0.68       2            0.3418
+OOPS_STATS oops::LinearObsOper::amsua_metop-b::requiredVars    :         0.00       2            0.0005
+OOPS_STATS oops::LinearObsOper::amsua_metop-b::setTrajectory   :       160.57       2           80.2835
+OOPS_STATS oops::LinearObsOper::amsua_metop-b::simulateObsAD   :       396.90     102            3.8912
+OOPS_STATS oops::LinearObsOper::amsua_metop-b::simulateObsTL   :         2.62     100            0.0262
+OOPS_STATS oops::LinearObsOper::amsua_metop-b::~LinearObsOpera :         0.07       2            0.0361
+OOPS_STATS oops::LinearObsOper::amsua_metop-c::LinearObsOperat :         0.67       2            0.3333
+OOPS_STATS oops::LinearObsOper::amsua_metop-c::requiredVars    :         0.00       2            0.0002
+OOPS_STATS oops::LinearObsOper::amsua_metop-c::setTrajectory   :       222.65       2          111.3270
+OOPS_STATS oops::LinearObsOper::amsua_metop-c::simulateObsAD   :       394.76     102            3.8702
+OOPS_STATS oops::LinearObsOper::amsua_metop-c::simulateObsTL   :         3.06     100            0.0306
+OOPS_STATS oops::LinearObsOper::amsua_metop-c::~LinearObsOpera :         0.06       2            0.0298
+OOPS_STATS oops::LinearObsOper::amsua_n19::LinearObsOperator   :         0.70       2            0.3504
+OOPS_STATS oops::LinearObsOper::amsua_n19::requiredVars        :         0.00       2            0.0002
+OOPS_STATS oops::LinearObsOper::amsua_n19::setTrajectory       :       136.98       2           68.4924
+OOPS_STATS oops::LinearObsOper::amsua_n19::simulateObsAD       :       402.29     102            3.9440
+OOPS_STATS oops::LinearObsOper::amsua_n19::simulateObsTL       :         2.42     100            0.0242
+OOPS_STATS oops::LinearObsOper::amsua_n19::~LinearObsOperator  :         0.06       2            0.0308
+OOPS_STATS oops::LinearObsOper::atms_n20::LinearObsOperator    :         0.67       2            0.3347
+OOPS_STATS oops::LinearObsOper::atms_n20::requiredVars         :         0.00       2            0.0003
+OOPS_STATS oops::LinearObsOper::atms_n20::setTrajectory        :       183.14       2           91.5690
+OOPS_STATS oops::LinearObsOper::atms_n20::simulateObsAD        :       672.59     102            6.5941
+OOPS_STATS oops::LinearObsOper::atms_n20::simulateObsTL        :         4.27     100            0.0427
+OOPS_STATS oops::LinearObsOper::atms_n20::~LinearObsOperator   :         0.06       2            0.0302
+OOPS_STATS oops::LinearObsOper::atms_n21::LinearObsOperator    :         0.64       2            0.3215
+OOPS_STATS oops::LinearObsOper::atms_n21::requiredVars         :         0.00       2            0.0002
+OOPS_STATS oops::LinearObsOper::atms_n21::setTrajectory        :      2491.76       2         1245.8788
+OOPS_STATS oops::LinearObsOper::atms_n21::simulateObsAD        :       593.73     102            5.8209
+OOPS_STATS oops::LinearObsOper::atms_n21::simulateObsTL        :        38.34     100            0.3834
+OOPS_STATS oops::LinearObsOper::atms_n21::~LinearObsOperator   :         0.13       2            0.0654
+OOPS_STATS oops::LinearObsOper::atms_npp::LinearObsOperator    :         0.67       2            0.3347
+OOPS_STATS oops::LinearObsOper::atms_npp::requiredVars         :         0.00       2            0.0005
+OOPS_STATS oops::LinearObsOper::atms_npp::setTrajectory        :      2112.90       2         1056.4510
+OOPS_STATS oops::LinearObsOper::atms_npp::simulateObsAD        :       573.13     102            5.6189
+OOPS_STATS oops::LinearObsOper::atms_npp::simulateObsTL        :        30.33     100            0.3033
+OOPS_STATS oops::LinearObsOper::atms_npp::~LinearObsOperator   :         0.08       2            0.0391
+OOPS_STATS oops::LinearObsOper::iasi_metop-b::LinearObsOperato :        23.97       2           11.9854
+OOPS_STATS oops::LinearObsOper::iasi_metop-b::requiredVars     :         0.00       2            0.0004
+OOPS_STATS oops::LinearObsOper::iasi_metop-b::setTrajectory    :      1043.03       2          521.5161
+OOPS_STATS oops::LinearObsOper::iasi_metop-b::simulateObsAD    :     13855.90     102          135.8422
+OOPS_STATS oops::LinearObsOper::iasi_metop-b::simulateObsTL    :         4.77     100            0.0477
+OOPS_STATS oops::LinearObsOper::iasi_metop-b::~LinearObsOperat :         0.28       2            0.1397
+OOPS_STATS oops::LinearObsOper::iasi_metop-c::LinearObsOperato :        23.93       2           11.9653
+OOPS_STATS oops::LinearObsOper::iasi_metop-c::requiredVars     :         0.00       2            0.0002
+OOPS_STATS oops::LinearObsOper::iasi_metop-c::setTrajectory    :      1077.49       2          538.7454
+OOPS_STATS oops::LinearObsOper::iasi_metop-c::simulateObsAD    :     13464.27     102          132.0026
+OOPS_STATS oops::LinearObsOper::iasi_metop-c::simulateObsTL    :         5.24     100            0.0524
+OOPS_STATS oops::LinearObsOper::iasi_metop-c::~LinearObsOperat :         0.25       2            0.1243
+OOPS_STATS oops::LinearObsOper::msonet_airTemperatureAt2M_188: :         0.05       2            0.0242
+OOPS_STATS oops::LinearObsOper::msonet_airTemperatureAt2M_188: :         0.00       2            0.0006
+OOPS_STATS oops::LinearObsOper::msonet_airTemperatureAt2M_188: :         0.06       2            0.0313
+OOPS_STATS oops::LinearObsOper::msonet_airTemperatureAt2M_188: :         0.47     102            0.0046
+OOPS_STATS oops::LinearObsOper::msonet_airTemperatureAt2M_188: :         0.39     100            0.0039
+OOPS_STATS oops::LinearObsOper::msonet_airTemperatureAt2M_188: :         0.01       2            0.0026
+OOPS_STATS oops::LinearObsOper::msonet_specificHumidityAt2M_18 :         0.07       2            0.0341
+OOPS_STATS oops::LinearObsOper::msonet_specificHumidityAt2M_18 :         0.00       2            0.0005
+OOPS_STATS oops::LinearObsOper::msonet_specificHumidityAt2M_18 :         0.06       2            0.0324
+OOPS_STATS oops::LinearObsOper::msonet_specificHumidityAt2M_18 :         0.47     102            0.0046
+OOPS_STATS oops::LinearObsOper::msonet_specificHumidityAt2M_18 :         0.35     100            0.0035
+OOPS_STATS oops::LinearObsOper::msonet_specificHumidityAt2M_18 :         0.01       2            0.0039
+OOPS_STATS oops::LinearObsOper::msonet_stationPressure_188::Li :         0.03       2            0.0147
+OOPS_STATS oops::LinearObsOper::msonet_stationPressure_188::re :         0.00       2            0.0005
+OOPS_STATS oops::LinearObsOper::msonet_stationPressure_188::se :         0.06       2            0.0324
+OOPS_STATS oops::LinearObsOper::msonet_stationPressure_188::si :         0.46     102            0.0045
+OOPS_STATS oops::LinearObsOper::msonet_stationPressure_188::si :         0.35     100            0.0035
+OOPS_STATS oops::LinearObsOper::msonet_stationPressure_188::~L :         0.01       2            0.0034
+OOPS_STATS oops::LinearObsOper::msonet_winds_288::LinearObsOpe :         0.12       2            0.0580
+OOPS_STATS oops::LinearObsOper::msonet_winds_288::requiredVars :         0.00       2            0.0006
+OOPS_STATS oops::LinearObsOper::msonet_winds_288::setTrajector :         0.10       2            0.0513
+OOPS_STATS oops::LinearObsOper::msonet_winds_288::simulateObsA :         0.48     102            0.0047
+OOPS_STATS oops::LinearObsOper::msonet_winds_288::simulateObsT :         0.49     100            0.0049
+OOPS_STATS oops::LinearObsOper::msonet_winds_288::~LinearObsOp :         0.01       2            0.0053
+OOPS_STATS oops::LinearObsOper::proflr_winds_227::LinearObsOpe :         0.08       2            0.0421
+OOPS_STATS oops::LinearObsOper::proflr_winds_227::requiredVars :         0.00       2            0.0005
+OOPS_STATS oops::LinearObsOper::proflr_winds_227::setTrajector :         0.08       2            0.0390
+OOPS_STATS oops::LinearObsOper::proflr_winds_227::simulateObsA :         0.33     102            0.0032
+OOPS_STATS oops::LinearObsOper::proflr_winds_227::simulateObsT :         0.33     100            0.0033
+OOPS_STATS oops::LinearObsOper::proflr_winds_227::~LinearObsOp :         0.01       2            0.0036
+OOPS_STATS oops::LinearObsOper::rassda_airTemperature_126::Lin :         0.08       2            0.0421
+OOPS_STATS oops::LinearObsOper::rassda_airTemperature_126::req :         0.00       2            0.0004
+OOPS_STATS oops::LinearObsOper::rassda_airTemperature_126::set :         0.11       2            0.0538
+OOPS_STATS oops::LinearObsOper::rassda_airTemperature_126::sim :         0.40     102            0.0039
+OOPS_STATS oops::LinearObsOper::rassda_airTemperature_126::sim :         0.32     100            0.0032
+OOPS_STATS oops::LinearObsOper::rassda_airTemperature_126::~Li :         0.01       2            0.0039
+OOPS_STATS oops::LinearObsOper::refl10cm::LinearObsOperator    :         0.09       2            0.0431
+OOPS_STATS oops::LinearObsOper::refl10cm::requiredVars         :         0.00       2            0.0004
+OOPS_STATS oops::LinearObsOper::refl10cm::setTrajectory        :         0.23       2            0.1129
+OOPS_STATS oops::LinearObsOper::refl10cm::simulateObsAD        :         1.31     102            0.0128
+OOPS_STATS oops::LinearObsOper::refl10cm::simulateObsTL        :         1.33     100            0.0133
+OOPS_STATS oops::LinearObsOper::refl10cm::~LinearObsOperator   :         0.01       2            0.0064
+OOPS_STATS oops::LinearObsOper::satwnd_winds_245_270::LinearOb :         0.10       2            0.0504
+OOPS_STATS oops::LinearObsOper::satwnd_winds_245_270::required :         0.00       2            0.0004
+OOPS_STATS oops::LinearObsOper::satwnd_winds_245_270::setTraje :         0.08       2            0.0397
+OOPS_STATS oops::LinearObsOper::satwnd_winds_245_270::simulate :         0.39     102            0.0038
+OOPS_STATS oops::LinearObsOper::satwnd_winds_245_270::simulate :         0.34     100            0.0034
+OOPS_STATS oops::LinearObsOper::satwnd_winds_245_270::~LinearO :         0.01       2            0.0056
+OOPS_STATS oops::LinearObsOper::satwnd_winds_245_272::LinearOb :         0.09       2            0.0450
+OOPS_STATS oops::LinearObsOper::satwnd_winds_245_272::required :         0.00       2            0.0004
+OOPS_STATS oops::LinearObsOper::satwnd_winds_245_272::setTraje :         0.08       2            0.0395
+OOPS_STATS oops::LinearObsOper::satwnd_winds_245_272::simulate :         0.38     102            0.0037
+OOPS_STATS oops::LinearObsOper::satwnd_winds_245_272::simulate :         0.36     100            0.0036
+OOPS_STATS oops::LinearObsOper::satwnd_winds_245_272::~LinearO :         0.01       2            0.0049
+OOPS_STATS oops::LinearObsOper::satwnd_winds_246_270::LinearOb :         0.09       2            0.0428
+OOPS_STATS oops::LinearObsOper::satwnd_winds_246_270::required :         0.00       2            0.0004
+OOPS_STATS oops::LinearObsOper::satwnd_winds_246_270::setTraje :         0.07       2            0.0359
+OOPS_STATS oops::LinearObsOper::satwnd_winds_246_270::simulate :         0.35     102            0.0034
+OOPS_STATS oops::LinearObsOper::satwnd_winds_246_270::simulate :         0.32     100            0.0032
+OOPS_STATS oops::LinearObsOper::satwnd_winds_246_270::~LinearO :         0.01       2            0.0044
+OOPS_STATS oops::LinearObsOper::satwnd_winds_246_272::LinearOb :         0.09       2            0.0464
+OOPS_STATS oops::LinearObsOper::satwnd_winds_246_272::required :         0.00       2            0.0003
+OOPS_STATS oops::LinearObsOper::satwnd_winds_246_272::setTraje :         0.07       2            0.0346
+OOPS_STATS oops::LinearObsOper::satwnd_winds_246_272::simulate :         0.33     102            0.0033
+OOPS_STATS oops::LinearObsOper::satwnd_winds_246_272::simulate :         0.30     100            0.0030
+OOPS_STATS oops::LinearObsOper::satwnd_winds_246_272::~LinearO :         0.01       2            0.0042
+OOPS_STATS oops::LinearObsOper::satwnd_winds_247_270::LinearOb :         0.08       2            0.0425
+OOPS_STATS oops::LinearObsOper::satwnd_winds_247_270::required :         0.00       2            0.0003
+OOPS_STATS oops::LinearObsOper::satwnd_winds_247_270::setTraje :         0.07       2            0.0362
+OOPS_STATS oops::LinearObsOper::satwnd_winds_247_270::simulate :         0.33     102            0.0033
+OOPS_STATS oops::LinearObsOper::satwnd_winds_247_270::simulate :         0.30     100            0.0030
+OOPS_STATS oops::LinearObsOper::satwnd_winds_247_270::~LinearO :         0.01       2            0.0043
+OOPS_STATS oops::LinearObsOper::satwnd_winds_247_272::LinearOb :         0.08       2            0.0418
+OOPS_STATS oops::LinearObsOper::satwnd_winds_247_272::required :         0.00       2            0.0004
+OOPS_STATS oops::LinearObsOper::satwnd_winds_247_272::setTraje :         0.07       2            0.0352
+OOPS_STATS oops::LinearObsOper::satwnd_winds_247_272::simulate :         0.34     102            0.0033
+OOPS_STATS oops::LinearObsOper::satwnd_winds_247_272::simulate :         0.30     100            0.0030
+OOPS_STATS oops::LinearObsOper::satwnd_winds_247_272::~LinearO :         0.01       2            0.0034
+OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_180: :         0.05       2            0.0242
+OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_180: :         0.00       2            0.0002
+OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_180: :         0.06       2            0.0285
+OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_180: :         0.41     102            0.0040
+OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_180: :         0.34     100            0.0034
+OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_180: :         0.01       2            0.0034
+OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_182: :         0.04       2            0.0223
+OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_182: :         0.00       2            0.0005
+OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_182: :         0.05       2            0.0271
+OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_182: :         0.34     102            0.0033
+OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_182: :         0.27     100            0.0027
+OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_182: :         0.01       2            0.0031
+OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_183: :         0.04       2            0.0214
+OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_183: :         0.00       2            0.0004
+OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_183: :         0.05       2            0.0270
+OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_183: :         0.34     102            0.0034
+OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_183: :         0.28     100            0.0028
+OOPS_STATS oops::LinearObsOper::sfcshp_airTemperatureAt2M_183: :         0.01       2            0.0030
+OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.04       2            0.0221
+OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.00       2            0.0004
+OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.06       2            0.0278
+OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.36     102            0.0036
+OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.31     100            0.0031
+OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.01       2            0.0042
+OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.04       2            0.0219
+OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.00       2            0.0002
+OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.05       2            0.0266
+OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.37     102            0.0036
+OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.28     100            0.0028
+OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.01       2            0.0029
+OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.04       2            0.0218
+OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.00       2            0.0004
+OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.06       2            0.0280
+OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.38     102            0.0038
+OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.29     100            0.0029
+OOPS_STATS oops::LinearObsOper::sfcshp_specificHumidityAt2M_18 :         0.01       2            0.0030
+OOPS_STATS oops::LinearObsOper::sfcshp_stationPressure_180::Li :         0.03       2            0.0148
+OOPS_STATS oops::LinearObsOper::sfcshp_stationPressure_180::re :         0.00       2            0.0002
+OOPS_STATS oops::LinearObsOper::sfcshp_stationPressure_180::se :         0.06       2            0.0288
+OOPS_STATS oops::LinearObsOper::sfcshp_stationPressure_180::si :         0.40     102            0.0039
+OOPS_STATS oops::LinearObsOper::sfcshp_stationPressure_180::si :         0.30     100            0.0030
+OOPS_STATS oops::LinearObsOper::sfcshp_stationPressure_180::~L :         0.01       2            0.0043
+OOPS_STATS oops::LinearObsOper::sfcshp_stationPressure_182::Li :         0.03       2            0.0142
+OOPS_STATS oops::LinearObsOper::sfcshp_stationPressure_182::re :         0.00       2            0.0003
+OOPS_STATS oops::LinearObsOper::sfcshp_stationPressure_182::se :         0.05       2            0.0253
+OOPS_STATS oops::LinearObsOper::sfcshp_stationPressure_182::si :         0.36     102            0.0035
+OOPS_STATS oops::LinearObsOper::sfcshp_stationPressure_182::si :         0.27     100            0.0027
+OOPS_STATS oops::LinearObsOper::sfcshp_stationPressure_182::~L :         0.00       2            0.0024
+OOPS_STATS oops::LinearObsOper::sfcshp_winds_280::LinearObsOpe :         0.12       2            0.0590
+OOPS_STATS oops::LinearObsOper::sfcshp_winds_280::requiredVars :         0.00       2            0.0006
+OOPS_STATS oops::LinearObsOper::sfcshp_winds_280::setTrajector :         0.09       2            0.0440
+OOPS_STATS oops::LinearObsOper::sfcshp_winds_280::simulateObsA :         0.46     102            0.0045
+OOPS_STATS oops::LinearObsOper::sfcshp_winds_280::simulateObsT :         0.34     100            0.0034
+OOPS_STATS oops::LinearObsOper::sfcshp_winds_280::~LinearObsOp :         0.01       2            0.0068
+OOPS_STATS oops::LinearObsOper::sfcshp_winds_282::LinearObsOpe :         0.12       2            0.0583
+OOPS_STATS oops::LinearObsOper::sfcshp_winds_282::requiredVars :         0.00       2            0.0005
+OOPS_STATS oops::LinearObsOper::sfcshp_winds_282::setTrajector :         0.08       2            0.0400
+OOPS_STATS oops::LinearObsOper::sfcshp_winds_282::simulateObsA :         0.33     102            0.0033
+OOPS_STATS oops::LinearObsOper::sfcshp_winds_282::simulateObsT :         0.28     100            0.0028
+OOPS_STATS oops::LinearObsOper::sfcshp_winds_282::~LinearObsOp :         0.01       2            0.0053
+OOPS_STATS oops::LinearObsOper::sfcshp_winds_284::LinearObsOpe :         0.11       2            0.0569
+OOPS_STATS oops::LinearObsOper::sfcshp_winds_284::requiredVars :         0.00       2            0.0003
+OOPS_STATS oops::LinearObsOper::sfcshp_winds_284::setTrajector :         0.08       2            0.0382
+OOPS_STATS oops::LinearObsOper::sfcshp_winds_284::simulateObsA :         0.32     102            0.0031
+OOPS_STATS oops::LinearObsOper::sfcshp_winds_284::simulateObsT :         0.28     100            0.0028
+OOPS_STATS oops::LinearObsOper::sfcshp_winds_284::~LinearObsOp :         0.01       2            0.0053
+OOPS_STATS oops::LinearVariableChange::LinearVariableChange    :         1.62       3            0.5391
+OOPS_STATS oops::LinearVariableChange::changeVarAD             :      6339.84     204           31.0777
+OOPS_STATS oops::LinearVariableChange::changeVarTL             :     40446.97     202          200.2325
+OOPS_STATS oops::LinearVariableChange::changeVarTraj           :       217.59       4           54.3963
+OOPS_STATS oops::LinearVariableChange::~LinearVariableChange   :       215.33       3           71.7763
+OOPS_STATS oops::LocalInterpolator::LocalInterpolator          :       320.23     320            1.0007
+OOPS_STATS oops::LocalInterpolator::apply                      :         5.16     320            0.0161
+OOPS_STATS oops::LocalInterpolator::applyAD                    :       373.05    6528            0.0571
+OOPS_STATS oops::LocalInterpolator::applyTL                    :        17.52    6400            0.0027
+OOPS_STATS oops::LocalInterpolator::preprocess                 :      3521.04     105           33.5338
+OOPS_STATS oops::LocalInterpolator::preprocessAD               :      3171.60     102           31.0941
+OOPS_STATS oops::LocalInterpolator::~LocalInterpolator         :         1.32     320            0.0041
+OOPS_STATS oops::MeshTriangulation::containingTriangleAndBaryc :       341.18   85127            0.0040
+OOPS_STATS oops::MeshTriangulation::setLocalTree               :        21.82       5            4.3644
+OOPS_STATS oops::MeshTriangulationache::setMeshAndTriangulatio :      1580.36       5          316.0722
+OOPS_STATS oops::ModelAuxControl::ModelAuxControl              :         0.01       5            0.0030
+OOPS_STATS oops::ModelAuxControl::print                        :         0.01       6            0.0013
+OOPS_STATS oops::ModelAuxControl::~ModelAuxControl             :         0.01       5            0.0012
+OOPS_STATS oops::ModelAuxCovariance::ModelAuxCovariance        :         0.00       1            0.0029
+OOPS_STATS oops::ModelAuxCovariance::linearize                 :         0.00       2            0.0002
+OOPS_STATS oops::ModelAuxCovariance::multiply                  :         0.02     102            0.0002
+OOPS_STATS oops::ModelAuxCovariance::~ModelAuxCovariance       :         0.00       1            0.0012
+OOPS_STATS oops::ModelAuxIncrement::ModelAuxIncrement          :         0.40     441            0.0009
+OOPS_STATS oops::ModelAuxIncrement::axpy                       :         1.31    2750            0.0005
+OOPS_STATS oops::ModelAuxIncrement::diff                       :         0.00       5            0.0006
+OOPS_STATS oops::ModelAuxIncrement::dot_product_with           :         1.77    2959            0.0006
+OOPS_STATS oops::ModelAuxIncrement::operator*=                 :         0.06     198            0.0003
+OOPS_STATS oops::ModelAuxIncrement::operator+=                 :         0.15     300            0.0005
+OOPS_STATS oops::ModelAuxIncrement::operator+=ModelAuxControl  :         0.00       2            0.0003
+OOPS_STATS oops::ModelAuxIncrement::operator=                  :         0.05     108            0.0005
+OOPS_STATS oops::ModelAuxIncrement::print                      :         0.01      13            0.0007
+OOPS_STATS oops::ModelAuxIncrement::serialSize                 :         0.04     441            0.0001
+OOPS_STATS oops::ModelAuxIncrement::zero                       :         0.02     102            0.0002
+OOPS_STATS oops::ModelAuxIncrement::~ModelAuxIncrement         :         0.12     441            0.0003
+OOPS_STATS oops::ModelData::ModelData                          :         0.18       3            0.0603
+OOPS_STATS oops::ModelData::modelData                          :         0.33       3            0.1084
+OOPS_STATS oops::ModelData::~ModelData                         :         0.05       3            0.0169
+OOPS_STATS oops::ObsAuxControl::ObsAuxControl                  :      6774.11     320           21.1691
+OOPS_STATS oops::ObsAuxControl::print                          :        69.38     384            0.1807
+OOPS_STATS oops::ObsAuxControl::requiredHdiagnostics           :         0.03     192            0.0002
+OOPS_STATS oops::ObsAuxControl::requiredVars                   :         0.21     640            0.0003
+OOPS_STATS oops::ObsAuxControl::write                          :       332.73      64            5.1988
+OOPS_STATS oops::ObsAuxControl::~ObsAuxControl                 :         4.90     320            0.0153
+OOPS_STATS oops::ObsAuxCovariance::ObsAuxCovariance            :       618.41      64            9.6627
+OOPS_STATS oops::ObsAuxCovariance::inverseMultiply             :         6.79    6528            0.0010
+OOPS_STATS oops::ObsAuxCovariance::linearize                   :      1711.72     128           13.3728
+OOPS_STATS oops::ObsAuxCovariance::multiply                    :        49.61    6528            0.0076
+OOPS_STATS oops::ObsAuxCovariance::preconditioner              :         0.82     128            0.0064
+OOPS_STATS oops::ObsAuxCovariance::write                       :       124.99      64            1.9530
+OOPS_STATS oops::ObsAuxCovariance::~ObsAuxCovariance           :         0.27      64            0.0042
+OOPS_STATS oops::ObsAuxIncrement::ObsAuxIncrement              :       369.53   28224            0.0131
+OOPS_STATS oops::ObsAuxIncrement::axpy                         :       230.46  176000            0.0013
+OOPS_STATS oops::ObsAuxIncrement::diff                         :         0.38     320            0.0012
+OOPS_STATS oops::ObsAuxIncrement::dot_product_with             :       150.09  189376            0.0008
+OOPS_STATS oops::ObsAuxIncrement::operator*=                   :         9.46   12672            0.0007
+OOPS_STATS oops::ObsAuxIncrement::operator+=                   :        23.36   19200            0.0012
+OOPS_STATS oops::ObsAuxIncrement::operator=                    :        17.11    6912            0.0025
+OOPS_STATS oops::ObsAuxIncrement::print                        :        22.74     832            0.0273
+OOPS_STATS oops::ObsAuxIncrement::serialSize                   :         2.23   56448            0.0000
+OOPS_STATS oops::ObsAuxIncrement::zero                         :         6.16    6528            0.0009
+OOPS_STATS oops::ObsAuxIncrement::~ObsAuxIncrement             :        30.49   28224            0.0011
+OOPS_STATS oops::ObsAuxPreconditioner::multiply                :         3.72    6528            0.0006
+OOPS_STATS oops::ObsAuxPreconditioner::~ObsAuxPreconditioner   :         0.06     382            0.0002
+OOPS_STATS oops::ObsDataVector::ObsDataVector                  :        91.27     319            0.2861
+OOPS_STATS oops::ObsDataVector::mask                           :         0.12     192            0.0006
+OOPS_STATS oops::ObsDataVector::operator=                      :         0.80     192            0.0042
+OOPS_STATS oops::ObsDataVector::print                          :      1149.32     192            5.9860
+OOPS_STATS oops::ObsDataVector::save                           :       144.15     384            0.3754
+OOPS_STATS oops::ObsDataVector::~ObsDataVector                 :         0.55     319            0.0017
+OOPS_STATS oops::ObsDiagnostics::ObsDiagnostics                :        31.74     192            0.1653
+OOPS_STATS oops::ObsDiagnostics::~ObsDiagnostics               :         5.97     192            0.0311
+OOPS_STATS oops::ObsError::getRMSE                             :        20.05     165            0.1215
+OOPS_STATS oops::ObsError::inverseMultiply                     :         4.37    6592            0.0007
+OOPS_STATS oops::ObsError::obserrors                           :         2.03     357            0.0057
+OOPS_STATS oops::ObsError::update                              :        85.73     192            0.4465
+OOPS_STATS oops::ObsError::~ObsError                           :         0.28      64            0.0043
+OOPS_STATS oops::ObsOperator::abi_g16::ObsOperator             :       528.65       3          176.2154
+OOPS_STATS oops::ObsOperator::abi_g16::computeReducedVars      :         0.38       5            0.0753
+OOPS_STATS oops::ObsOperator::abi_g16::locations               :        17.50       5            3.4998
+OOPS_STATS oops::ObsOperator::abi_g16::requiredVars            :         0.01       5            0.0012
+OOPS_STATS oops::ObsOperator::abi_g16::simulateObs             :      3432.07       3         1144.0223
+OOPS_STATS oops::ObsOperator::abi_g16::~ObsOperator            :         2.13       3            0.7102
+OOPS_STATS oops::ObsOperator::abi_g18::ObsOperator             :         8.33       3            2.7779
+OOPS_STATS oops::ObsOperator::abi_g18::computeReducedVars      :         0.33       5            0.0664
+OOPS_STATS oops::ObsOperator::abi_g18::locations               :         0.22       5            0.0448
+OOPS_STATS oops::ObsOperator::abi_g18::requiredVars            :         0.00       5            0.0008
+OOPS_STATS oops::ObsOperator::abi_g18::simulateObs             :        28.83       3            9.6105
+OOPS_STATS oops::ObsOperator::abi_g18::~ObsOperator            :         0.05       3            0.0152
+OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_181::O :         0.07       3            0.0230
+OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_181::c :         0.03       5            0.0068
+OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_181::l :         0.17       5            0.0332
+OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_181::r :         0.00       5            0.0008
+OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_181::s :         0.01       3            0.0043
+OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_181::~ :         0.02       3            0.0060
+OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_183::O :         0.05       3            0.0170
+OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_183::c :         0.04       5            0.0073
+OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_183::l :         0.22       5            0.0430
+OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_183::r :         0.00       5            0.0008
+OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_183::s :         0.01       3            0.0032
+OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_183::~ :         0.01       3            0.0025
+OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_187::O :         0.05       3            0.0165
+OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_187::c :         0.03       5            0.0061
+OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_187::l :         0.17       5            0.0346
+OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_187::r :         0.00       5            0.0007
+OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_187::s :         0.01       3            0.0041
+OOPS_STATS oops::ObsOperator::adpsfc_airTemperatureAt2M_187::~ :         0.01       3            0.0033
+OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_181: :         0.05       3            0.0162
+OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_181: :         0.04       5            0.0084
+OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_181: :         0.19       5            0.0383
+OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_181: :         0.00       5            0.0007
+OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_181: :         0.01       3            0.0044
+OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_181: :         0.01       3            0.0027
+OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_183: :         0.05       3            0.0160
+OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_183: :         0.04       5            0.0072
+OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_183: :         0.20       5            0.0409
+OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_183: :         0.00       5            0.0006
+OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_183: :         0.01       3            0.0037
+OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_183: :         0.01       3            0.0036
+OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_187: :         0.04       3            0.0143
+OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_187: :         0.04       5            0.0074
+OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_187: :         0.17       5            0.0340
+OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_187: :         0.00       5            0.0007
+OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_187: :         0.01       3            0.0035
+OOPS_STATS oops::ObsOperator::adpsfc_specificHumidityAt2M_187: :         0.01       3            0.0026
+OOPS_STATS oops::ObsOperator::adpsfc_stationPressure_181::ObsO :         0.18       3            0.0603
+OOPS_STATS oops::ObsOperator::adpsfc_stationPressure_181::comp :         0.07       5            0.0146
+OOPS_STATS oops::ObsOperator::adpsfc_stationPressure_181::loca :         0.19       5            0.0384
+OOPS_STATS oops::ObsOperator::adpsfc_stationPressure_181::requ :         0.01       5            0.0010
+OOPS_STATS oops::ObsOperator::adpsfc_stationPressure_181::simu :         8.50       3            2.8333
+OOPS_STATS oops::ObsOperator::adpsfc_stationPressure_181::~Obs :         0.03       3            0.0116
+OOPS_STATS oops::ObsOperator::adpsfc_stationPressure_187::ObsO :         0.16       3            0.0535
+OOPS_STATS oops::ObsOperator::adpsfc_stationPressure_187::comp :         0.07       5            0.0142
+OOPS_STATS oops::ObsOperator::adpsfc_stationPressure_187::loca :         0.18       5            0.0357
+OOPS_STATS oops::ObsOperator::adpsfc_stationPressure_187::requ :         0.00       5            0.0009
+OOPS_STATS oops::ObsOperator::adpsfc_stationPressure_187::simu :         0.16       3            0.0522
+OOPS_STATS oops::ObsOperator::adpsfc_stationPressure_187::~Obs :         0.03       3            0.0109
+OOPS_STATS oops::ObsOperator::adpsfc_winds_281::ObsOperator    :         0.32       3            0.1056
+OOPS_STATS oops::ObsOperator::adpsfc_winds_281::computeReduced :         0.06       5            0.0113
+OOPS_STATS oops::ObsOperator::adpsfc_winds_281::locations      :         0.18       5            0.0353
+OOPS_STATS oops::ObsOperator::adpsfc_winds_281::requiredVars   :         0.01       5            0.0012
+OOPS_STATS oops::ObsOperator::adpsfc_winds_281::simulateObs    :         0.53       3            0.1758
+OOPS_STATS oops::ObsOperator::adpsfc_winds_281::~ObsOperator   :         0.01       3            0.0042
+OOPS_STATS oops::ObsOperator::adpsfc_winds_284::ObsOperator    :         0.32       3            0.1066
+OOPS_STATS oops::ObsOperator::adpsfc_winds_284::computeReduced :         0.06       5            0.0113
+OOPS_STATS oops::ObsOperator::adpsfc_winds_284::locations      :         0.22       5            0.0439
+OOPS_STATS oops::ObsOperator::adpsfc_winds_284::requiredVars   :         0.00       5            0.0007
+OOPS_STATS oops::ObsOperator::adpsfc_winds_284::simulateObs    :         0.08       3            0.0257
+OOPS_STATS oops::ObsOperator::adpsfc_winds_284::~ObsOperator   :         0.01       3            0.0043
+OOPS_STATS oops::ObsOperator::adpsfc_winds_287::ObsOperator    :         0.34       3            0.1119
+OOPS_STATS oops::ObsOperator::adpsfc_winds_287::computeReduced :         0.06       5            0.0111
+OOPS_STATS oops::ObsOperator::adpsfc_winds_287::locations      :         0.18       5            0.0356
+OOPS_STATS oops::ObsOperator::adpsfc_winds_287::requiredVars   :         0.00       5            0.0007
+OOPS_STATS oops::ObsOperator::adpsfc_winds_287::simulateObs    :         0.08       3            0.0272
+OOPS_STATS oops::ObsOperator::adpsfc_winds_287::~ObsOperator   :         0.01       3            0.0038
+OOPS_STATS oops::ObsOperator::adpupa_airTemperature_120::ObsOp :       219.72       3           73.2404
+OOPS_STATS oops::ObsOperator::adpupa_airTemperature_120::compu :         0.41       5            0.0816
+OOPS_STATS oops::ObsOperator::adpupa_airTemperature_120::locat :        25.39       5            5.0784
+OOPS_STATS oops::ObsOperator::adpupa_airTemperature_120::requi :         0.01       5            0.0013
+OOPS_STATS oops::ObsOperator::adpupa_airTemperature_120::simul :        29.59       3            9.8641
+OOPS_STATS oops::ObsOperator::adpupa_airTemperature_120::~ObsO :         5.77       3            1.9235
+OOPS_STATS oops::ObsOperator::adpupa_airTemperature_132::ObsOp :         0.25       3            0.0830
+OOPS_STATS oops::ObsOperator::adpupa_airTemperature_132::compu :         0.04       5            0.0076
+OOPS_STATS oops::ObsOperator::adpupa_airTemperature_132::locat :         0.36       5            0.0721
+OOPS_STATS oops::ObsOperator::adpupa_airTemperature_132::requi :         0.01       5            0.0010
+OOPS_STATS oops::ObsOperator::adpupa_airTemperature_132::simul :         0.09       3            0.0300
+OOPS_STATS oops::ObsOperator::adpupa_airTemperature_132::~ObsO :         0.02       3            0.0075
+OOPS_STATS oops::ObsOperator::adpupa_specificHumidity_120::Obs :         0.25       3            0.0825
+OOPS_STATS oops::ObsOperator::adpupa_specificHumidity_120::com :         0.04       5            0.0081
+OOPS_STATS oops::ObsOperator::adpupa_specificHumidity_120::loc :         0.43       5            0.0856
+OOPS_STATS oops::ObsOperator::adpupa_specificHumidity_120::req :         0.00       5            0.0009
+OOPS_STATS oops::ObsOperator::adpupa_specificHumidity_120::sim :         0.55       3            0.1829
+OOPS_STATS oops::ObsOperator::adpupa_specificHumidity_120::~Ob :         0.02       3            0.0051
+OOPS_STATS oops::ObsOperator::adpupa_specificHumidity_132::Obs :         0.22       3            0.0744
+OOPS_STATS oops::ObsOperator::adpupa_specificHumidity_132::com :         0.05       5            0.0090
+OOPS_STATS oops::ObsOperator::adpupa_specificHumidity_132::loc :         0.20       5            0.0400
+OOPS_STATS oops::ObsOperator::adpupa_specificHumidity_132::req :         0.00       5            0.0007
+OOPS_STATS oops::ObsOperator::adpupa_specificHumidity_132::sim :         0.05       3            0.0181
+OOPS_STATS oops::ObsOperator::adpupa_specificHumidity_132::~Ob :         0.01       3            0.0041
+OOPS_STATS oops::ObsOperator::adpupa_stationPressure_120::ObsO :       122.42       3           40.8064
+OOPS_STATS oops::ObsOperator::adpupa_stationPressure_120::comp :         0.07       5            0.0141
+OOPS_STATS oops::ObsOperator::adpupa_stationPressure_120::loca :         0.18       5            0.0357
+OOPS_STATS oops::ObsOperator::adpupa_stationPressure_120::requ :         0.00       5            0.0009
+OOPS_STATS oops::ObsOperator::adpupa_stationPressure_120::simu :         5.22       3            1.7402
+OOPS_STATS oops::ObsOperator::adpupa_stationPressure_120::~Obs :        40.50       3           13.4986
+OOPS_STATS oops::ObsOperator::adpupa_winds_220::ObsOperator    :         0.31       3            0.1046
+OOPS_STATS oops::ObsOperator::adpupa_winds_220::computeReduced :         0.05       5            0.0100
+OOPS_STATS oops::ObsOperator::adpupa_winds_220::locations      :         0.38       5            0.0768
+OOPS_STATS oops::ObsOperator::adpupa_winds_220::requiredVars   :         0.00       5            0.0010
+OOPS_STATS oops::ObsOperator::adpupa_winds_220::simulateObs    :         0.58       3            0.1941
+OOPS_STATS oops::ObsOperator::adpupa_winds_220::~ObsOperator   :         0.02       3            0.0073
+OOPS_STATS oops::ObsOperator::adpupa_winds_232::ObsOperator    :         0.27       3            0.0885
+OOPS_STATS oops::ObsOperator::adpupa_winds_232::computeReduced :         0.07       5            0.0137
+OOPS_STATS oops::ObsOperator::adpupa_winds_232::locations      :         0.21       5            0.0412
+OOPS_STATS oops::ObsOperator::adpupa_winds_232::requiredVars   :         0.00       5            0.0009
+OOPS_STATS oops::ObsOperator::adpupa_winds_232::simulateObs    :         0.06       3            0.0195
+OOPS_STATS oops::ObsOperator::adpupa_winds_232::~ObsOperator   :         0.01       3            0.0044
+OOPS_STATS oops::ObsOperator::aircar_airTemperature_133::ObsOp :         0.22       3            0.0727
+OOPS_STATS oops::ObsOperator::aircar_airTemperature_133::compu :         0.04       5            0.0071
+OOPS_STATS oops::ObsOperator::aircar_airTemperature_133::locat :         0.19       5            0.0388
+OOPS_STATS oops::ObsOperator::aircar_airTemperature_133::requi :         0.00       5            0.0008
+OOPS_STATS oops::ObsOperator::aircar_airTemperature_133::simul :         0.12       3            0.0398
+OOPS_STATS oops::ObsOperator::aircar_airTemperature_133::~ObsO :         0.01       3            0.0043
+OOPS_STATS oops::ObsOperator::aircar_specificHumidity_133::Obs :         0.36       3            0.1196
+OOPS_STATS oops::ObsOperator::aircar_specificHumidity_133::com :         0.04       5            0.0086
+OOPS_STATS oops::ObsOperator::aircar_specificHumidity_133::loc :         0.18       5            0.0361
+OOPS_STATS oops::ObsOperator::aircar_specificHumidity_133::req :         0.00       5            0.0005
+OOPS_STATS oops::ObsOperator::aircar_specificHumidity_133::sim :         0.07       3            0.0219
+OOPS_STATS oops::ObsOperator::aircar_specificHumidity_133::~Ob :         0.01       3            0.0041
+OOPS_STATS oops::ObsOperator::aircar_winds_233::ObsOperator    :         0.26       3            0.0871
+OOPS_STATS oops::ObsOperator::aircar_winds_233::computeReduced :         0.05       5            0.0103
+OOPS_STATS oops::ObsOperator::aircar_winds_233::locations      :         0.21       5            0.0411
+OOPS_STATS oops::ObsOperator::aircar_winds_233::requiredVars   :         0.00       5            0.0007
+OOPS_STATS oops::ObsOperator::aircar_winds_233::simulateObs    :         0.05       3            0.0183
+OOPS_STATS oops::ObsOperator::aircar_winds_233::~ObsOperator   :         0.02       3            0.0056
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_130::ObsOp :         0.21       3            0.0701
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_130::compu :         0.04       5            0.0077
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_130::locat :         0.20       5            0.0403
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_130::requi :         0.00       5            0.0008
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_130::simul :         0.06       3            0.0185
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_130::~ObsO :         0.02       3            0.0058
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_131::ObsOp :         0.21       3            0.0689
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_131::compu :         0.04       5            0.0076
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_131::locat :         0.20       5            0.0397
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_131::requi :         0.00       5            0.0007
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_131::simul :         0.05       3            0.0179
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_131::~ObsO :         0.01       3            0.0037
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_134::ObsOp :         0.21       3            0.0691
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_134::compu :         0.04       5            0.0076
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_134::locat :         0.19       5            0.0390
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_134::requi :         0.00       5            0.0005
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_134::simul :         0.05       3            0.0183
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_134::~ObsO :         0.01       3            0.0037
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_135::ObsOp :         0.20       3            0.0675
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_135::compu :         0.04       5            0.0076
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_135::locat :         0.21       5            0.0428
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_135::requi :         0.00       5            0.0007
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_135::simul :         0.05       3            0.0174
+OOPS_STATS oops::ObsOperator::aircft_airTemperature_135::~ObsO :         0.01       3            0.0034
+OOPS_STATS oops::ObsOperator::aircft_specificHumidity_134::Obs :         0.21       3            0.0709
+OOPS_STATS oops::ObsOperator::aircft_specificHumidity_134::com :         0.04       5            0.0087
+OOPS_STATS oops::ObsOperator::aircft_specificHumidity_134::loc :         0.21       5            0.0426
+OOPS_STATS oops::ObsOperator::aircft_specificHumidity_134::req :         0.00       5            0.0007
+OOPS_STATS oops::ObsOperator::aircft_specificHumidity_134::sim :         0.06       3            0.0184
+OOPS_STATS oops::ObsOperator::aircft_specificHumidity_134::~Ob :         0.01       3            0.0037
+OOPS_STATS oops::ObsOperator::aircft_winds_230::ObsOperator    :         0.26       3            0.0869
+OOPS_STATS oops::ObsOperator::aircft_winds_230::computeReduced :         0.05       5            0.0099
+OOPS_STATS oops::ObsOperator::aircft_winds_230::locations      :         0.19       5            0.0385
+OOPS_STATS oops::ObsOperator::aircft_winds_230::requiredVars   :         0.00       5            0.0006
+OOPS_STATS oops::ObsOperator::aircft_winds_230::simulateObs    :         0.05       3            0.0181
+OOPS_STATS oops::ObsOperator::aircft_winds_230::~ObsOperator   :         0.01       3            0.0035
+OOPS_STATS oops::ObsOperator::aircft_winds_231::ObsOperator    :         0.28       3            0.0920
+OOPS_STATS oops::ObsOperator::aircft_winds_231::computeReduced :         0.05       5            0.0099
+OOPS_STATS oops::ObsOperator::aircft_winds_231::locations      :         0.21       5            0.0412
+OOPS_STATS oops::ObsOperator::aircft_winds_231::requiredVars   :         0.00       5            0.0006
+OOPS_STATS oops::ObsOperator::aircft_winds_231::simulateObs    :         0.06       3            0.0186
+OOPS_STATS oops::ObsOperator::aircft_winds_231::~ObsOperator   :         0.01       3            0.0032
+OOPS_STATS oops::ObsOperator::aircft_winds_234::ObsOperator    :         0.26       3            0.0873
+OOPS_STATS oops::ObsOperator::aircft_winds_234::computeReduced :         0.05       5            0.0098
+OOPS_STATS oops::ObsOperator::aircft_winds_234::locations      :         0.19       5            0.0384
+OOPS_STATS oops::ObsOperator::aircft_winds_234::requiredVars   :         0.00       5            0.0007
+OOPS_STATS oops::ObsOperator::aircft_winds_234::simulateObs    :         0.06       3            0.0185
+OOPS_STATS oops::ObsOperator::aircft_winds_234::~ObsOperator   :         0.01       3            0.0036
+OOPS_STATS oops::ObsOperator::aircft_winds_235::ObsOperator    :         0.27       3            0.0884
+OOPS_STATS oops::ObsOperator::aircft_winds_235::computeReduced :         0.05       5            0.0098
+OOPS_STATS oops::ObsOperator::aircft_winds_235::locations      :         0.21       5            0.0412
+OOPS_STATS oops::ObsOperator::aircft_winds_235::requiredVars   :         0.00       5            0.0007
+OOPS_STATS oops::ObsOperator::aircft_winds_235::simulateObs    :         0.06       3            0.0184
+OOPS_STATS oops::ObsOperator::aircft_winds_235::~ObsOperator   :         0.01       3            0.0030
+OOPS_STATS oops::ObsOperator::amsua_metop-b::ObsOperator       :       165.88       3           55.2926
+OOPS_STATS oops::ObsOperator::amsua_metop-b::computeReducedVar :         0.45       5            0.0892
+OOPS_STATS oops::ObsOperator::amsua_metop-b::locations         :         0.18       5            0.0362
+OOPS_STATS oops::ObsOperator::amsua_metop-b::requiredVars      :         0.00       5            0.0004
+OOPS_STATS oops::ObsOperator::amsua_metop-b::simulateObs       :       260.11       3           86.7025
+OOPS_STATS oops::ObsOperator::amsua_metop-b::~ObsOperator      :         0.04       3            0.0123
+OOPS_STATS oops::ObsOperator::amsua_metop-c::ObsOperator       :        17.25       3            5.7493
+OOPS_STATS oops::ObsOperator::amsua_metop-c::computeReducedVar :         0.44       5            0.0880
+OOPS_STATS oops::ObsOperator::amsua_metop-c::locations         :         0.18       5            0.0367
+OOPS_STATS oops::ObsOperator::amsua_metop-c::requiredVars      :         0.00       5            0.0005
+OOPS_STATS oops::ObsOperator::amsua_metop-c::simulateObs       :       355.61       3          118.5371
+OOPS_STATS oops::ObsOperator::amsua_metop-c::~ObsOperator      :         0.04       3            0.0145
+OOPS_STATS oops::ObsOperator::amsua_n19::ObsOperator           :       144.43       3           48.1433
+OOPS_STATS oops::ObsOperator::amsua_n19::computeReducedVars    :         0.44       5            0.0876
+OOPS_STATS oops::ObsOperator::amsua_n19::locations             :         0.19       5            0.0379
+OOPS_STATS oops::ObsOperator::amsua_n19::requiredVars          :         0.00       5            0.0006
+OOPS_STATS oops::ObsOperator::amsua_n19::simulateObs           :       257.36       3           85.7872
+OOPS_STATS oops::ObsOperator::amsua_n19::~ObsOperator          :         0.05       3            0.0155
+OOPS_STATS oops::ObsOperator::atms_n20::ObsOperator            :         1.81       3            0.6039
+OOPS_STATS oops::ObsOperator::atms_n20::computeReducedVars     :         0.45       5            0.0909
+OOPS_STATS oops::ObsOperator::atms_n20::locations              :         0.21       5            0.0426
+OOPS_STATS oops::ObsOperator::atms_n20::requiredVars           :         0.00       5            0.0006
+OOPS_STATS oops::ObsOperator::atms_n20::simulateObs            :       336.48       3          112.1608
+OOPS_STATS oops::ObsOperator::atms_n20::~ObsOperator           :         0.04       3            0.0141
+OOPS_STATS oops::ObsOperator::atms_n21::ObsOperator            :        24.41       3            8.1358
+OOPS_STATS oops::ObsOperator::atms_n21::computeReducedVars     :         0.50       5            0.0992
+OOPS_STATS oops::ObsOperator::atms_n21::locations              :         0.23       5            0.0455
+OOPS_STATS oops::ObsOperator::atms_n21::requiredVars           :         0.00       5            0.0004
+OOPS_STATS oops::ObsOperator::atms_n21::simulateObs            :      3746.62       3         1248.8742
+OOPS_STATS oops::ObsOperator::atms_n21::~ObsOperator           :         0.04       3            0.0125
+OOPS_STATS oops::ObsOperator::atms_npp::ObsOperator            :        14.54       3            4.8468
+OOPS_STATS oops::ObsOperator::atms_npp::computeReducedVars     :         0.46       5            0.0923
+OOPS_STATS oops::ObsOperator::atms_npp::locations              :         0.24       5            0.0473
+OOPS_STATS oops::ObsOperator::atms_npp::requiredVars           :         0.00       5            0.0005
+OOPS_STATS oops::ObsOperator::atms_npp::simulateObs            :      3173.13       3         1057.7103
+OOPS_STATS oops::ObsOperator::atms_npp::~ObsOperator           :         0.05       3            0.0171
+OOPS_STATS oops::ObsOperator::iasi_metop-b::ObsOperator        :       151.69       3           50.5629
+OOPS_STATS oops::ObsOperator::iasi_metop-b::computeReducedVars :         0.31       5            0.0620
+OOPS_STATS oops::ObsOperator::iasi_metop-b::locations          :         0.23       5            0.0460
+OOPS_STATS oops::ObsOperator::iasi_metop-b::requiredVars       :         0.00       5            0.0007
+OOPS_STATS oops::ObsOperator::iasi_metop-b::simulateObs        :      3729.18       3         1243.0605
+OOPS_STATS oops::ObsOperator::iasi_metop-b::~ObsOperator       :         0.05       3            0.0161
+OOPS_STATS oops::ObsOperator::iasi_metop-c::ObsOperator        :       158.69       3           52.8971
+OOPS_STATS oops::ObsOperator::iasi_metop-c::computeReducedVars :         0.35       5            0.0706
+OOPS_STATS oops::ObsOperator::iasi_metop-c::locations          :         0.26       5            0.0516
+OOPS_STATS oops::ObsOperator::iasi_metop-c::requiredVars       :         0.00       5            0.0009
+OOPS_STATS oops::ObsOperator::iasi_metop-c::simulateObs        :      3696.97       3         1232.3224
+OOPS_STATS oops::ObsOperator::iasi_metop-c::~ObsOperator       :       192.94       3           64.3141
+OOPS_STATS oops::ObsOperator::msonet_airTemperatureAt2M_188::O :         0.05       3            0.0172
+OOPS_STATS oops::ObsOperator::msonet_airTemperatureAt2M_188::c :         0.03       5            0.0059
+OOPS_STATS oops::ObsOperator::msonet_airTemperatureAt2M_188::l :         0.21       5            0.0429
+OOPS_STATS oops::ObsOperator::msonet_airTemperatureAt2M_188::r :         0.00       5            0.0008
+OOPS_STATS oops::ObsOperator::msonet_airTemperatureAt2M_188::s :         0.01       3            0.0035
+OOPS_STATS oops::ObsOperator::msonet_airTemperatureAt2M_188::~ :         0.01       3            0.0023
+OOPS_STATS oops::ObsOperator::msonet_specificHumidityAt2M_188: :         0.05       3            0.0150
+OOPS_STATS oops::ObsOperator::msonet_specificHumidityAt2M_188: :         0.03       5            0.0060
+OOPS_STATS oops::ObsOperator::msonet_specificHumidityAt2M_188: :         0.22       5            0.0431
+OOPS_STATS oops::ObsOperator::msonet_specificHumidityAt2M_188: :         0.01       5            0.0010
+OOPS_STATS oops::ObsOperator::msonet_specificHumidityAt2M_188: :         0.01       3            0.0032
+OOPS_STATS oops::ObsOperator::msonet_specificHumidityAt2M_188: :         0.01       3            0.0038
+OOPS_STATS oops::ObsOperator::msonet_stationPressure_188::ObsO :         0.17       3            0.0580
+OOPS_STATS oops::ObsOperator::msonet_stationPressure_188::comp :         0.06       5            0.0125
+OOPS_STATS oops::ObsOperator::msonet_stationPressure_188::loca :         0.18       5            0.0364
+OOPS_STATS oops::ObsOperator::msonet_stationPressure_188::requ :         0.00       5            0.0008
+OOPS_STATS oops::ObsOperator::msonet_stationPressure_188::simu :         0.20       3            0.0681
+OOPS_STATS oops::ObsOperator::msonet_stationPressure_188::~Obs :         0.03       3            0.0094
+OOPS_STATS oops::ObsOperator::msonet_winds_288::ObsOperator    :         0.30       3            0.1003
+OOPS_STATS oops::ObsOperator::msonet_winds_288::computeReduced :         0.05       5            0.0107
+OOPS_STATS oops::ObsOperator::msonet_winds_288::locations      :         0.20       5            0.0395
+OOPS_STATS oops::ObsOperator::msonet_winds_288::requiredVars   :         0.01       5            0.0010
+OOPS_STATS oops::ObsOperator::msonet_winds_288::simulateObs    :         0.09       3            0.0288
+OOPS_STATS oops::ObsOperator::msonet_winds_288::~ObsOperator   :         0.01       3            0.0040
+OOPS_STATS oops::ObsOperator::proflr_winds_227::ObsOperator    :         0.27       3            0.0893
+OOPS_STATS oops::ObsOperator::proflr_winds_227::computeReduced :         0.05       5            0.0097
+OOPS_STATS oops::ObsOperator::proflr_winds_227::locations      :         0.18       5            0.0357
+OOPS_STATS oops::ObsOperator::proflr_winds_227::requiredVars   :         0.00       5            0.0007
+OOPS_STATS oops::ObsOperator::proflr_winds_227::simulateObs    :         0.06       3            0.0209
+OOPS_STATS oops::ObsOperator::proflr_winds_227::~ObsOperator   :         0.01       3            0.0044
+OOPS_STATS oops::ObsOperator::rassda_airTemperature_126::ObsOp :         0.21       3            0.0711
+OOPS_STATS oops::ObsOperator::rassda_airTemperature_126::compu :         0.04       5            0.0078
+OOPS_STATS oops::ObsOperator::rassda_airTemperature_126::locat :         0.19       5            0.0372
+OOPS_STATS oops::ObsOperator::rassda_airTemperature_126::requi :         0.00       5            0.0007
+OOPS_STATS oops::ObsOperator::rassda_airTemperature_126::simul :         0.10       3            0.0323
+OOPS_STATS oops::ObsOperator::rassda_airTemperature_126::~ObsO :         0.01       3            0.0040
+OOPS_STATS oops::ObsOperator::refl10cm::ObsOperator            :         0.67       3            0.2226
+OOPS_STATS oops::ObsOperator::refl10cm::computeReducedVars     :         0.06       5            0.0110
+OOPS_STATS oops::ObsOperator::refl10cm::locations              :         0.37       5            0.0749
+OOPS_STATS oops::ObsOperator::refl10cm::requiredVars           :         0.00       5            0.0006
+OOPS_STATS oops::ObsOperator::refl10cm::simulateObs            :         0.20       3            0.0667
+OOPS_STATS oops::ObsOperator::refl10cm::~ObsOperator           :         0.01       3            0.0028
+OOPS_STATS oops::ObsOperator::satwnd_winds_245_270::ObsOperato :         0.28       3            0.0923
+OOPS_STATS oops::ObsOperator::satwnd_winds_245_270::computeRed :         0.05       5            0.0099
+OOPS_STATS oops::ObsOperator::satwnd_winds_245_270::locations  :         0.19       5            0.0387
+OOPS_STATS oops::ObsOperator::satwnd_winds_245_270::requiredVa :         0.00       5            0.0005
+OOPS_STATS oops::ObsOperator::satwnd_winds_245_270::simulateOb :         0.09       3            0.0297
+OOPS_STATS oops::ObsOperator::satwnd_winds_245_270::~ObsOperat :         0.01       3            0.0042
+OOPS_STATS oops::ObsOperator::satwnd_winds_245_272::ObsOperato :         0.27       3            0.0899
+OOPS_STATS oops::ObsOperator::satwnd_winds_245_272::computeRed :         0.05       5            0.0099
+OOPS_STATS oops::ObsOperator::satwnd_winds_245_272::locations  :         0.20       5            0.0401
+OOPS_STATS oops::ObsOperator::satwnd_winds_245_272::requiredVa :         0.00       5            0.0007
+OOPS_STATS oops::ObsOperator::satwnd_winds_245_272::simulateOb :         0.08       3            0.0266
+OOPS_STATS oops::ObsOperator::satwnd_winds_245_272::~ObsOperat :         0.01       3            0.0033
+OOPS_STATS oops::ObsOperator::satwnd_winds_246_270::ObsOperato :         0.27       3            0.0916
+OOPS_STATS oops::ObsOperator::satwnd_winds_246_270::computeRed :         0.05       5            0.0106
+OOPS_STATS oops::ObsOperator::satwnd_winds_246_270::locations  :         0.17       5            0.0339
+OOPS_STATS oops::ObsOperator::satwnd_winds_246_270::requiredVa :         0.00       5            0.0005
+OOPS_STATS oops::ObsOperator::satwnd_winds_246_270::simulateOb :         0.07       3            0.0244
+OOPS_STATS oops::ObsOperator::satwnd_winds_246_270::~ObsOperat :         0.01       3            0.0040
+OOPS_STATS oops::ObsOperator::satwnd_winds_246_272::ObsOperato :         0.29       3            0.0969
+OOPS_STATS oops::ObsOperator::satwnd_winds_246_272::computeRed :         0.05       5            0.0109
+OOPS_STATS oops::ObsOperator::satwnd_winds_246_272::locations  :         0.20       5            0.0410
+OOPS_STATS oops::ObsOperator::satwnd_winds_246_272::requiredVa :         0.00       5            0.0007
+OOPS_STATS oops::ObsOperator::satwnd_winds_246_272::simulateOb :         0.07       3            0.0228
+OOPS_STATS oops::ObsOperator::satwnd_winds_246_272::~ObsOperat :         0.01       3            0.0034
+OOPS_STATS oops::ObsOperator::satwnd_winds_247_270::ObsOperato :         0.27       3            0.0889
+OOPS_STATS oops::ObsOperator::satwnd_winds_247_270::computeRed :         0.06       5            0.0113
+OOPS_STATS oops::ObsOperator::satwnd_winds_247_270::locations  :         0.18       5            0.0352
+OOPS_STATS oops::ObsOperator::satwnd_winds_247_270::requiredVa :         0.00       5            0.0005
+OOPS_STATS oops::ObsOperator::satwnd_winds_247_270::simulateOb :         0.07       3            0.0235
+OOPS_STATS oops::ObsOperator::satwnd_winds_247_270::~ObsOperat :         0.01       3            0.0035
+OOPS_STATS oops::ObsOperator::satwnd_winds_247_272::ObsOperato :         0.26       3            0.0882
+OOPS_STATS oops::ObsOperator::satwnd_winds_247_272::computeRed :         0.06       5            0.0113
+OOPS_STATS oops::ObsOperator::satwnd_winds_247_272::locations  :         0.18       5            0.0356
+OOPS_STATS oops::ObsOperator::satwnd_winds_247_272::requiredVa :         0.00       5            0.0006
+OOPS_STATS oops::ObsOperator::satwnd_winds_247_272::simulateOb :         0.07       3            0.0226
+OOPS_STATS oops::ObsOperator::satwnd_winds_247_272::~ObsOperat :         0.01       3            0.0030
+OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_180::O :         0.05       3            0.0162
+OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_180::c :         0.03       5            0.0069
+OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_180::l :         0.22       5            0.0434
+OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_180::r :         0.00       5            0.0006
+OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_180::s :         0.01       3            0.0031
+OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_180::~ :         0.01       3            0.0028
+OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_182::O :         0.04       3            0.0145
+OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_182::c :         0.04       5            0.0072
+OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_182::l :         0.20       5            0.0399
+OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_182::r :         0.00       5            0.0004
+OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_182::s :         0.01       3            0.0029
+OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_182::~ :         0.01       3            0.0049
+OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_183::O :         0.04       3            0.0140
+OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_183::c :         0.04       5            0.0070
+OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_183::l :         0.22       5            0.0438
+OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_183::r :         0.00       5            0.0005
+OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_183::s :         0.01       3            0.0032
+OOPS_STATS oops::ObsOperator::sfcshp_airTemperatureAt2M_183::~ :         0.01       3            0.0022
+OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_180: :         0.04       3            0.0136
+OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_180: :         0.04       5            0.0074
+OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_180: :         0.21       5            0.0413
+OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_180: :         0.00       5            0.0004
+OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_180: :         0.01       3            0.0030
+OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_180: :         0.01       3            0.0026
+OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_182: :         0.04       3            0.0137
+OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_182: :         0.04       5            0.0072
+OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_182: :         0.20       5            0.0398
+OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_182: :         0.00       5            0.0005
+OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_182: :         0.01       3            0.0029
+OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_182: :         0.01       3            0.0018
+OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_183: :         0.04       3            0.0138
+OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_183: :         0.04       5            0.0076
+OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_183: :         0.20       5            0.0407
+OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_183: :         0.00       5            0.0004
+OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_183: :         0.01       3            0.0030
+OOPS_STATS oops::ObsOperator::sfcshp_specificHumidityAt2M_183: :         0.01       3            0.0030
+OOPS_STATS oops::ObsOperator::sfcshp_stationPressure_180::ObsO :         0.17       3            0.0560
+OOPS_STATS oops::ObsOperator::sfcshp_stationPressure_180::comp :         0.07       5            0.0146
+OOPS_STATS oops::ObsOperator::sfcshp_stationPressure_180::loca :         0.22       5            0.0437
+OOPS_STATS oops::ObsOperator::sfcshp_stationPressure_180::requ :         0.00       5            0.0010
+OOPS_STATS oops::ObsOperator::sfcshp_stationPressure_180::simu :         0.16       3            0.0522
+OOPS_STATS oops::ObsOperator::sfcshp_stationPressure_180::~Obs :         0.03       3            0.0103
+OOPS_STATS oops::ObsOperator::sfcshp_stationPressure_182::ObsO :         0.15       3            0.0503
+OOPS_STATS oops::ObsOperator::sfcshp_stationPressure_182::comp :         0.07       5            0.0140
+OOPS_STATS oops::ObsOperator::sfcshp_stationPressure_182::loca :         0.20       5            0.0393
+OOPS_STATS oops::ObsOperator::sfcshp_stationPressure_182::requ :         0.00       5            0.0006
+OOPS_STATS oops::ObsOperator::sfcshp_stationPressure_182::simu :         0.15       3            0.0504
+OOPS_STATS oops::ObsOperator::sfcshp_stationPressure_182::~Obs :         0.03       3            0.0089
+OOPS_STATS oops::ObsOperator::sfcshp_winds_280::ObsOperator    :         0.31       3            0.1017
+OOPS_STATS oops::ObsOperator::sfcshp_winds_280::computeReduced :         0.06       5            0.0116
+OOPS_STATS oops::ObsOperator::sfcshp_winds_280::locations      :         0.17       5            0.0347
+OOPS_STATS oops::ObsOperator::sfcshp_winds_280::requiredVars   :         0.00       5            0.0009
+OOPS_STATS oops::ObsOperator::sfcshp_winds_280::simulateObs    :         0.09       3            0.0295
+OOPS_STATS oops::ObsOperator::sfcshp_winds_280::~ObsOperator   :         0.01       3            0.0038
+OOPS_STATS oops::ObsOperator::sfcshp_winds_282::ObsOperator    :         0.30       3            0.0993
+OOPS_STATS oops::ObsOperator::sfcshp_winds_282::computeReduced :         0.06       5            0.0115
+OOPS_STATS oops::ObsOperator::sfcshp_winds_282::locations      :         0.20       5            0.0405
+OOPS_STATS oops::ObsOperator::sfcshp_winds_282::requiredVars   :         0.00       5            0.0007
+OOPS_STATS oops::ObsOperator::sfcshp_winds_282::simulateObs    :         0.08       3            0.0263
+OOPS_STATS oops::ObsOperator::sfcshp_winds_282::~ObsOperator   :         0.01       3            0.0032
+OOPS_STATS oops::ObsOperator::sfcshp_winds_284::ObsOperator    :         0.29       3            0.0971
+OOPS_STATS oops::ObsOperator::sfcshp_winds_284::computeReduced :         0.06       5            0.0111
+OOPS_STATS oops::ObsOperator::sfcshp_winds_284::locations      :         0.21       5            0.0417
+OOPS_STATS oops::ObsOperator::sfcshp_winds_284::requiredVars   :         0.00       5            0.0006
+OOPS_STATS oops::ObsOperator::sfcshp_winds_284::simulateObs    :         0.08       3            0.0267
+OOPS_STATS oops::ObsOperator::sfcshp_winds_284::~ObsOperator   :         0.01       3            0.0039
+OOPS_STATS oops::ObsSpace::ObsSpace                            :     16583.38      64          259.1153
+OOPS_STATS oops::ObsSpace::obsvariables                        :         0.02     192            0.0001
+OOPS_STATS oops::ObsSpace::save                                :     22020.94      64          344.0772
+OOPS_STATS oops::ObsSpace::~ObsSpace                           :        38.90      64            0.6078
+OOPS_STATS oops::ObsVector::ObsVector                          :       102.21   14309            0.0071
+OOPS_STATS oops::ObsVector::dot_product                        :         6.77     165            0.0410
+OOPS_STATS oops::ObsVector::info                               :       620.35     576            1.0770
+OOPS_STATS oops::ObsVector::operator*=                         :         0.03     192            0.0002
+OOPS_STATS oops::ObsVector::operator-=                         :         0.07     192            0.0003
+OOPS_STATS oops::ObsVector::operator=                          :         2.19     384            0.0057
+OOPS_STATS oops::ObsVector::rms                                :         9.42     165            0.0571
+OOPS_STATS oops::ObsVector::save                               :       102.34     576            0.1777
+OOPS_STATS oops::ObsVector::zero                               :         0.82    6592            0.0001
+OOPS_STATS oops::ObsVector::~ObsVector                         :        23.48   14309            0.0016
+OOPS_STATS oops::Parameters::deserialize                       :     13791.30    5327            2.5889
+OOPS_STATS oops::Parameters::serialize                         :       128.65    8008            0.0161
+OOPS_STATS oops::ProximitySearch::setGlobalTree                :     10661.88       5         2132.3751
+OOPS_STATS oops::Run::execute                                  :   1178290.14       1      1178290.1438
+OOPS_STATS oops::SampledLocations::SampledLocations            :         0.08     448            0.0002
+OOPS_STATS oops::SampledLocations::latitudes                   :         0.02     320            0.0001
+OOPS_STATS oops::SampledLocations::longitudes                  :         0.02     320            0.0001
+OOPS_STATS oops::SampledLocations::times                       :         0.02     320            0.0001
+OOPS_STATS oops::SampledLocations::~SampledLocations           :         0.34     896            0.0004
+OOPS_STATS oops::State::State                                  :     41472.32     108          384.0030
+OOPS_STATS oops::State::print                                  :       531.10       6           88.5168
+OOPS_STATS oops::State::toFieldSet                             :       256.02       8           32.0030
+OOPS_STATS oops::State::variables                              :         0.00      58            0.0000
+OOPS_STATS oops::State::zero                                   :        64.55      30            2.1517
+OOPS_STATS oops::State::~State                                 :         4.10     108            0.0379
+OOPS_STATS oops::UnstructuredInterpolator::UnstructuredInterpo :      3873.10     379           10.2193
+OOPS_STATS oops::UnstructuredInterpolator::apply               :       890.67    6793            0.1311
+OOPS_STATS oops::UnstructuredInterpolator::applyAD             :        16.75    6528            0.0026
+OOPS_STATS oops::VariableChange::VariableChange                :       117.92       5           23.5832
+OOPS_STATS oops::VariableChange::changeVar                     :      2335.40       5          467.0791
+OOPS_STATS oops::VariableChange::~VariableChange               :         0.83       5            0.1667
+OOPS_STATS oops::util::FieldSetHelpers::readFieldSet           :        84.34       2           42.1714
+OOPS_STATS saber::EnsembleBlockChain::multiplySqrt             :    231076.35     102         2265.4544
+OOPS_STATS saber::EnsembleBlockChain::multiplySqrtAD           :    258118.10     102         2530.5696
+OOPS_STATS saber::EnsembleBlockChain::sqrt Schur product       :     28808.94    6120            4.7073
+OOPS_STATS saber::EnsembleBlockChain::sqrt member sum          :     33339.35    6120            5.4476
+OOPS_STATS saber::EnsembleBlockChain::sqrtAD Schur product     :     33094.42    6120            5.4076
+OOPS_STATS saber::EnsembleBlockChain::sqrtAD control sum       :       692.14    6120            0.1131
+OOPS_STATS saber::ErrorCovariance::ErrorCovariance             :     76427.99       2        38213.9973
+OOPS_STATS saber::ErrorCovariance::doLinearize                 :      4548.99       4         1137.2481
+OOPS_STATS saber::ErrorCovariance::doMultiply                  :    746525.74     204         3659.4399
+OOPS_STATS saber::ErrorCovariance::~ErrorCovariance            :         0.00       2            0.0002
+OOPS_STATS saber::Interpolation::multiply                      :     62047.39    6253            9.9228
+OOPS_STATS saber::Interpolation::multiplyAD                    :     57249.36    6253            9.1555
+OOPS_STATS saber::ParametricBlockChain::multiply               :    251046.36     102         2461.2389
+OOPS_STATS saber::ParametricBlockChain::multiplySqrt           :    163159.57    6120           26.6601
+OOPS_STATS saber::ParametricBlockChain::multiplySqrtAD         :    183262.74    6120           29.9449
+OOPS_STATS saber::ParametricBlockChain::outer blocks           :     35054.79     102          343.6744
+OOPS_STATS saber::ParametricBlockChain::outer blocks AD        :      7033.83     102           68.9591
+OOPS_STATS saber::ParametricBlockChain::sqrt outer blocks      :     50339.83    6120            8.2255
+OOPS_STATS saber::ParametricBlockChain::sqrtAD outer blocks    :     68977.89    6120           11.2709
+OOPS_STATS saber::gsi::StaticCovariance::linearize             :      3304.49       2         1652.2470
+OOPS_STATS saber::gsi::StaticCovariance::multiply              :    208861.51     102         2047.6618
+OOPS_STATS saber::gsi::StaticCovariance::~StaticCovariance     :         0.02       1            0.0155
+OOPS_STATS saber::mgbf::Covariance::Covariance                 :      1354.24       3          451.4132
+OOPS_STATS saber::mgbf::Covariance::multiply                   :      4555.02      31          146.9363
+OOPS_STATS saber::mgbf::Covariance::multiplySqrt               :    111799.06    6120           18.2678
+OOPS_STATS saber::mgbf::Covariance::multiplySqrtAD             :     79717.53    6120           13.0257
+OOPS_STATS saber::mgbf::Covariance::~Covariance                :      2402.87       3          800.9577
+OOPS_STATS saber::mgbf::Filter::multiply                       :      8614.93      30          287.1643
+OOPS_STATS saber::mgbf::Filter::separation MGBF                :      4555.38      31          146.9477
+OOPS_STATS saber::mgbf::Filter::separation interpolation       :      4286.70      62           69.1403
+OOPS_STATS saber::mgbf::Filter::separation normalization       :       316.27       1          316.2682
+OOPS_STATS saber::mgbf::Filter::separation setup               :      9507.84       1         9507.8402
+OOPS_STATS ufo::ObsFilter::ObsFilter                           :       381.48    1768            0.2158
+OOPS_STATS ufo::ObsFilter::checkFilterData                     :         9.02    4730            0.0019
+OOPS_STATS ufo::ObsFilter::postFilter                          :     32541.02    1720           18.9192
+OOPS_STATS ufo::ObsFilter::preProcess                          :      5164.20    1523            3.3908
+OOPS_STATS ufo::ObsFilter::priorFilter                         :       561.64    1487            0.3777
+OOPS_STATS ufo::ObsFilter::~ObsFilter                          :        31.76    4232            0.0075
+OOPS_STATS util::Timers::measured                              :   1167549.60       1      1167549.6046
+OOPS_STATS ------------------------------------ Timing Statistics -------------------------------------
+
+OOPS_STATS ------------------------------------------------------------------------------------------------------------------
+OOPS_STATS ---------------------------------- Parallel Timing Statistics (1936 MPI tasks) -----------------------------------
+OOPS_STATS ------------------------------------------------------------------------------------------------------------------
+OOPS_STATS Name                                                :     min (ms)    max (ms)    avg (ms)     % total   imbal (%)
+OOPS_STATS oops::Covariance::HybridCovariance                  :     76427.90    76799.94    76455.22        6.49        0.49
+OOPS_STATS oops::Covariance::SABER::linearize                  :      4473.80     5959.39     4927.62        0.42       30.15
+OOPS_STATS oops::Covariance::SABER::multiply                   :    779612.68   784680.94   782912.66       66.45        0.65
+OOPS_STATS oops::Covariance::hybrid::linearize                 :      4473.82     5959.41     4927.76        0.42       30.15
+OOPS_STATS oops::Covariance::hybrid::multiply                  :    783560.23   786464.54   785072.61       66.64        0.37
+OOPS_STATS oops::GeoVaLs::GeoVaLs                              :        67.49     4073.41     1728.33        0.15      231.78
+OOPS_STATS oops::Geometry::Geometry                            :      8824.86     9303.00     9000.36        0.76        5.31
+OOPS_STATS oops::GetValues::GetValues                          :     11832.82    14062.98    12853.31        1.09       17.35
+OOPS_STATS oops::GetValues::fillGeoVaLsTL                      :      1014.54    12990.46     3087.33        0.26      387.90
+OOPS_STATS oops::Increment::Increment                          :      1354.80     9316.75     3698.97        0.31      215.25
+OOPS_STATS oops::Increment::axpy                               :      2651.00    14641.05     9669.69        0.82      124.00
+OOPS_STATS oops::Increment::diff                               :      3054.78     9145.31     5367.49        0.46      113.47
+OOPS_STATS oops::Increment::dot_product_with                   :     20580.37    41775.05    28527.64        2.42       74.30
+OOPS_STATS oops::Increment::fromFieldSet                       :      1738.51     3361.52     2306.62        0.20       70.36
+OOPS_STATS oops::Increment::operator+=                         :       772.68     3780.55     2305.63        0.20      130.46
+OOPS_STATS oops::Increment::operator=                          :       919.05     7032.82     3623.18        0.31      168.74
+OOPS_STATS oops::Increment::toFieldSet                         :      1760.71     6258.27     2769.24        0.24      162.41
+OOPS_STATS oops::Increment::write                              :       610.86     2665.89     1305.10        0.11      157.46
+OOPS_STATS oops::IodaSave::a_poolCreateInit                    :      3614.32     4047.44     3836.08        0.33       11.29
+OOPS_STATS oops::IodaSave::b_poolSave                          :      3563.30     9303.97     4484.13        0.38      128.02
+OOPS_STATS oops::IodaSave::c_barrier1                          :       914.09     6737.27     5811.78        0.49      100.20
+OOPS_STATS oops::IodaSave::e_barrier2                          :      2465.22     8138.24     8030.39        0.68       70.64
+OOPS_STATS oops::IodaSave::init_poolSetup                      :      3613.31     3953.30     3823.31        0.32        8.89
+OOPS_STATS oops::IodaSave::save_ioWriteGroup                   :      3563.07     8730.81     4469.89        0.38      115.61
+OOPS_STATS oops::IodaSave::wg_maxStringLengths                 :      2619.04     3637.98     3501.74        0.30       29.10
+OOPS_STATS oops::LinearObsOper::abi_g16::simulateObsAD         :      8148.30    25430.65    19523.36        1.66       88.52
+OOPS_STATS oops::LinearObsOper::adpupa_airTemperature_120::sim :         0.70     3849.28     1585.75        0.13      242.70
+OOPS_STATS oops::LinearObsOper::atms_n21::setTrajectory        :       917.42     2641.01     2081.07        0.18       82.82
+OOPS_STATS oops::LinearObsOper::atms_npp::setTrajectory        :       799.94     2399.23     1949.76        0.17       82.03
+OOPS_STATS oops::LinearObsOper::iasi_metop-b::simulateObsAD    :     13831.05    13868.84    13860.18        1.18        0.27
+OOPS_STATS oops::LinearObsOper::iasi_metop-c::setTrajectory    :       978.09     3930.05     2428.66        0.21      121.55
+OOPS_STATS oops::LinearObsOper::iasi_metop-c::simulateObsAD    :     13464.00    13470.42    13466.77        1.14        0.05
+OOPS_STATS oops::LinearVariableChange::changeVarAD             :      3508.03    10736.97     5777.18        0.49      125.13
+OOPS_STATS oops::LinearVariableChange::changeVarTL             :     15063.03    43582.43    32643.87        2.77       87.37
+OOPS_STATS oops::LocalInterpolator::preprocess                 :      1615.16     4468.30     2984.96        0.25       95.58
+OOPS_STATS oops::LocalInterpolator::preprocessAD               :      1626.35     9226.44     4907.68        0.42      154.86
+OOPS_STATS oops::MeshTriangulationache::setMeshAndTriangulatio :      1560.83     1592.94     1567.18        0.13        2.05
+OOPS_STATS oops::ObsAuxControl::ObsAuxControl                  :      6574.97     7267.18     6764.30        0.57       10.23
+OOPS_STATS oops::ObsAuxCovariance::linearize                   :       473.53     1961.07     1480.22        0.13      100.49
+OOPS_STATS oops::ObsAuxCovariance::multiply                    :         4.98     4148.11     1466.38        0.12      282.54
+OOPS_STATS oops::ObsOperator::abi_g16::simulateObs             :      1903.56     3967.55     2972.97        0.25       69.43
+OOPS_STATS oops::ObsOperator::atms_n21::simulateObs            :      1374.71     3918.53     3347.89        0.28       75.98
+OOPS_STATS oops::ObsOperator::atms_npp::simulateObs            :      1153.71     3319.80     2805.28        0.24       77.21
+OOPS_STATS oops::ObsOperator::iasi_metop-b::simulateObs        :      3448.39     4340.88     3722.30        0.32       23.98
+OOPS_STATS oops::ObsOperator::iasi_metop-c::simulateObs        :      3410.94     6808.44     4964.68        0.42       68.43
+OOPS_STATS oops::ObsSpace::ObsSpace                            :     16574.00    16593.01    16581.58        1.41        0.11
+OOPS_STATS oops::ObsSpace::save                                :     22020.94    22360.39    22275.83        1.89        1.52
+OOPS_STATS oops::Parameters::deserialize                       :     12624.11    13843.04    13292.83        1.13        9.17
+OOPS_STATS oops::ProximitySearch::setGlobalTree                :      9230.80    10843.93    10324.43        0.88       15.62
+OOPS_STATS oops::State::State                                  :     40939.92    41670.33    41411.71        3.51        1.76
+OOPS_STATS oops::UnstructuredInterpolator::apply               :       521.25     8945.25     6589.89        0.56      127.83
+OOPS_STATS oops::UnstructuredInterpolator::applyAD             :         4.63     7172.12     4531.15        0.38      158.18
+OOPS_STATS oops::VariableChange::changeVar                     :      1606.07     6030.96     3979.01        0.34      111.21
+OOPS_STATS saber::EnsembleBlockChain::multiplySqrt             :    229525.86   231717.47   230767.63       19.59        0.95
+OOPS_STATS saber::EnsembleBlockChain::multiplySqrtAD           :    254310.10   259964.99   256784.58       21.80        2.20
+OOPS_STATS saber::EnsembleBlockChain::sqrt Schur product       :     21687.64    36347.61    30918.78        2.62       47.41
+OOPS_STATS saber::EnsembleBlockChain::sqrt member sum          :     21367.65    35386.41    28164.76        2.39       49.77
+OOPS_STATS saber::EnsembleBlockChain::sqrtAD Schur product     :     22298.49    37435.09    31767.77        2.70       47.65
+OOPS_STATS saber::ErrorCovariance::ErrorCovariance             :     76427.02    76798.97    76454.25        6.49        0.49
+OOPS_STATS saber::ErrorCovariance::doLinearize                 :      4320.04     5781.16     4756.34        0.40       30.72
+OOPS_STATS saber::ErrorCovariance::doMultiply                  :    741952.03   772559.20   755031.78       64.09        4.05
+OOPS_STATS saber::Interpolation::multiply                      :     32636.17   103923.13    65292.31        5.54      109.18
+OOPS_STATS saber::Interpolation::multiplyAD                    :     42548.00   141352.05    70387.27        5.97      140.37
+OOPS_STATS saber::ParametricBlockChain::multiply               :    247228.48   277787.35   259725.58       22.04       11.77
+OOPS_STATS saber::ParametricBlockChain::multiplySqrt           :    153639.17   183593.53   166680.03       14.15       17.97
+OOPS_STATS saber::ParametricBlockChain::multiplySqrtAD         :    169813.76   216790.14   184679.00       15.68       25.44
+OOPS_STATS saber::ParametricBlockChain::outer blocks           :     11756.00    58212.14    32631.07        2.77      142.37
+OOPS_STATS saber::ParametricBlockChain::outer blocks AD        :      4011.02    15347.62     9919.67        0.84      114.28
+OOPS_STATS saber::ParametricBlockChain::sqrt outer blocks      :     34603.21    95966.35    69733.64        5.92       88.00
+OOPS_STATS saber::ParametricBlockChain::sqrtAD outer blocks    :     51229.09   134272.09    77814.24        6.60      106.72
+OOPS_STATS saber::gsi::StaticCovariance::linearize             :      3244.16     5290.47     4006.06        0.34       51.08
+OOPS_STATS saber::gsi::StaticCovariance::multiply              :    205112.32   225806.95   214254.89       18.19        9.66
+OOPS_STATS saber::mgbf::Covariance::Covariance                 :      1001.63     1378.27     1276.35        0.11       29.51
+OOPS_STATS saber::mgbf::Covariance::multiply                   :      4038.88     5318.37     4539.39        0.39       28.19
+OOPS_STATS saber::mgbf::Covariance::multiplySqrt               :     66119.67   144728.27    96076.02        8.15       81.82
+OOPS_STATS saber::mgbf::Covariance::multiplySqrtAD             :     65356.05   108563.87    75405.99        6.40       57.30
+OOPS_STATS saber::mgbf::Covariance::~Covariance                :      2352.10     2787.05     2558.00        0.22       17.00
+OOPS_STATS saber::mgbf::Filter::multiply                       :      7389.12     9298.10     8328.06        0.71       22.92
+OOPS_STATS saber::mgbf::Filter::separation MGBF                :      4086.35     5319.69     4541.50        0.39       27.16
+OOPS_STATS saber::mgbf::Filter::separation interpolation       :      2977.47     5367.83     3974.47        0.34       60.14
+OOPS_STATS saber::mgbf::Filter::separation setup               :      3436.83    10549.36     9697.96        0.82       73.34
+OOPS_STATS util::Timers::measured                              :   1163940.47  1169350.15  1167313.29       99.08        0.46
+OOPS_STATS oops::Run::execute                                  :   1178013.03  1178306.44  1178165.89      100.00        0.02
+OOPS_STATS ---------------------------------- Parallel Timing Statistics (1936 MPI tasks) -----------------------------------
+
+OOPS_STATS Run end                                  - Runtime:   1270.13 sec,  Memory: total: 13906.95 GB, per task: min =     6.07 GB, max =     8.20 GB
+ Run: Finishing oops::Variational<FV3JEDI, UFO and IODA observations> with status = 0
+ OOPS Ending   2026-12-29 17:07:22 (UTC+0000)
+job 159449180 ended 2026-12-29T17:07:25Z exit code 0
