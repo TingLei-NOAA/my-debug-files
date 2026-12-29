@@ -1,0 +1,391 @@
+kind,job,part,seconds
+gsi,159360146,"Total run",843.911154
+gsi,159360146,"Outside the main timer",4.96115
+gsi,159360146,"B setup / ensemble loading",290.318
+gsi,159360146,"B multiplication",310.746
+gsi,159360146,"Everything else",237.886
+gsi,159360146,"Localization (bkerror_a_en)",190.546
+gsi,159360146,"recursive filters",70.565
+gsi,159360146,"sub2grid and grid2sub",82.757
+gsi,159360146,"Control/state conversion",39.305
+gsi,159360146,"Static B (bkerror)",76.882
+gsi,159360146,"Observation reading",41.798
+gsi,159360146,"Radar superobs",22.918
+gsi,159360146,"Observation setup (setuprhsall)",30.264
+gsi,159360146,"Step size (stpcalc)",40.235
+gsi,159360146,"Analysis writing",9.594
+gsi,159360148,"Total run",655.927830
+gsi,159360148,"Outside the main timer",4.71583
+gsi,159360148,"B setup / ensemble loading",96.686
+gsi,159360148,"B multiplication",311.275
+gsi,159360148,"Everything else",243.251
+gsi,159360148,"Localization (bkerror_a_en)",190.962
+gsi,159360148,"recursive filters",70.596
+gsi,159360148,"sub2grid and grid2sub",83.137
+gsi,159360148,"Control/state conversion",39.37
+gsi,159360148,"Static B (bkerror)",76.927
+gsi,159360148,"Observation reading",41.654
+gsi,159360148,"Radar superobs",22.924
+gsi,159360148,"Observation setup (setuprhsall)",29.859
+gsi,159360148,"Step size (stpcalc)",40.514
+gsi,159360148,"Analysis writing",15.085
+gsi,159360151,"Total run",622.001703
+gsi,159360151,"Outside the main timer",5.0137
+gsi,159360151,"B setup / ensemble loading",69.030
+gsi,159360151,"B multiplication",311.592
+gsi,159360151,"Everything else",236.366
+gsi,159360151,"Localization (bkerror_a_en)",191.206
+gsi,159360151,"recursive filters",70.602
+gsi,159360151,"sub2grid and grid2sub",83.356
+gsi,159360151,"Control/state conversion",39.597
+gsi,159360151,"Static B (bkerror)",76.770
+gsi,159360151,"Observation reading",42.523
+gsi,159360151,"Radar superobs",22.772
+gsi,159360151,"Observation setup (setuprhsall)",30.670
+gsi,159360151,"Step size (stpcalc)",40.249
+gsi,159360151,"Analysis writing",8.677
+gsi,159360153,"Total run",702.528054
+gsi,159360153,"Outside the main timer",4.67805
+gsi,159360153,"B setup / ensemble loading",64.420
+gsi,159360153,"B multiplication",388.924
+gsi,159360153,"Everything else",244.506
+gsi,159360153,"Localization (bkerror_a_en)",232.228
+gsi,159360153,"recursive filters",70.635
+gsi,159360153,"sub2grid and grid2sub",124.252
+gsi,159360153,"Control/state conversion",58.671
+gsi,159360153,"Static B (bkerror)",94.006
+gsi,159360153,"Observation reading",41.667
+gsi,159360153,"Radar superobs",23.010
+gsi,159360153,"Observation setup (setuprhsall)",30.169
+gsi,159360153,"Step size (stpcalc)",40.233
+gsi,159360153,"Analysis writing",11.571
+gsi,159360156,"Total run",696.769922
+gsi,159360156,"Outside the main timer",4.58192
+gsi,159360156,"B setup / ensemble loading",67.184
+gsi,159360156,"B multiplication",380.502
+gsi,159360156,"Everything else",244.502
+gsi,159360156,"Localization (bkerror_a_en)",230.623
+gsi,159360156,"recursive filters",70.582
+gsi,159360156,"sub2grid and grid2sub",122.724
+gsi,159360156,"Control/state conversion",55.337
+gsi,159360156,"Static B (bkerror)",90.523
+gsi,159360156,"Observation reading",41.538
+gsi,159360156,"Radar superobs",22.872
+gsi,159360156,"Observation setup (setuprhsall)",30.010
+gsi,159360156,"Step size (stpcalc)",40.811
+gsi,159360156,"Analysis writing",11.252
+gsi,159360158,"Total run",674.459282
+gsi,159360158,"Outside the main timer",4.56228
+gsi,159360158,"B setup / ensemble loading",75.973
+gsi,159360158,"B multiplication",356.592
+gsi,159360158,"Everything else",237.332
+gsi,159360158,"Localization (bkerror_a_en)",218.957
+gsi,159360158,"recursive filters",70.603
+gsi,159360158,"sub2grid and grid2sub",111.051
+gsi,159360158,"Control/state conversion",46.219
+gsi,159360158,"Static B (bkerror)",87.394
+gsi,159360158,"Observation reading",41.400
+gsi,159360158,"Radar superobs",22.922
+gsi,159360158,"Observation setup (setuprhsall)",30.090
+gsi,159360158,"Step size (stpcalc)",40.560
+gsi,159360158,"Analysis writing",8.503
+gsi,159360161,"Total run",659.075722
+gsi,159360161,"Outside the main timer",6.45572
+gsi,159360161,"B setup / ensemble loading",101.657
+gsi,159360161,"B multiplication",311.071
+gsi,159360161,"Everything else",239.892
+gsi,159360161,"Localization (bkerror_a_en)",190.736
+gsi,159360161,"recursive filters",70.572
+gsi,159360161,"sub2grid and grid2sub",82.939
+gsi,159360161,"Control/state conversion",39.329
+gsi,159360161,"Static B (bkerror)",76.991
+gsi,159360161,"Observation reading",41.561
+gsi,159360161,"Radar superobs",23.017
+gsi,159360161,"Observation setup (setuprhsall)",30.297
+gsi,159360161,"Step size (stpcalc)",40.173
+gsi,159360161,"Analysis writing",11.066
+gsi,159360163,"Total run",635.495504
+gsi,159360163,"Outside the main timer",4.7265
+gsi,159360163,"B setup / ensemble loading",84.516
+gsi,159360163,"B multiplication",309.992
+gsi,159360163,"Everything else",236.261
+gsi,159360163,"Localization (bkerror_a_en)",189.884
+gsi,159360163,"recursive filters",70.565
+gsi,159360163,"sub2grid and grid2sub",82.096
+gsi,159360163,"Control/state conversion",39.231
+gsi,159360163,"Static B (bkerror)",76.866
+gsi,159360163,"Observation reading",41.590
+gsi,159360163,"Radar superobs",22.767
+gsi,159360163,"Observation setup (setuprhsall)",30.097
+gsi,159360163,"Step size (stpcalc)",40.198
+gsi,159360163,"Analysis writing",10.606
+gsi,159360165,"Total run",663.499647
+gsi,159360165,"Outside the main timer",4.79765
+gsi,159360165,"B setup / ensemble loading",65.021
+gsi,159360165,"B multiplication",358.415
+gsi,159360165,"Everything else",235.266
+gsi,159360165,"Localization (bkerror_a_en)",222.276
+gsi,159360165,"recursive filters",70.62
+gsi,159360165,"sub2grid and grid2sub",114.333
+gsi,159360165,"Control/state conversion",44.624
+gsi,159360165,"Static B (bkerror)",87.498
+gsi,159360165,"Observation reading",41.596
+gsi,159360165,"Radar superobs",22.764
+gsi,159360165,"Observation setup (setuprhsall)",29.792
+gsi,159360165,"Step size (stpcalc)",40.291
+gsi,159360165,"Analysis writing",8.986
+gsi,159360168,"Total run",629.826836
+gsi,159360168,"Outside the main timer",4.48884
+gsi,159360168,"B setup / ensemble loading",80.220
+gsi,159360168,"B multiplication",310.493
+gsi,159360168,"Everything else",234.625
+gsi,159360168,"Localization (bkerror_a_en)",190.367
+gsi,159360168,"recursive filters",70.55
+gsi,159360168,"sub2grid and grid2sub",82.608
+gsi,159360168,"Control/state conversion",39.241
+gsi,159360168,"Static B (bkerror)",76.868
+gsi,159360168,"Observation reading",41.561
+gsi,159360168,"Radar superobs",22.815
+gsi,159360168,"Observation setup (setuprhsall)",30.118
+gsi,159360168,"Step size (stpcalc)",40.120
+gsi,159360168,"Analysis writing",8.845
+gsi,159360170,"Total run",611.105120
+gsi,159360170,"Outside the main timer",4.47112
+gsi,159360170,"B setup / ensemble loading",61.861
+gsi,159360170,"B multiplication",310.669
+gsi,159360170,"Everything else",234.104
+gsi,159360170,"Localization (bkerror_a_en)",190.657
+gsi,159360170,"recursive filters",70.526
+gsi,159360170,"sub2grid and grid2sub",82.935
+gsi,159360170,"Control/state conversion",39.241
+gsi,159360170,"Static B (bkerror)",76.763
+gsi,159360170,"Observation reading",41.786
+gsi,159360170,"Radar superobs",22.626
+gsi,159360170,"Observation setup (setuprhsall)",29.897
+gsi,159360170,"Step size (stpcalc)",40.130
+gsi,159360170,"Analysis writing",8.905
+gsi,159360173,"Total run",628.025515
+gsi,159360173,"Outside the main timer",4.59752
+gsi,159360173,"B setup / ensemble loading",74.411
+gsi,159360173,"B multiplication",313.929
+gsi,159360173,"Everything else",235.088
+gsi,159360173,"Localization (bkerror_a_en)",193.606
+gsi,159360173,"recursive filters",70.587
+gsi,159360173,"sub2grid and grid2sub",85.791
+gsi,159360173,"Control/state conversion",39.326
+gsi,159360173,"Static B (bkerror)",76.985
+gsi,159360173,"Observation reading",41.746
+gsi,159360173,"Radar superobs",22.825
+gsi,159360173,"Observation setup (setuprhsall)",29.886
+gsi,159360173,"Step size (stpcalc)",40.221
+gsi,159360173,"Analysis writing",9.352
+gsi,159360175,"Total run",721.777648
+gsi,159360175,"Outside the main timer",4.80965
+gsi,159360175,"B setup / ensemble loading",140.494
+gsi,159360175,"B multiplication",331.383
+gsi,159360175,"Everything else",245.091
+gsi,159360175,"Localization (bkerror_a_en)",210.010
+gsi,159360175,"recursive filters",70.586
+gsi,159360175,"sub2grid and grid2sub",102.173
+gsi,159360175,"Control/state conversion",39.749
+gsi,159360175,"Static B (bkerror)",77.612
+gsi,159360175,"Observation reading",41.804
+gsi,159360175,"Radar superobs",22.929
+gsi,159360175,"Observation setup (setuprhsall)",30.031
+gsi,159360175,"Step size (stpcalc)",40.162
+gsi,159360175,"Analysis writing",15.417
+jedi,159360147,"Total run",809.18
+jedi,159360147,"Outside the main timer",68.376
+jedi,159360147,"B setup / ensemble loading",73.1751
+jedi,159360147,"B multiplication",389.068
+jedi,159360147,"Everything else",278.561
+jedi,159360147,"Localization",201.099
+jedi,159360147,"MGBF filter",104.614
+jedi,159360147,"outer blocks (mapping)",83.2705
+jedi,159360147,"Ensemble, not localization",63.7841
+jedi,159360147,"Static B",108.683
+jedi,159360147,"State file reading, task 0",44.676
+jedi,159360147,"Grid change: build, task 0",3.02431
+jedi,159360147,"Grid change: apply, task 0",2.07306
+jedi,159360147,"Observation file saving",39.0301
+jedi,159360147,"IASI adjoint, two sensors",30.492
+jedi,159360150,"Total run",790.34
+jedi,159360150,"Outside the main timer",69.664
+jedi,159360150,"B setup / ensemble loading",81.8272
+jedi,159360150,"B multiplication",388.913
+jedi,159360150,"Everything else",249.936
+jedi,159360150,"Localization",200.907
+jedi,159360150,"MGBF filter",104.668
+jedi,159360150,"outer blocks (mapping)",83.0206
+jedi,159360150,"Ensemble, not localization",63.737
+jedi,159360150,"Static B",108.724
+jedi,159360150,"State file reading, task 0",40.6207
+jedi,159360150,"Grid change: build, task 0",3.65811
+jedi,159360150,"Grid change: apply, task 0",1.92931
+jedi,159360150,"Observation file saving",18.994
+jedi,159360150,"IASI adjoint, two sensors",31.2576
+jedi,159360152,"Total run",741.94
+jedi,159360152,"Outside the main timer",67.712
+jedi,159360152,"B setup / ensemble loading",63.1726
+jedi,159360152,"B multiplication",389.393
+jedi,159360152,"Everything else",221.662
+jedi,159360152,"Localization",201.052
+jedi,159360152,"MGBF filter",104.622
+jedi,159360152,"outer blocks (mapping)",83.2303
+jedi,159360152,"Ensemble, not localization",63.697
+jedi,159360152,"Static B",108.926
+jedi,159360152,"State file reading, task 0",35.0248
+jedi,159360152,"Grid change: build, task 0",3.30828
+jedi,159360152,"Grid change: apply, task 0",1.8522
+jedi,159360152,"Observation file saving",13.116
+jedi,159360152,"IASI adjoint, two sensors",34.9273
+jedi,159360154,"Total run",737.72
+jedi,159360154,"Outside the main timer",67.628
+jedi,159360154,"B setup / ensemble loading",63.6103
+jedi,159360154,"B multiplication",389.478
+jedi,159360154,"Everything else",217.004
+jedi,159360154,"Localization",201.583
+jedi,159360154,"MGBF filter",105.066
+jedi,159360154,"outer blocks (mapping)",83.3179
+jedi,159360154,"Ensemble, not localization",63.693
+jedi,159360154,"Static B",108.777
+jedi,159360154,"State file reading, task 0",35.6737
+jedi,159360154,"Grid change: build, task 0",3.4746
+jedi,159360154,"Grid change: apply, task 0",1.83549
+jedi,159360154,"Observation file saving",12.3209
+jedi,159360154,"IASI adjoint, two sensors",31.148
+jedi,159360157,"Total run",785.15
+jedi,159360157,"Outside the main timer",71.852
+jedi,159360157,"B setup / ensemble loading",65.2239
+jedi,159360157,"B multiplication",389.672
+jedi,159360157,"Everything else",258.402
+jedi,159360157,"Localization",201.37
+jedi,159360157,"MGBF filter",104.969
+jedi,159360157,"outer blocks (mapping)",83.1927
+jedi,159360157,"Ensemble, not localization",63.708
+jedi,159360157,"Static B",109.131
+jedi,159360157,"State file reading, task 0",39.4717
+jedi,159360157,"Grid change: build, task 0",3.26668
+jedi,159360157,"Grid change: apply, task 0",1.97578
+jedi,159360157,"Observation file saving",43.5455
+jedi,159360157,"IASI adjoint, two sensors",31.4626
+jedi,159360159,"Total run",756.62
+jedi,159360159,"Outside the main timer",68.548
+jedi,159360159,"B setup / ensemble loading",66.9702
+jedi,159360159,"B multiplication",388.891
+jedi,159360159,"Everything else",232.211
+jedi,159360159,"Localization",201.026
+jedi,159360159,"MGBF filter",104.721
+jedi,159360159,"outer blocks (mapping)",83.1123
+jedi,159360159,"Ensemble, not localization",63.7045
+jedi,159360159,"Static B",108.702
+jedi,159360159,"State file reading, task 0",39.6474
+jedi,159360159,"Grid change: build, task 0",3.3898
+jedi,159360159,"Grid change: apply, task 0",1.87024
+jedi,159360159,"Observation file saving",25.0735
+jedi,159360159,"IASI adjoint, two sensors",32.1234
+jedi,159360162,"Total run",774.96
+jedi,159360162,"Outside the main timer",67.635
+jedi,159360162,"B setup / ensemble loading",69.3289
+jedi,159360162,"B multiplication",388.793
+jedi,159360162,"Everything else",249.203
+jedi,159360162,"Localization",201.008
+jedi,159360162,"MGBF filter",104.618
+jedi,159360162,"outer blocks (mapping)",83.1762
+jedi,159360162,"Ensemble, not localization",63.7429
+jedi,159360162,"Static B",108.569
+jedi,159360162,"State file reading, task 0",41.4006
+jedi,159360162,"Grid change: build, task 0",3.30663
+jedi,159360162,"Grid change: apply, task 0",1.91647
+jedi,159360162,"Observation file saving",18.7563
+jedi,159360162,"IASI adjoint, two sensors",31.1852
+jedi,159360164,"Total run",750.86
+jedi,159360164,"Outside the main timer",69.283
+jedi,159360164,"B setup / ensemble loading",70.2919
+jedi,159360164,"B multiplication",389.034
+jedi,159360164,"Everything else",222.251
+jedi,159360164,"Localization",201.079
+jedi,159360164,"MGBF filter",104.701
+jedi,159360164,"outer blocks (mapping)",83.1749
+jedi,159360164,"Ensemble, not localization",63.701
+jedi,159360164,"Static B",108.758
+jedi,159360164,"State file reading, task 0",42.709
+jedi,159360164,"Grid change: build, task 0",3.3618
+jedi,159360164,"Grid change: apply, task 0",1.90196
+jedi,159360164,"Observation file saving",13.496
+jedi,159360164,"IASI adjoint, two sensors",30.964
+jedi,159360167,"Total run",746.07
+jedi,159360167,"Outside the main timer",71.812
+jedi,159360167,"B setup / ensemble loading",60.7197
+jedi,159360167,"B multiplication",389.065
+jedi,159360167,"Everything else",224.473
+jedi,159360167,"Localization",201.111
+jedi,159360167,"MGBF filter",104.599
+jedi,159360167,"outer blocks (mapping)",83.2907
+jedi,159360167,"Ensemble, not localization",63.761
+jedi,159360167,"Static B",108.71
+jedi,159360167,"State file reading, task 0",35.0186
+jedi,159360167,"Grid change: build, task 0",3.47887
+jedi,159360167,"Grid change: apply, task 0",1.86546
+jedi,159360167,"Observation file saving",13.8857
+jedi,159360167,"IASI adjoint, two sensors",32.8692
+jedi,159360169,"Total run",744.37
+jedi,159360169,"Outside the main timer",68.989
+jedi,159360169,"B setup / ensemble loading",62.0145
+jedi,159360169,"B multiplication",388.731
+jedi,159360169,"Everything else",224.635
+jedi,159360169,"Localization",200.963
+jedi,159360169,"MGBF filter",104.734
+jedi,159360169,"outer blocks (mapping)",83.0271
+jedi,159360169,"Ensemble, not localization",63.693
+jedi,159360169,"Static B",108.605
+jedi,159360169,"State file reading, task 0",35.2801
+jedi,159360169,"Grid change: build, task 0",3.53817
+jedi,159360169,"Grid change: apply, task 0",1.97008
+jedi,159360169,"Observation file saving",15.9995
+jedi,159360169,"IASI adjoint, two sensors",30.9723
+jedi,159360172,"Total run",753.31
+jedi,159360172,"Outside the main timer",68.213
+jedi,159360172,"B setup / ensemble loading",73.0969
+jedi,159360172,"B multiplication",388.872
+jedi,159360172,"Everything else",223.128
+jedi,159360172,"Localization",201.043
+jedi,159360172,"MGBF filter",104.631
+jedi,159360172,"outer blocks (mapping)",83.1919
+jedi,159360172,"Ensemble, not localization",63.7278
+jedi,159360172,"Static B",108.605
+jedi,159360172,"State file reading, task 0",44.8589
+jedi,159360172,"Grid change: build, task 0",3.53222
+jedi,159360172,"Grid change: apply, task 0",1.85996
+jedi,159360172,"Observation file saving",16.2803
+jedi,159360172,"IASI adjoint, two sensors",31.9622
+jedi,159360174,"Total run",813.86
+jedi,159360174,"Outside the main timer",69.514
+jedi,159360174,"B setup / ensemble loading",92.0952
+jedi,159360174,"B multiplication",389.21
+jedi,159360174,"Everything else",263.041
+jedi,159360174,"Localization",201.218
+jedi,159360174,"MGBF filter",104.731
+jedi,159360174,"outer blocks (mapping)",83.2866
+jedi,159360174,"Ensemble, not localization",63.7122
+jedi,159360174,"Static B",108.764
+jedi,159360174,"State file reading, task 0",63.7405
+jedi,159360174,"Grid change: build, task 0",3.16459
+jedi,159360174,"Grid change: apply, task 0",1.806
+jedi,159360174,"Observation file saving",50.4123
+jedi,159360174,"IASI adjoint, two sensors",32.572
+jedi,159360176,"Total run",905.36
+jedi,159360176,"Outside the main timer",68.299
+jedi,159360176,"B setup / ensemble loading",74.1987
+jedi,159360176,"B multiplication",389.04
+jedi,159360176,"Everything else",373.822
+jedi,159360176,"Localization",200.83
+jedi,159360176,"MGBF filter",104.572
+jedi,159360176,"outer blocks (mapping)",83.0568
+jedi,159360176,"Ensemble, not localization",63.7378
+jedi,159360176,"Static B",108.972
+jedi,159360176,"State file reading, task 0",45.5667
+jedi,159360176,"Grid change: build, task 0",3.42149
+jedi,159360176,"Grid change: apply, task 0",1.8171
+jedi,159360176,"Observation file saving",126.695
+jedi,159360176,"IASI adjoint, two sensors",28.7922
