@@ -1,0 +1,47 @@
+#!/bin/bash
+#PBS -A RRFS-DEV
+#PBS -q dev
+#PBS -l walltime=01:00:00
+#PBS -l select=44:mpiprocs=128:ncpus=128
+#PBS -l place=vscatter:exclhost
+#PBS -N jedi_44node-sdlvdl-p1936
+#PBS -j oe -o jedi_44node_sdl_vdl.pbs.log
+
+# JEDI SDL/VDL (StdDev normalization, B_linear): 62 nodes, 1936 ranks, 4 threads.
+# Based on the job script of 157280540; new: YAML, checks, one log per job, no --label.
+module use /lfs/h2/emc/da/noscrub/Ting.Lei/dr-rdasapp-fork/RDASApp/modulefiles
+module load RDAS/wcoss2.intel
+export LD_LIBRARY_PATH="${LD_LIBRARY_PATH}:/opt/cray/pe/mpich/8.1.19/ofi/intel/19.0/lib"
+module load intel-oneapi-mkl intel-oneapi-compiler
+ulimit -s unlimited
+
+JB=/lfs/h2/emc/da/noscrub/Ting.Lei/dr-jedi-bundle-dev/jedi-bundle
+EXEC=$JB/build/bin/fv3jedi_var.x
+export LD_LIBRARY_PATH="$JB/build/lib64:$JB/build/lib:$MKLROOT/lib/intel64:$LD_LIBRARY_PATH"
+export OMP_NUM_THREADS=2 OMP_PLACES=cores OMP_PROC_BIND=close OMP_STACKSIZE=1G
+export OOPS_TRACE=0 OOPS_DEBUG=0
+export MPICH_OFI_STARTUP_CONNECT=1
+
+cd /lfs/h2/emc/da/noscrub/Ting.Lei/dr-rdasapp-fork/RDASApp/build/rrfs-test-na3km/rundir-rrfs_fv3jedi_na3km_2024052701_analysis || exit 1
+yaml=analysis_sdl_vdl.yaml
+id=${PBS_JOBID%%.*}
+log=jedi_44node_sdl_vdl_$id.log
+
+{
+    echo "job $id started $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+    for r in saber oops fv3-jedi gsibec ioda ufo vader crtm; do
+        [ -e "$JB/$r/.git" ] && echo "$r $(git -C "$JB/$r" log -1 --format='%h %cs') $(git -C "$JB/$r" branch --show-current)"
+    done
+    ldd "$EXEC" | grep -E 'libsaber|liboops|libfv3jedi|libgsibec|not found'
+    ls -lL "$EXEC"
+    md5sum "$yaml" mgbf_na3km_*.nml gsiparm_regional_static0.anl
+} > "$log" 2>&1
+if grep -q 'not found' "$log"; then echo "STOP: a library is missing, see $log"; exit 2; fi
+if ! md5sum -c --quiet n2d2_sdl1/namelists.md5 n2d2_sdl2/namelists.md5; then echo "STOP: namelists do not match the factors"; exit 3; fi
+
+mpiexec -n 1936 -ppn 44 --cpu-bind core --depth 2 \
+    -env LD_LIBRARY_PATH "$LD_LIBRARY_PATH" \
+    "$EXEC" "$yaml" "jedi_44node_sdl_vdl_$id.out" >> "$log" 2>&1
+rc=$?
+echo "job $id ended $(date -u +%Y-%m-%dT%H:%M:%SZ) exit code $rc" >> "$log"
+exit $rc
